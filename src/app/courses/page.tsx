@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { courseSummaries } from "@/lib/courses";
+import { courseCategories, courseSummaries } from "@/lib/courses";
 import { site } from "@/lib/content";
 import CourseCatalog from "@/components/course/CourseCatalog";
 
@@ -35,7 +35,7 @@ export default function CoursesIndexPage() {
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400 opacity-70" />
               <span className="relative inline-flex size-2 rounded-full bg-emerald-400" />
             </span>
-            {courseSummaries.length} programmes · TechCadd {site.city}
+            {courseSummaries.length} programmes · techcadd {site.city}
           </span>
 
           <h1
@@ -76,7 +76,10 @@ export default function CoursesIndexPage() {
         </div>
       </section>
 
-      <CourseCatalog />
+      <CourseCatalog
+        courseCategories={courseCategories}
+        courseSummaries={courseSummaries}
+      />
     </>
   );
 }

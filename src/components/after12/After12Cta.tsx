@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { ArrowRight, Check, Clock, MapPin, Phone } from "lucide-react";
-import { after12Cta, after12Streams } from "@/lib/after-12th";
+import { after12Cta } from "@/lib/after-12th";
 import { footer, site } from "@/lib/content";
 import { submitEnquiry } from "@/lib/submit-enquiry";
 import Button from "@/components/ui/Button";
@@ -14,7 +14,9 @@ import { Eyebrow } from "@/components/ui/Section";
  * Closing enquiry panel. Layout pass only — the form validates the mobile
  * number client-side and goes nowhere until a submission endpoint exists.
  */
-export default function After12Cta() {
+/* Course titles come in from the server page so the course registry never
+   ships to the browser. */
+export default function After12Cta({ courseTitles }: { courseTitles: string[] }) {
   const nameId = useId();
   const mobileId = useId();
   const courseId = useId();
@@ -202,17 +204,11 @@ export default function After12Cta() {
                     <option value="" className="bg-ink">
                       Not decided yet — please advise
                     </option>
-                    {after12Streams.flatMap((stream) =>
-                      stream.courses.map((course) => (
-                        <option
-                          key={course.title}
-                          value={course.title}
-                          className="bg-ink"
-                        >
-                          {course.title}
-                        </option>
-                      )),
-                    )}
+                    {courseTitles.map((title) => (
+                      <option key={title} value={title} className="bg-ink">
+                        {title}
+                      </option>
+                    ))}
                   </select>
                 </div>
               </div>

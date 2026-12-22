@@ -17,6 +17,11 @@ export function getPool() {
       database: process.env.DB_NAME,
       waitForConnections: true,
       connectionLimit: 10,
+      // Form posts are occasional: let idle connections close after a minute
+      // instead of holding them open on the database server indefinitely.
+      maxIdle: 2,
+      idleTimeout: 60_000,
+      enableKeepAlive: true,
     });
   }
   return pool;

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Sora } from "next/font/google";
 import { site } from "@/lib/content";
+import { courseSummaries } from "@/lib/courses";
 import Header from "@/components/layout/Header";
 import PreFooterCta from "@/components/layout/PreFooterCta";
 import Footer from "@/components/layout/Footer";
@@ -8,6 +9,11 @@ import { EnquiryProvider } from "@/components/layout/EnquiryDialog";
 import CursorRing from "@/components/ui/CursorRing";
 import ScrollToTop from "@/components/ui/ScrollToTop";
 import "./globals.css";
+
+/* Only slug + title reach the browser. The full course dataset stays on the
+   server instead of riding along in every page's JavaScript. */
+const courseOptions = courseSummaries.map(({ slug, title }) => ({ slug, title }));
+const courseSlugs = courseOptions.map((course) => course.slug);
 
 const inter = Inter({
   variable: "--font-inter",
@@ -91,8 +97,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <EnquiryProvider>
-          <Header />
+        <EnquiryProvider courses={courseOptions}>
+          <Header courseSlugs={courseSlugs} />
           <main id="main" className="flex-1">
             {children}
           </main>

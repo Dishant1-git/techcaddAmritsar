@@ -19,11 +19,11 @@ import { site } from "./content";
 /* ----------------------------------------------------------------- hero */
 
 export const aboutHero = {
-  eyebrow: `TechCadd ${site.city} · Since 2016`,
+  eyebrow: `techcadd ${site.city} · Since 2016`,
   /** Rendered as two lines; the second sits in a dimmed white. */
   headingLead: "We are an IT institute built",
   headingMuted: "around what employers hire for.",
-  body: `TechCadd ${site.city} trains students, graduates and working professionals for real technology roles — through live projects, mentors who still build for a living, and a curriculum rewritten whenever the industry moves.`,
+  body: `techcadd ${site.city} trains students, graduates and working professionals for real technology roles — through live projects, mentors who still build for a living, and a curriculum rewritten whenever the industry moves.`,
   chips: ["Live project training", "Industry mentors", "Placement support"],
   primaryCta: { label: "Book a campus visit", href: "/contact" },
   secondaryCta: { label: "Explore our courses", href: "/courses" },
@@ -41,7 +41,7 @@ export const whoWeAre = {
   eyebrow: "Who we are",
   heading: "An institute run like an engineering team",
   accent: ["engineering", "team"],
-  lead: `TechCadd is an IT training institute in ${site.city} teaching programming, artificial intelligence, data, digital marketing, cyber security and cloud — to people who intend to work in them, not just certify in them.`,
+  lead: `techcadd is an IT training institute in ${site.city} teaching programming, artificial intelligence, data, digital marketing, cyber security and cloud — to people who intend to work in them, not just certify in them.`,
   paragraphs: [
     "We started with a single classroom and one stubborn conviction: a training institute should be judged by what its students can build on their first day at work, not by how thick the notes are. Everything since — the labs, the mentor model, the project reviews — grew out of that.",
     "So we run the place the way a good engineering team runs. Small batches. Working professionals teaching their own craft. Code and campaigns reviewed line by line. Syllabus revisions whenever the tooling underneath a subject changes, which in this field is often.",
@@ -70,7 +70,7 @@ export const whoWeAre = {
       label: "AI & Data lab",
       gradient: "from-brand-600 via-brand-700 to-accent",
       image: "/about/classroom.svg",
-      alt: "Students working through a lab session at TechCadd",
+      alt: "Students working through a lab session at techcadd",
     },
     {
       icon: "terminal",
@@ -97,7 +97,7 @@ export const whoWeAre = {
   /** Wide plate under the story column. */
   feature: {
     image: "/about/campus.svg",
-    alt: `The TechCadd campus in ${site.city}`,
+    alt: `The techcadd campus in ${site.city}`,
     caption: `Our campus in ${site.city}`,
     icon: "building",
     gradient: "from-brand-700 via-brand-800 to-ink",
@@ -189,7 +189,7 @@ export const howWeTeach = {
   eyebrow: "How we teach",
   heading: "Every class is a working session",
   accent: ["working", "session"],
-  body: "A TechCadd session is not a lecture with an exercise stapled on. Concepts are introduced, worked in the lab under supervision, then folded straight into the project you are already building.",
+  body: "A techcadd session is not a lecture with an exercise stapled on. Concepts are introduced, worked in the lab under supervision, then folded straight into the project you are already building.",
   steps: [
     {
       n: "01",
@@ -385,7 +385,7 @@ export const theDifference = {
   heading: "What separates us from a coaching centre",
   accent: ["coaching", "centre"],
   body: "A fair question to ask of any institute in this city. Here is the honest comparison — hold us to it when you visit.",
-  columns: { typical: "Typical coaching centre", ours: "TechCadd" },
+  columns: { typical: "Typical coaching centre", ours: "techcadd" },
   rows: [
     {
       point: "Who teaches",
@@ -523,7 +523,7 @@ export const industryConnection = {
   ],
   media: {
     image: "/about/industry.svg",
-    alt: "TechCadd linked to its network of hiring partners",
+    alt: "techcadd linked to its network of hiring partners",
     caption: "Where our alumni go",
     icon: "network",
     gradient: "from-brand-700 via-accent to-brand-500",
@@ -548,18 +548,18 @@ export const founder = {
   heading: "The person who set the standard",
   accent: ["set", "the", "standard"],
   name: "Gourav Gupta",
-  role: `Founder & Director, TechCadd ${site.city}`,
+  role: `Founder & Director, techcadd ${site.city}`,
   initials: "GG",
   photo: {
     image: "/about/founder.svg",
-    alt: "Portrait of Gourav Gupta, founder of TechCadd",
+    alt: "Portrait of Gourav Gupta, founder of techcadd",
     icon: "users",
     gradient: "from-brand-600 via-brand-700 to-accent",
   },
   quote:
     "A certificate is a receipt. What a student should leave with is the confidence that they can be handed an unfamiliar problem on a Monday morning and work it out.",
   paragraphs: [
-    `TechCadd began in ${site.city} with a small classroom, a handful of machines and a clear complaint: local training was teaching syllabi the industry had already moved past.`,
+    `techcadd began in ${site.city} with a small classroom, a handful of machines and a clear complaint: local training was teaching syllabi the industry had already moved past.`,
     "That complaint became the operating rule of the institute — practitioners in the classroom, live projects instead of demonstrations, and a syllabus answerable to the people doing the hiring. It still decides what we run, and what we refuse to run.",
   ],
   facts: [

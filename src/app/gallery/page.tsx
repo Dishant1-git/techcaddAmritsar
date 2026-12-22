@@ -8,8 +8,8 @@ import GalleryVisit from "@/components/gallery/GalleryVisit";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `Gallery — TechCadd ${site.city}`,
-  description: `Inside TechCadd ${site.city}: ${galleryStats.photos} frames from the labs, project reviews, workshops, placement drives and convocation days across ${galleryStats.albums} albums.`,
+  title: `Gallery — techcadd ${site.city}`,
+  description: `Inside techcadd ${site.city}: ${galleryStats.photos} frames from the labs, project reviews, workshops, placement drives and convocation days across ${galleryStats.albums} albums.`,
   alternates: { canonical: "/gallery" },
 };
 

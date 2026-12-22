@@ -8,11 +8,15 @@
  * Stream groups and their anchors mirror the "After 12th" mega menu in
  * `content.ts` (`#six-month`, `#one-year`, `#graphics`, `#civil-mechanical`),
  * so header links land on the right block. The grid itself is built from the
- * course registry in `after-12th-courses.ts` and re-exported below.
+ * course registry in `after-12th-courses.ts`.
  */
 
 import { site } from "./content";
-import { after12CourseCount } from "./after-12th-courses";
+// The light seed list only: importing ./after-12th-courses here would drag the
+// whole course registry into the client bundle of every page that uses this.
+import { after12Seeds } from "./after-12th-data";
+
+export const after12CourseCount = after12Seeds.length;
 
 /* -------------------------------------------------------------------- hero */
 
@@ -65,18 +69,9 @@ export const after12Overview = {
 /* ----------------------------------------------------------------- streams */
 
 /*
- * The stream grid is derived from the after-12th course registry rather than
- * duplicated here, so the hub cards and the /after-12th-courses/[slug] pages
- * they link to can never disagree.
+ * The stream grid lives in `after-12th-courses.ts` (import it from there), so
+ * the hub cards and the /after-12th-courses/[slug] pages can never disagree.
  */
-export {
-  after12Streams,
-  after12BasePath,
-  type After12Stream,
-  type After12CourseCard,
-} from "./after-12th-courses";
-
-export { after12CourseCount };
 
 /* ----------------------------------------------------------------- journey */
 
@@ -272,7 +267,7 @@ export const after12Faq = {
     },
     {
       q: "Is the certificate recognised?",
-      a: "You receive a TechCadd industry certificate issued against the modules you completed and the projects you submitted. Students on the one-year track also receive a documented internship letter, which Punjab universities accept for credit requirements.",
+      a: "You receive a techcadd industry certificate issued against the modules you completed and the projects you submitted. Students on the one-year track also receive a documented internship letter, which Punjab universities accept for credit requirements.",
     },
     {
       q: "What if I pick the wrong course?",

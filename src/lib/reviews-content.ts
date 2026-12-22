@@ -56,7 +56,7 @@ export const reviewsHero = {
   eyebrow: "Student reviews",
   headingLead: "What people say once",
   headingMuted: "the course is behind them.",
-  body: `Feedback from students, working professionals and hiring partners who have been through a programme at TechCadd ${site.city} — including the parts we are still working on.`,
+  body: `Feedback from students, working professionals and hiring partners who have been through a programme at techcadd ${site.city} — including the parts we are still working on.`,
   primaryCta: { label: "Write a review", href: "/contact" },
   secondaryCta: { label: `Call ${site.phone}`, href: site.phoneHref },
   note: "Published as written. A review is never taken down for being critical.",
@@ -180,7 +180,7 @@ const REVIEW_SEEDS: Review[] = [
     rating: 5,
     date: "February 2026",
     quote:
-      "We have taken four people from TechCadd in two years. Their candidates arrive with a repository and can defend the commits in it, which puts them ahead of most fresh graduates we screen. The gap is still system design — but that is an experience thing, not a training-institute thing.",
+      "We have taken four people from techcadd in two years. Their candidates arrive with a repository and can defend the commits in it, which puts them ahead of most fresh graduates we screen. The gap is still system design — but that is an experience thing, not a training-institute thing.",
     source: "linkedin",
   },
   {

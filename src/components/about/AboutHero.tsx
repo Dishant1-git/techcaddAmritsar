@@ -48,7 +48,7 @@ export default function AboutHero() {
                     </li>
                     <ChevronRight className="size-3" aria-hidden="true" />
                     <li aria-current="page" className="text-white/70">
-                      About TechCadd
+                      About techcadd
                     </li>
                   </ol>
                 </nav>

@@ -11,6 +11,9 @@ const socialIcons = {
   youtube: Youtube,
 } as const;
 
+/* Profiles without a URL yet are left out rather than shown as dead links. */
+const socials = footer.socials.filter((social) => social.href);
+
 export default function Footer() {
   return (
     <footer className="relative isolate overflow-hidden bg-gradient-to-b from-white to-brand-50/70 text-ink">
@@ -69,8 +72,9 @@ export default function Footer() {
               </li>
             </ul>
 
+            {socials.length > 0 && (
             <ul className="flex items-center gap-3">
-              {footer.socials.map((social) => {
+              {socials.map((social) => {
                 const Icon = socialIcons[social.icon as keyof typeof socialIcons];
                 return (
                   <li key={social.label}>
@@ -85,6 +89,7 @@ export default function Footer() {
                 );
               })}
             </ul>
+            )}
           </div>
 
           {/* ------------------------------------------------- link columns */}
@@ -110,6 +115,7 @@ export default function Footer() {
         </div>
 
         {/* ------------------------------------------------------ legal bar */}
+        {footer.legal.length > 0 && (
         <div className="mt-16 border-t border-line/80 pt-6">
           <ul className="flex flex-wrap items-center gap-x-8 gap-y-2">
             {footer.legal.map((item) => (
@@ -124,8 +130,9 @@ export default function Footer() {
             ))}
           </ul>
         </div>
+        )}
 
-        <div className="mt-6 flex flex-col gap-4 border-t border-line/80 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className={`${footer.legal.length > 0 ? "mt-6" : "mt-16"} flex flex-col gap-4 border-t border-line/80 pt-6 sm:flex-row sm:items-center sm:justify-between`}>
           <p className="text-sm text-muted">{site.copyright}</p>
 
           <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted">

@@ -7,8 +7,8 @@ import ReviewsCarousel from "@/components/reviews/ReviewsCarousel";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `Student Reviews — TechCadd ${site.city}`,
-  description: `Read ${reviewStats.count} reviews of TechCadd ${site.city} from students, working professionals and hiring partners — filtered by track, sorted by rating, criticism included.`,
+  title: `Student Reviews — techcadd ${site.city}`,
+  description: `Read ${reviewStats.count} reviews of techcadd ${site.city} from students, working professionals and hiring partners — filtered by track, sorted by rating, criticism included.`,
   alternates: { canonical: "/reviews" },
 };
 
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const reviewJsonLd = {
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
-  name: `TechCadd ${site.city}`,
+  name: `techcadd ${site.city}`,
   url: "/reviews",
   aggregateRating: {
     "@type": "AggregateRating",

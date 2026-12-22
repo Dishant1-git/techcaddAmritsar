@@ -41,7 +41,7 @@ function CertificatePlate({ view }: { view: AiCourseView }) {
           <span className="dot-matrix absolute inset-0 opacity-[0.05]" />
           <div className="relative text-center">
             <span className="font-display text-[0.55rem] font-bold tracking-[0.3em] text-brand-600 uppercase">
-              {site.wordmark} · {site.wordmarkAccent}
+              <span className="normal-case">{site.wordmark}</span> · {site.wordmarkAccent}
             </span>
             <p className="font-display mt-4 text-[0.65rem] tracking-[0.22em] text-muted uppercase">
               Certificate
@@ -71,7 +71,7 @@ function CertificatePlate({ view }: { view: AiCourseView }) {
 
           <div className="relative text-center">
             <span className="font-display text-[0.6rem] font-bold tracking-[0.3em] text-brand-600 uppercase">
-              {site.wordmark} · {site.wordmarkAccent}
+              <span className="normal-case">{site.wordmark}</span> · {site.wordmarkAccent}
             </span>
             <p className="font-display mt-5 text-xs tracking-[0.24em] text-muted uppercase">
               Certificate of Completion

@@ -48,7 +48,7 @@ export default function MissionHero() {
                       href="/about"
                       className="transition-colors hover:text-white"
                     >
-                      About TechCadd
+                      About techcadd
                     </Link>
                   </li>
                   <ChevronRight className="size-3" aria-hidden="true" />

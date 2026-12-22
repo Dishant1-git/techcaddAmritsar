@@ -65,11 +65,11 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "A job-oriented Python course in Amritsar for students, graduates and job seekers — from core fundamentals to automation, Django and the basics of data analysis.",
     focus:
-      "Looking for the best Python Programming Training Course in Amritsar? Techcadd offers a job-oriented Python course designed for students, graduates, and job seekers across Amritsar — including those studying at GNDU, Khalsa College, DAV College, and other nearby institutes.",
+      "Looking for the best Python Programming Training Course in Amritsar? techcadd offers a job-oriented Python course designed for students, graduates, and job seekers across Amritsar — including those studying at GNDU, Khalsa College, DAV College, and other nearby institutes.",
     duration: "3 – 6 months",
     level: "Beginner to advanced",
     featured: true,
-    /* The twelve blocks of "What You'll Learn in Techcadd's Python Programming
+    /* The twelve blocks of "What You'll Learn in techcadd's Python Programming
        Training", in the order the course teaches them. `b` carries the copy
        written for each block, so the module panel reads as the course's own
        prose rather than the rotated boilerplate every other seed falls back to. */
@@ -160,12 +160,12 @@ export const courseSeeds: CourseSeed[] = [
     title: "Java Development",
     category: "Programming",
     tagline:
-      "Techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages.",
+      "techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages.",
     focus:
-      "Looking to build a career in software development? Techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages. Java powers everything from Android apps to enterprise banking systems, making it a top skill for anyone entering the IT industry.",
+      "Looking to build a career in software development? techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages. Java powers everything from Android apps to enterprise banking systems, making it a top skill for anyone entering the IT industry.",
     duration: "4 – 6 months",
     level: "Beginner to advanced",
-    /* The ten blocks of "What You'll Learn in Techcadd's Java Training
+    /* The ten blocks of "What You'll Learn in techcadd's Java Training
        (Amritsar)", in the order the course teaches them. `b` carries the copy
        written for each block, so the module panel reads as the course's own
        prose rather than the rotated boilerplate every other seed falls back to. */
@@ -257,7 +257,7 @@ export const courseSeeds: CourseSeed[] = [
       "C Training is a beginner-friendly and career-focused program designed for students, graduates, job seekers, and freshers who want to start their journey in the IT field by understanding core programming concepts.",
     focus:
       "If you are searching for C Training in Amritsar or want to build a strong foundation in programming, this program helps you develop essential logic-building and problem-solving skills.",
-    /* The brief gives the duration as "As per the current Techcadd course
+    /* The brief gives the duration as "As per the current techcadd course
        schedule" rather than a fixed span, so nothing here claims months. */
     duration: "Flexible batches",
     level: "Beginner to advanced",
@@ -366,7 +366,7 @@ export const courseSeeds: CourseSeed[] = [
     focus:
       "Kotlin has become one of the most preferred programming languages for Android development, widely used by startups, IT companies, and app development agencies.",
     /* The brief gives the duration as "Confirm the current batch duration with
-       Techcadd before enrolment" rather than a fixed span, so nothing here
+       techcadd before enrolment" rather than a fixed span, so nothing here
        claims months. */
     duration: "Flexible batches",
     level: "Beginner to advanced",
@@ -474,14 +474,14 @@ export const courseSeeds: CourseSeed[] = [
     title: "Web Designing",
     category: "Programming",
     tagline:
-      "Techcadd's Web Designing Training course in Amritsar is designed for students, graduates and job seekers who want to master the art and science of creating stunning, functional websites.",
+      "techcadd's Web Designing Training course in Amritsar is designed for students, graduates and job seekers who want to master the art and science of creating stunning, functional websites.",
     focus:
       "Amritsar's growing IT and freelancing ecosystem makes web designing one of the most in-demand skills right now — for agencies, startups, and freelance clients alike.",
     /* The brief states the duration as "2–3 Months" in its course-details
        table, so the page carries that rather than the catalogue default. */
     duration: "2 – 3 months",
     level: "Beginner",
-    /* The thirteen blocks of "What You'll Learn in Techcadd's Web Designing
+    /* The thirteen blocks of "What You'll Learn in techcadd's Web Designing
        Training Course, Amritsar", in the order the course teaches them. `b`
        carries the copy written for each block, so the module panel reads as
        the course's own prose rather than the rotated boilerplate. */
@@ -590,7 +590,7 @@ export const courseSeeds: CourseSeed[] = [
     title: "Web Development",
     category: "Programming",
     tagline:
-      "Techcadd's Web Development Training in Amritsar is designed for students, graduates and job seekers who want hands-on, industry-relevant skills in HTML, CSS, JavaScript and modern frameworks.",
+      "techcadd's Web Development Training in Amritsar is designed for students, graduates and job seekers who want hands-on, industry-relevant skills in HTML, CSS, JavaScript and modern frameworks.",
     focus:
       "With growing demand for web developers across Amritsar and Punjab's IT and business sectors, this is the right time to start — the course covers everything from coding fundamentals to deployment.",
     /* The centre runs this one as a 3-month and a 6-month track, which is what
@@ -1050,7 +1050,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "AI fundamentals, machine learning concepts, generative AI, intelligent automation and data-driven decision-making — taught through practical activities and projects.",
     focus:
-      "Techcadd offers a career-focused Artificial Intelligence course designed for students, graduates, professionals, and aspiring AI enthusiasts across Amritsar.",
+      "techcadd offers a career-focused Artificial Intelligence course designed for students, graduates, professionals, and aspiring AI enthusiasts across Amritsar.",
     duration: "3 – 6 months",
     level: "Beginner to advanced",
     badge: "Hot",
@@ -1237,7 +1237,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Neural networks, computer vision, NLP and Transformers — built, trained and deployed on real datasets with TensorFlow, PyTorch and Keras.",
     focus:
-      "The Deep Learning Training in Amritsar at Techcadd is designed for students, graduates, and working professionals who want hands-on expertise in neural networks, computer vision, NLP, and real-world AI model deployment.",
+      "The Deep Learning Training in Amritsar at techcadd is designed for students, graduates, and working professionals who want hands-on expertise in neural networks, computer vision, NLP, and real-world AI model deployment.",
     duration: "4 – 6 months",
     /* The brief starts from Python fundamentals and states that no prior coding
        experience is required, so the entry level is beginner. */
@@ -1604,7 +1604,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Generative AI fundamentals, AI tools, prompt engineering, AI-powered content creation, image generation, productivity and automation — taught practically.",
     focus:
-      "Techcadd offers a job-oriented and practical Generative AI course designed for students, graduates, working professionals, entrepreneurs, content creators, and AI enthusiasts across Amritsar.",
+      "techcadd offers a job-oriented and practical Generative AI course designed for students, graduates, working professionals, entrepreneurs, content creators, and AI enthusiasts across Amritsar.",
     duration: "3 – 6 months",
     /* The brief states no prior AI experience is needed and starts from
        fundamentals. */
@@ -1723,7 +1723,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Prompt design, role and few-shot prompting, context engineering, structured outputs and AI workflows — from basic AI usage to professional-level prompting.",
     focus:
-      "Techcadd offers a practical, job-oriented Prompt Engineering course for students, graduates, working professionals, content creators, developers, marketers, and anyone who wants to work effectively with modern AI tools.",
+      "techcadd offers a practical, job-oriented Prompt Engineering course for students, graduates, working professionals, content creators, developers, marketers, and anyone who wants to work effectively with modern AI tools.",
     duration: "6 weeks – 3 months",
     level: "Beginner to advanced",
     /* The fifteen learning blocks of the Amritsar Prompt Engineering brief's
@@ -1838,7 +1838,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Practical AI for real work — ChatGPT, prompt engineering, content, research, presentations, image generation, business and productivity workflows.",
     focus:
-      "Techcadd offers practical, career-focused ChatGPT and AI tools training designed for students, graduates, working professionals, business owners, freelancers, and content creators in Amritsar.",
+      "techcadd offers practical, career-focused ChatGPT and AI tools training designed for students, graduates, working professionals, business owners, freelancers, and content creators in Amritsar.",
     duration: "6 weeks",
     level: "Beginner",
     badge: "Hot",
@@ -1958,7 +1958,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "AI systems that understand goals, plan tasks, call tools, use APIs, retrieve knowledge and complete multi-step work — built and evaluated hands-on.",
     focus:
-      "Techcadd offers job-oriented Agentic AI training for students, graduates, developers, working professionals, freelancers, entrepreneurs, and AI enthusiasts who want to learn how modern AI agents work.",
+      "techcadd offers job-oriented Agentic AI training for students, graduates, developers, working professionals, freelancers, entrepreneurs, and AI enthusiasts who want to learn how modern AI agents work.",
     duration: "3 months",
     /* The brief states the level as beginner to advanced: concepts first, with
        programming becoming useful for the technical build. */
@@ -2135,7 +2135,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Digital marketing strategy, SEO, social media, paid advertising, analytics and automation — with AI supporting research, personalization and campaign decisions.",
     focus:
-      "Techcadd offers a practical, career-focused marketing program combining modern digital marketing strategies with intelligent, data-driven marketing methods.",
+      "techcadd offers a practical, career-focused marketing program combining modern digital marketing strategies with intelligent, data-driven marketing methods.",
     duration: "3 – 6 months",
     level: "Beginner to intermediate",
     badge: "Hot",
@@ -2285,7 +2285,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "SEO, Google Ads, social media, content, email and analytics — practical, career-oriented training for students, graduates, job seekers and aspiring digital professionals in Amritsar.",
     focus:
-      "If you are searching for digital marketing training in Amritsar that focuses on practical skills and real career outcomes, Techcadd provides a structured learning experience designed for students, graduates, job seekers, and aspiring digital professionals.",
+      "If you are searching for digital marketing training in Amritsar that focuses on practical skills and real career outcomes, techcadd provides a structured learning experience designed for students, graduates, job seekers, and aspiring digital professionals.",
     duration: "3 – 6 months",
     level: "Beginner to advanced",
     featured: true,
@@ -2386,7 +2386,7 @@ export const courseSeeds: CourseSeed[] = [
     roles: ["Digital Marketing Executive", "SEO Executive", "Social Media Executive", "PPC Specialist", "Content Marketing Executive", "Email Marketing Executive", "Performance Marketing Assistant"],
     /* The portfolio the brief asks a student to leave with — "Practical
        Projects and Portfolio Development", plus the "Portfolio-Based Learning"
-       list under Why Techcadd. */
+       list under Why techcadd. */
     projects: [
       { title: "Keyword Research & Competitor Analysis", body: "A keyword research project for a real business, with the competitor research behind it — the information interpreted rather than taken from tool-generated scores." },
       { title: "SEO Audit & Optimised Pages", body: "An SEO audit and a set of optimised website pages, worked for users and search engines rather than for keyword density." },
@@ -2642,7 +2642,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Design, build, customize and manage professional websites — themes, Elementor, plugins, WooCommerce and on-page SEO, with no coding background required.",
     focus:
-      "Techcadd's WordPress Training in Amritsar is designed for students, graduates, and job seekers who want practical, industry-ready skills in the world's most popular content management system — powering over 40% of websites globally.",
+      "techcadd's WordPress Training in Amritsar is designed for students, graduates, and job seekers who want practical, industry-ready skills in the world's most popular content management system — powering over 40% of websites globally.",
     /* The brief runs this programme at 6 to 8 weeks on weekday and weekend
        batches, which is what the FAQ and the enquiry course details both state. */
     duration: "6 – 8 weeks",
@@ -2719,7 +2719,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Build, customize and manage a complete online store — setup, themes, products, payments, shipping, SEO and marketing, with no coding required.",
     focus:
-      "The Shopify Training Course in Amritsar by Techcadd is designed for students, graduates, and entrepreneurs who want hands-on, practical skills in one of the world's most in-demand e-commerce platforms.",
+      "The Shopify Training Course in Amritsar by techcadd is designed for students, graduates, and entrepreneurs who want hands-on, practical skills in one of the world's most in-demand e-commerce platforms.",
     /* The brief runs flexible weekday and weekend batches and states the span
        as a few weeks to a couple of months rather than a fixed figure. */
     duration: "Few weeks to 2 months",
@@ -2817,7 +2817,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Ethical hacking, network security, penetration testing and digital forensics — learned in hands-on labs, not on slides.",
     focus:
-      "Techcadd's Cyber Security Training in Amritsar bridges the gap between college theory and real-world security operations, giving you hands-on exposure to tools and techniques used by working security analysts.",
+      "techcadd's Cyber Security Training in Amritsar bridges the gap between college theory and real-world security operations, giving you hands-on exposure to tools and techniques used by working security analysts.",
     duration: "6 months",
     level: "Beginner to advanced",
     featured: true,
@@ -2891,7 +2891,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Networking, Linux, vulnerability assessment, web security and penetration-testing concepts — practised responsibly in authorized labs.",
     focus:
-      "Techcadd's Ethical Hacking Training in Amritsar is designed for students and beginners who want to understand how cybersecurity works and develop practical skills for identifying and securing vulnerabilities.",
+      "techcadd's Ethical Hacking Training in Amritsar is designed for students and beginners who want to understand how cybersecurity works and develop practical skills for identifying and securing vulnerabilities.",
     duration: "4 – 6 months",
     /* The brief positions the programme as beginner-to-intermediate and starts
        from networking, Linux and security fundamentals. */
@@ -3009,7 +3009,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Cloud fundamentals, AWS and Azure, Linux, networking, security, DevOps, containers and automation — learned through practical labs.",
     focus:
-      "Techcadd's Cloud Computing Training in Amritsar is designed for students, graduates, freshers, and working professionals who want to build practical knowledge of cloud technologies and develop job-ready technical skills.",
+      "techcadd's Cloud Computing Training in Amritsar is designed for students, graduates, freshers, and working professionals who want to build practical knowledge of cloud technologies and develop job-ready technical skills.",
     duration: "6 months",
     level: "Beginner to advanced",
     featured: true,
@@ -3117,7 +3117,7 @@ export const courseSeeds: CourseSeed[] = [
     tagline:
       "Command line, filesystem, users and permissions, services, networking, scripting and troubleshooting — the operating system every server runs on.",
     focus:
-      "Techcadd offers career-focused Linux Training in Amritsar for students, graduates, IT learners, job seekers, and working professionals who want to develop practical Linux skills.",
+      "techcadd offers career-focused Linux Training in Amritsar for students, graduates, IT learners, job seekers, and working professionals who want to develop practical Linux skills.",
     duration: "2 – 3 months",
     level: "Beginner to intermediate",
     /* The fourteen learning blocks of the Amritsar Linux brief's "What You Will

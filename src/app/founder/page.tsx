@@ -11,8 +11,8 @@ import FounderTeam from "@/components/founder/FounderTeam";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `Our Founder — TechCadd ${site.city}`,
-  description: `Gourav Gupta founded TechCadd ${site.city} in 2016 to bridge the gap between academics and industry through practical, future-ready skills.`,
+  title: `Our Founder — techcadd ${site.city}`,
+  description: `Gourav Gupta founded techcadd ${site.city} in 2016 to bridge the gap between academics and industry through practical, future-ready skills.`,
   alternates: { canonical: "/founder" },
 };
 

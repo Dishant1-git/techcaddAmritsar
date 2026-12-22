@@ -5,8 +5,8 @@ import BlogList from "@/components/blog/BlogList";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `Blog — TechCadd ${site.city}`,
-  description: `Course guides, hiring trends and career advice from the TechCadd ${site.city} trainers and placement team.`,
+  title: `Blog — techcadd ${site.city}`,
+  description: `Course guides, hiring trends and career advice from the techcadd ${site.city} trainers and placement team.`,
   alternates: { canonical: "/blogs" },
 };
 

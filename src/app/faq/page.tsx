@@ -8,8 +8,8 @@ import FaqHelp from "@/components/faq/FaqHelp";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `FAQ — TechCadd ${site.city}`,
-  description: `Answers about courses, admissions, fees, batch timings, projects, placement support and certificates at TechCadd ${site.city}.`,
+  title: `FAQ — techcadd ${site.city}`,
+  description: `Answers about courses, admissions, fees, batch timings, projects, placement support and certificates at techcadd ${site.city}.`,
   alternates: { canonical: "/faq" },
 };
 

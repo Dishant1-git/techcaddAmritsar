@@ -20,7 +20,6 @@ import {
   X,
 } from "lucide-react";
 import { enquiry, site } from "@/lib/content";
-import { courseSummaries } from "@/lib/courses";
 import { cn } from "@/lib/utils";
 import { submitEnquiry } from "@/lib/submit-enquiry";
 
@@ -48,7 +47,16 @@ export function useEnquiry() {
 /** Marks the auto-open as spent, so it fires once per tab, not per navigation. */
 const SEEN_KEY = "techcadd:enquiry-seen";
 
-export function EnquiryProvider({ children }: { children: React.ReactNode }) {
+export type CourseOption = { slug: string; title: string };
+
+export function EnquiryProvider({
+  children,
+  courses,
+}: {
+  children: React.ReactNode;
+  /** Passed down from the server layout so the course dataset stays server-side. */
+  courses: CourseOption[];
+}) {
   const [isOpen, setIsOpen] = useState(false);
   const [initialCourse, setInitialCourse] = useState<string | undefined>();
 
@@ -85,7 +93,12 @@ export function EnquiryProvider({ children }: { children: React.ReactNode }) {
   return (
     <Ctx.Provider value={value}>
       {children}
-      <EnquiryDialog open={isOpen} onClose={close} initialCourse={initialCourse} />
+      <EnquiryDialog
+        open={isOpen}
+        onClose={close}
+        initialCourse={initialCourse}
+        courses={courses}
+      />
     </Ctx.Provider>
   );
 }
@@ -103,8 +116,10 @@ function EnquiryDialog({
   open,
   onClose,
   initialCourse,
+  courses,
 }: {
   open: boolean;
+  courses: CourseOption[];
   onClose: () => void;
   /** Course slug to pre-select, set by whatever opened the dialog. */
   initialCourse?: string;
@@ -346,7 +361,7 @@ function EnquiryDialog({
                     <option value="" className="text-ink">
                       {enquiry.form.coursePlaceholder}
                     </option>
-                    {courseSummaries.map((item) => (
+                    {courses.map((item) => (
                       <option
                         key={item.slug}
                         value={item.slug}

@@ -14,8 +14,8 @@ import CollegePartnerCta from "@/components/college/CollegePartnerCta";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `College Partnerships — TechCadd ${site.city}`,
-  description: `Industrial training, internships, campus workshops, faculty development, placement drives and MoU-based collaboration, planned with your institution by TechCadd ${site.city}.`,
+  title: `College Partnerships — techcadd ${site.city}`,
+  description: `Industrial training, internships, campus workshops, faculty development, placement drives and MoU-based collaboration, planned with your institution by techcadd ${site.city}.`,
   alternates: { canonical: "/college-partnerships" },
 };
 

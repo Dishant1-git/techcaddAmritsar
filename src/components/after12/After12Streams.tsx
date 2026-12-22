@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { after12Streams } from "@/lib/after-12th";
+import { after12Streams } from "@/lib/after-12th-courses";
 import Card from "@/components/ui/Card";
 import Reveal from "@/components/ui/Reveal";
 import SplitHeading from "@/components/ui/SplitHeading";

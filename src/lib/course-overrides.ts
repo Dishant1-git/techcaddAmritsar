@@ -31,7 +31,7 @@ export type CourseOverride = {
 const python: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 mirrors the primary keyword — "Python Programming Training
          course Amritsar" — rather than the generic catalogue phrasing. */
       headline: "Python Programming Training course in",
@@ -39,15 +39,15 @@ const python: CourseOverride = {
       tagline:
         "A job-oriented Python course in Amritsar for students, graduates and job seekers — from core fundamentals to automation, Django and the basics of data analysis.",
       chips: ["3 – 6 months", "Classroom & online", "Beginner"],
-      image: "/images/courses/python.png",
+      image: "/images/courses/python.webp",
     },
 
     overview: {
       heading: "Python Programming Training in Amritsar – Overview",
       paragraphs: [
-        "Looking for the best Python Programming Training Course in Amritsar? Techcadd offers a job-oriented Python course designed for students, graduates, and job seekers across Amritsar — including those studying at GNDU, Khalsa College, DAV College, and other nearby institutes.",
+        "Looking for the best Python Programming Training Course in Amritsar? techcadd offers a job-oriented Python course designed for students, graduates, and job seekers across Amritsar — including those studying at GNDU, Khalsa College, DAV College, and other nearby institutes.",
         "This Python course in Amritsar covers everything from core programming fundamentals — variables, loops, functions, and data structures — to real-world applications like automation, web development with Django, and the basics of data analysis using Python. Whether you're a complete beginner or a student wanting to strengthen your programming foundation, this course is structured to build practical, job-ready skills.",
-        "At Techcadd, training goes beyond theory. Students work on live projects, get doubt-clearing support, and receive placement assistance to help transition into roles like Python Developer, Automation Engineer, or Data Analyst.",
+        "At techcadd, training goes beyond theory. Students work on live projects, get doubt-clearing support, and receive placement assistance to help transition into roles like Python Developer, Automation Engineer, or Data Analyst.",
         "If you're searching for a trusted Python programming institute in Amritsar that combines hands-on learning with career support, this course is built for you.",
       ],
       checks: [
@@ -67,7 +67,7 @@ const python: CourseOverride = {
     eligibility: {
       heading: "Who Can Do This Course – Python Programming Training in Amritsar",
       intro:
-        "One of the most common questions students ask before enrolling is simple: “Am I eligible for this Python course?” The honest answer — if you're curious about technology and willing to practice consistently, this Python Programming Training Course in Amritsar is built for you. Techcadd designed this program to be accessible for absolute beginners while still offering enough depth to challenge students who already know the basics of coding. Here's a closer look at who typically joins this course:",
+        "One of the most common questions students ask before enrolling is simple: “Am I eligible for this Python course?” The honest answer — if you're curious about technology and willing to practice consistently, this Python Programming Training Course in Amritsar is built for you. techcadd designed this program to be accessible for absolute beginners while still offering enough depth to challenge students who already know the basics of coding. Here's a closer look at who typically joins this course:",
       criteria: [
         {
           label: "12th Pass Students (Science, Commerce, or Arts background)",
@@ -148,7 +148,7 @@ const python: CourseOverride = {
     whyChoose: {
       heading: "Why Choose This Python Programming",
       accent: "Training Program?",
-      body: "With so many institutes in Amritsar offering “Python courses,” it's fair to ask what actually makes a program worth your time and money. Here's what sets Techcadd's Python Programming Training course apart — and why it's built around real outcomes, not just certificates.",
+      body: "With so many institutes in Amritsar offering “Python courses,” it's fair to ask what actually makes a program worth your time and money. Here's what sets techcadd's Python Programming Training course apart — and why it's built around real outcomes, not just certificates.",
       reasons: [
         {
           title: "Practical, Project-Based Learning",
@@ -164,7 +164,7 @@ const python: CourseOverride = {
         },
         {
           title: "Doubt-Clearing & Mentor Support",
-          body: "Learning to code is rarely a straight line — everyone gets stuck on errors and confusing concepts at some point. Techcadd's trainers are available to clear doubts as they come up, so you're not left stuck on a single error for days, losing motivation.",
+          body: "Learning to code is rarely a straight line — everyone gets stuck on errors and confusing concepts at some point. techcadd's trainers are available to clear doubts as they come up, so you're not left stuck on a single error for days, losing motivation.",
         },
         {
           title: "Flexible Batch Timings for Students and Professionals",
@@ -184,40 +184,40 @@ const python: CourseOverride = {
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
       heading: "Why Learn Python at",
-      accent: "Techcadd, Amritsar?",
-      body: "Choosing where to learn Python matters just as much as choosing to learn it. Here's what makes Techcadd a trusted name for Python training in Amritsar.",
+      accent: "techcadd, Amritsar?",
+      body: "Choosing where to learn Python matters just as much as choosing to learn it. Here's what makes techcadd a trusted name for Python training in Amritsar.",
       reasons: [
         {
           title: "Experienced, Industry-Aware Trainers",
-          body: "Techcadd's trainers don't just teach from a fixed textbook — they bring real programming experience into the classroom, which means you're learning how Python is actually used today, including how professionals debug, structure code, and approach problem-solving. This context is often what separates a course that feels academic from one that actually prepares you for real work.",
+          body: "techcadd's trainers don't just teach from a fixed textbook — they bring real programming experience into the classroom, which means you're learning how Python is actually used today, including how professionals debug, structure code, and approach problem-solving. This context is often what separates a course that feels academic from one that actually prepares you for real work.",
         },
         {
           title: "A Track Record of Training Real Students in Amritsar",
-          body: "Techcadd has built its reputation locally by training students from a wide mix of backgrounds — school leavers, college students, graduates, and working professionals — across multiple technical courses, not just Python. That range of experience means the trainers know how to explain concepts to complete beginners without talking down to students who already have some background.",
+          body: "techcadd has built its reputation locally by training students from a wide mix of backgrounds — school leavers, college students, graduates, and working professionals — across multiple technical courses, not just Python. That range of experience means the trainers know how to explain concepts to complete beginners without talking down to students who already have some background.",
         },
         {
           title: "Hands-On, Project-Driven Teaching Style",
-          body: "At Techcadd, the emphasis is consistently on doing, not just watching. Instead of long, passive lecture sessions, classes are structured around writing actual code, working through errors, and building small projects — the same way you'd build skills on the job. This approach helps concepts stick far better than theory-only teaching.",
+          body: "At techcadd, the emphasis is consistently on doing, not just watching. Instead of long, passive lecture sessions, classes are structured around writing actual code, working through errors, and building small projects — the same way you'd build skills on the job. This approach helps concepts stick far better than theory-only teaching.",
         },
         {
           title: "Small-Batch, Personal Attention",
-          body: "Getting stuck on a coding error and not being able to get help for days is one of the biggest reasons students lose momentum while learning to code. Techcadd focuses on keeping batches manageable so trainers can actually address individual doubts, rather than moving forward regardless of who's been left behind.",
+          body: "Getting stuck on a coding error and not being able to get help for days is one of the biggest reasons students lose momentum while learning to code. techcadd focuses on keeping batches manageable so trainers can actually address individual doubts, rather than moving forward regardless of who's been left behind.",
         },
         {
           title: "Placement Support That Goes Beyond the Certificate",
-          body: "A certificate alone doesn't get you a job — how you present your skills does. Techcadd supports students with resume building, interview preparation, and mock interviews, so that by the time you finish the course, you're not just “Python certified” — you're actually ready to walk into an interview and speak confidently about what you've built.",
+          body: "A certificate alone doesn't get you a job — how you present your skills does. techcadd supports students with resume building, interview preparation, and mock interviews, so that by the time you finish the course, you're not just “Python certified” — you're actually ready to walk into an interview and speak confidently about what you've built.",
         },
         {
           title: "Flexible for Real Student Schedules",
-          body: "Techcadd understands that not every student is a full-time learner with no other commitments. Batch timings are structured to work around college schedules and job timings, so that students from Amritsar and nearby areas don't have to choose between upskilling and their existing responsibilities.",
+          body: "techcadd understands that not every student is a full-time learner with no other commitments. Batch timings are structured to work around college schedules and job timings, so that students from Amritsar and nearby areas don't have to choose between upskilling and their existing responsibilities.",
         },
         {
           title: "Honest, Beginner-Friendly Teaching",
-          body: "Perhaps most importantly, Techcadd doesn't assume prior knowledge. Trainers start from the fundamentals and build up methodically, which means students with zero coding background aren't left behind, and students with some prior exposure still get real depth as the course progresses.",
+          body: "Perhaps most importantly, techcadd doesn't assume prior knowledge. Trainers start from the fundamentals and build up methodically, which means students with zero coding background aren't left behind, and students with some prior exposure still get real depth as the course progresses.",
         },
         {
           title: "Local, Accessible, and Student-Focused",
-          body: "Being based in Amritsar means Techcadd understands the local student ecosystem — the colleges students come from, the kind of jobs available in and around the city, and the practical constraints (commute, budget, time) that shape a student's decision to enroll. That local understanding shapes how the course is delivered, not just where it's located.",
+          body: "Being based in Amritsar means techcadd understands the local student ecosystem — the colleges students come from, the kind of jobs available in and around the city, and the practical constraints (commute, budget, time) that shape a student's decision to enroll. That local understanding shapes how the course is delivered, not just where it's located.",
         },
       ],
     },
@@ -244,7 +244,7 @@ const python: CourseOverride = {
           rating: 5,
           meta: "Python Programming batch",
           quote:
-            "I joined Techcadd's Python course right after finishing my BCA because I felt my degree gave me theory but not real confidence in coding. The way trainers explained concepts here, step by step with actual projects, made such a difference. I finally understand what I'm writing instead of just copying code.",
+            "I joined techcadd's Python course right after finishing my BCA because I felt my degree gave me theory but not real confidence in coding. The way trainers explained concepts here, step by step with actual projects, made such a difference. I finally understand what I'm writing instead of just copying code.",
         },
         {
           name: "Harshdeep Singh",
@@ -280,7 +280,7 @@ const python: CourseOverride = {
           rating: 5,
           meta: "Python Programming batch",
           quote:
-            "Before this course, my resume had nothing that stood out. Now I have actual Python projects to talk about in interviews, and honestly the mock interview sessions at Techcadd helped me a lot with confidence.",
+            "Before this course, my resume had nothing that stood out. Now I have actual Python projects to talk about in interviews, and honestly the mock interview sessions at techcadd helped me a lot with confidence.",
         },
         {
           name: "Navjot Kaur",
@@ -344,8 +344,8 @@ const python: CourseOverride = {
        answer shape is what answer engines lift. */
     faqs: [
       {
-        q: "Is prior coding experience required to join the Python Programming Training course at Techcadd, Amritsar?",
-        a: "No. Techcadd's Python course is designed for complete beginners. Trainers start from the fundamentals, so students with zero coding background can follow along comfortably.",
+        q: "Is prior coding experience required to join the Python Programming Training course at techcadd, Amritsar?",
+        a: "No. techcadd's Python course is designed for complete beginners. Trainers start from the fundamentals, so students with zero coding background can follow along comfortably.",
       },
       {
         q: "Who can enroll in this Python course — is it only for IT students?",
@@ -356,16 +356,16 @@ const python: CourseOverride = {
         a: "The course typically runs for a few months, with both regular and fast-track batch options available depending on your schedule. Exact duration is confirmed at the time of enrollment based on the batch you choose.",
       },
       {
-        q: "Does Techcadd offer both online and offline Python classes in Amritsar?",
-        a: "Yes, Techcadd offers flexible learning options, including classroom training at the Amritsar centre as well as online sessions for students who need remote access.",
+        q: "Does techcadd offer both online and offline Python classes in Amritsar?",
+        a: "Yes, techcadd offers flexible learning options, including classroom training at the Amritsar centre as well as online sessions for students who need remote access.",
       },
       {
         q: "Will I get a certificate after completing the course?",
-        a: "Yes, students receive a course completion certificate from Techcadd, which can be added to your resume and used to demonstrate your practical Python skills to employers.",
+        a: "Yes, students receive a course completion certificate from techcadd, which can be added to your resume and used to demonstrate your practical Python skills to employers.",
       },
       {
         q: "Does the course include placement assistance?",
-        a: "Yes. Techcadd supports students with resume building, mock interviews, and interview preparation to help improve job readiness after course completion.",
+        a: "Yes. techcadd supports students with resume building, mock interviews, and interview preparation to help improve job readiness after course completion.",
       },
       {
         q: "What kind of jobs can I get after learning Python?",
@@ -373,23 +373,23 @@ const python: CourseOverride = {
       },
       {
         q: "Are batch timings flexible for working professionals and college students?",
-        a: "Yes, Techcadd offers flexible batch timings, including options that accommodate college schedules and working professionals' job hours.",
+        a: "Yes, techcadd offers flexible batch timings, including options that accommodate college schedules and working professionals' job hours.",
       },
       {
         q: "Do I need to bring my own laptop for the classes?",
-        a: "It's recommended to have access to a laptop for practice, though this is confirmed with the Techcadd Amritsar centre at the time of enrollment, as lab access may also be available.",
+        a: "It's recommended to have access to a laptop for practice, though this is confirmed with the techcadd Amritsar centre at the time of enrollment, as lab access may also be available.",
       },
       {
         q: "How is this course different from free online Python tutorials?",
-        a: "Unlike self-paced free tutorials, Techcadd's course offers structured learning, hands-on mentorship, doubt-clearing support, real project work, and placement assistance — elements that are hard to replicate through unguided online learning alone.",
+        a: "Unlike self-paced free tutorials, techcadd's course offers structured learning, hands-on mentorship, doubt-clearing support, real project work, and placement assistance — elements that are hard to replicate through unguided online learning alone.",
       },
       {
         q: "Is this course suitable for someone planning to switch careers into tech?",
         a: "Yes. The course is commonly chosen by working professionals looking to transition into tech roles, with a beginner-friendly structure that doesn't assume prior programming experience.",
       },
       {
-        q: "Where is Techcadd's Python training centre located in Amritsar?",
-        a: "Techcadd's Amritsar centre is accessible to students from the city as well as nearby areas like Tarn Taran, Batala, and Ajnala. Exact address and directions are shared at the time of enquiry.",
+        q: "Where is techcadd's Python training centre located in Amritsar?",
+        a: "techcadd's Amritsar centre is accessible to students from the city as well as nearby areas like Tarn Taran, Batala, and Ajnala. Exact address and directions are shared at the time of enquiry.",
       },
     ],
 
@@ -402,12 +402,12 @@ const python: CourseOverride = {
       eyebrow: "Start your Python career journey",
       heading: "🐍 Start Your Python Career Journey —",
       accent: "Right Here in Amritsar",
-      body: "Stop watching free tutorials and never finishing them. Learn Python the structured way — with real mentors, real projects, and real placement support — at Techcadd, Amritsar.",
+      body: "Stop watching free tutorials and never finishing them. Learn Python the structured way — with real mentors, real projects, and real placement support — at techcadd, Amritsar.",
       facts: [
         "Course: Python Programming Training Course",
         "Duration: Flexible (Regular / Fast-Track batches available)",
         "Mode: Classroom (Amritsar Centre) & Online",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
       ],
       assurances: [
         "No spam calls",
@@ -438,13 +438,13 @@ const python: CourseOverride = {
     demo: {
       eyebrow: "Prefer to talk first?",
       heading: "☎️ Prefer to Talk First? Request a Callback",
-      body: "Not ready to fill a form yet? No problem — leave your number and a Techcadd counsellor will call you back to answer your questions, no pressure, no obligation.",
+      body: "Not ready to fill a form yet? No problem — leave your number and a techcadd counsellor will call you back to answer your questions, no pressure, no obligation.",
       action: "Request a Callback",
       note: "✅ No spam calls · ✅ Your details stay private · ✅ Talk to a real trainer, not a bot",
     },
 
     seo: {
-      title: "Python Programming Training Course in Amritsar | Techcadd",
+      title: "Python Programming Training Course in Amritsar | techcadd",
       description:
         "Job-oriented Python Programming Training course in Amritsar for beginners — live projects, flexible batches, doubt-clearing support and placement assistance.",
       keywords: [
@@ -494,22 +494,22 @@ const python: CourseOverride = {
 const java: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 mirrors the primary keyword — "Java Training Course Amritsar" —
          rather than the generic catalogue phrasing. */
       headline: "Java Training Course in",
       accent: "Amritsar",
       tagline:
-        "Techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages.",
+        "techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages.",
       chips: ["4 – 6 months", "Classroom & online", "Beginner"],
-      image: "/images/courses/java.png",
+      image: "/images/courses/java.webp",
     },
 
     overview: {
-      heading: "Java Training in Amritsar – Techcadd",
+      heading: "Java Training in Amritsar – techcadd",
       paragraphs: [
-        "Looking to build a career in software development? Techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages. Java powers everything from Android apps to enterprise banking systems, making it a top skill for anyone entering the IT industry.",
-        "At Techcadd Amritsar, you'll learn Java programming from the ground up — starting with core concepts like OOPs, data types, and control statements, and progressing to advanced topics such as collections, exception handling, multithreading, JDBC, and Java-based frameworks used in real-world projects.",
+        "Looking to build a career in software development? techcadd's Java Training Course in Amritsar is designed for students, graduates, and job seekers who want to master one of the world's most in-demand programming languages. Java powers everything from Android apps to enterprise banking systems, making it a top skill for anyone entering the IT industry.",
+        "At techcadd Amritsar, you'll learn Java programming from the ground up — starting with core concepts like OOPs, data types, and control statements, and progressing to advanced topics such as collections, exception handling, multithreading, JDBC, and Java-based frameworks used in real-world projects.",
         "Our trainers focus on hands-on, project-based learning so you don't just understand Java theoretically — you build real applications, solve coding problems, and prepare for technical interviews. Whether you're a fresher exploring software development or a working professional upgrading your skill set, this course gives you the practical foundation employers in Amritsar's growing IT sector are actively looking for.",
       ],
       checks: [
@@ -528,7 +528,7 @@ const java: CourseOverride = {
     eligibility: {
       heading: "Who Can Do This Java Training in Amritsar?",
       intro:
-        "Techcadd's Java Training Course in Amritsar is built to welcome learners from every academic and professional background — you don't need to be a computer science graduate to start your journey into Java development. Our curriculum begins with the basics and moves step-by-step into advanced concepts, making it suitable for absolute beginners as well as those looking to sharpen existing programming skills.",
+        "techcadd's Java Training Course in Amritsar is built to welcome learners from every academic and professional background — you don't need to be a computer science graduate to start your journey into Java development. Our curriculum begins with the basics and moves step-by-step into advanced concepts, making it suitable for absolute beginners as well as those looking to sharpen existing programming skills.",
       criteria: [
         {
           label: "12th Pass Students (Any Stream)",
@@ -553,7 +553,7 @@ const java: CourseOverride = {
         {
           label: "Working Professionals Looking to Upskill or Switch Careers",
           detail:
-            "Professionals currently working in non-technical roles, or in IT support/testing roles wanting to move into development, will find this course valuable for career transition. Evening and flexible batch options at Techcadd Amritsar make it easy to learn Java without disrupting your current job.",
+            "Professionals currently working in non-technical roles, or in IT support/testing roles wanting to move into development, will find this course valuable for career transition. Evening and flexible batch options at techcadd Amritsar make it easy to learn Java without disrupting your current job.",
         },
         {
           label: "Diploma Holders & Polytechnic Students",
@@ -573,7 +573,7 @@ const java: CourseOverride = {
         {
           label: "No Matter Your Background",
           detail:
-            "Techcadd Amritsar's Java Training Course is structured to take you from zero programming knowledge to job-ready development skills — one concept at a time.",
+            "techcadd Amritsar's Java Training Course is structured to take you from zero programming knowledge to job-ready development skills — one concept at a time.",
         },
       ],
     },
@@ -620,7 +620,7 @@ const java: CourseOverride = {
     whyChoose: {
       heading: "Why This",
       accent: "Program?",
-      body: "Choosing the right training program can make all the difference between simply learning a language and actually becoming job-ready. Here's why Techcadd's Java Training Course in Amritsar stands out as the right choice for your career.",
+      body: "Choosing the right training program can make all the difference between simply learning a language and actually becoming job-ready. Here's why techcadd's Java Training Course in Amritsar stands out as the right choice for your career.",
       reasons: [
         {
           title: "Industry-Relevant, Updated Curriculum",
@@ -663,17 +663,17 @@ const java: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Choose Techcadd for",
+      heading: "Why Choose techcadd for",
       accent: "Java Training in Amritsar?",
-      body: "With so many training institutes claiming to teach programming, choosing the right one matters more than ever. Here's why students and professionals across Amritsar trust Techcadd for their Java training journey.",
+      body: "With so many training institutes claiming to teach programming, choosing the right one matters more than ever. Here's why students and professionals across Amritsar trust techcadd for their Java training journey.",
       reasons: [
         {
           title: "Experienced, Industry-Trained Faculty",
-          body: "At Techcadd, you don't learn from instructors reading off slides — you learn from trainers who understand real-world software development. Our faculty brings practical industry exposure into the classroom, translating complex Java concepts into simple, relatable explanations that actually stick.",
+          body: "At techcadd, you don't learn from instructors reading off slides — you learn from trainers who understand real-world software development. Our faculty brings practical industry exposure into the classroom, translating complex Java concepts into simple, relatable explanations that actually stick.",
         },
         {
           title: "Proven Track Record in Amritsar",
-          body: "Techcadd has built a strong reputation in Amritsar as a training institute that genuinely prepares students for the job market, not just for certificates. Our track record of student success and consistent quality of teaching has made us a trusted name for IT training in the region.",
+          body: "techcadd has built a strong reputation in Amritsar as a training institute that genuinely prepares students for the job market, not just for certificates. Our track record of student success and consistent quality of teaching has made us a trusted name for IT training in the region.",
         },
         {
           title: "Practical, Project-Centric Training Methodology",
@@ -681,7 +681,7 @@ const java: CourseOverride = {
         },
         {
           title: "Small Batch Sizes for Personalized Attention",
-          body: "Unlike overcrowded classrooms where individual doubts get lost, Techcadd maintains focused batch sizes so every student gets adequate attention. This means your questions get answered, your code gets reviewed, and your progress gets tracked — something that's hard to find in large, generic training setups.",
+          body: "Unlike overcrowded classrooms where individual doubts get lost, techcadd maintains focused batch sizes so every student gets adequate attention. This means your questions get answered, your code gets reviewed, and your progress gets tracked — something that's hard to find in large, generic training setups.",
         },
         {
           title: "Career-Oriented Training Beyond Just Syllabus",
@@ -689,23 +689,23 @@ const java: CourseOverride = {
         },
         {
           title: "Well-Equipped Amritsar Training Center",
-          body: "Learning in a proper lab environment matters. Techcadd's Amritsar center is equipped with the systems and setup needed for hands-on coding practice, giving students a professional training environment rather than a makeshift classroom experience.",
+          body: "Learning in a proper lab environment matters. techcadd's Amritsar center is equipped with the systems and setup needed for hands-on coding practice, giving students a professional training environment rather than a makeshift classroom experience.",
         },
         {
           title: "Flexible Learning Options",
-          body: "We understand that students and working professionals have different schedules. Techcadd offers flexible batch timings — including weekend and evening options — so that college students, job seekers, and working professionals in Amritsar can all access quality Java training without disrupting their existing commitments.",
+          body: "We understand that students and working professionals have different schedules. techcadd offers flexible batch timings — including weekend and evening options — so that college students, job seekers, and working professionals in Amritsar can all access quality Java training without disrupting their existing commitments.",
         },
         {
           title: "Doubt-Solving & Continuous Mentorship",
-          body: "Learning to code involves getting stuck — and how quickly you get unstuck determines how fast you progress. At Techcadd, trainers are approachable and available for doubt-clearing sessions, ensuring students don't fall behind or lose motivation when they hit a difficult concept.",
+          body: "Learning to code involves getting stuck — and how quickly you get unstuck determines how fast you progress. At techcadd, trainers are approachable and available for doubt-clearing sessions, ensuring students don't fall behind or lose motivation when they hit a difficult concept.",
         },
         {
           title: "Transparent, Student-First Approach",
-          body: "From day one, Techcadd is upfront about what the course covers, what outcomes to expect, and how the training is structured. There's no vague marketing — just a clear, honest training path designed to take you from beginner to job-ready Java developer.",
+          body: "From day one, techcadd is upfront about what the course covers, what outcomes to expect, and how the training is structured. There's no vague marketing — just a clear, honest training path designed to take you from beginner to job-ready Java developer.",
         },
         {
           title: "A Trusted Local Institute, Not a Faceless Online Platform",
-          body: "Choosing a local institute like Techcadd in Amritsar means you get face-to-face mentorship, a real support system, and accountability that generic online courses simply can't offer — all while learning a skill that's genuinely in demand across the IT industry today.",
+          body: "Choosing a local institute like techcadd in Amritsar means you get face-to-face mentorship, a real support system, and accountability that generic online courses simply can't offer — all while learning a skill that's genuinely in demand across the IT industry today.",
         },
       ],
     },
@@ -732,7 +732,7 @@ const java: CourseOverride = {
           rating: 5,
           meta: "Java Training batch",
           quote:
-            "I joined Techcadd right after finishing my BCA, and honestly, college didn't teach me half of what I learned here in three months. The trainers actually make you code instead of just explaining theory. Cleared two interviews within a month of finishing the course!",
+            "I joined techcadd right after finishing my BCA, and honestly, college didn't teach me half of what I learned here in three months. The trainers actually make you code instead of just explaining theory. Cleared two interviews within a month of finishing the course!",
         },
         {
           name: "Simran Kaur",
@@ -741,7 +741,7 @@ const java: CourseOverride = {
           rating: 5,
           meta: "Java Training batch",
           quote:
-            "I'm from a B.Com background with zero coding knowledge, and I was really nervous about learning Java. The trainers at Techcadd Amritsar broke everything down so simply that I never felt lost. Now I'm applying for junior developer roles with actual confidence.",
+            "I'm from a B.Com background with zero coding knowledge, and I was really nervous about learning Java. The trainers at techcadd Amritsar broke everything down so simply that I never felt lost. Now I'm applying for junior developer roles with actual confidence.",
         },
         {
           name: "Gurpreet Singh",
@@ -768,7 +768,7 @@ const java: CourseOverride = {
           rating: 5,
           meta: "Java Training batch",
           quote:
-            "I was working in a non-IT job and wanted a career switch. Techcadd's Java course gave me the exact foundation I needed — from basics to JDBC and collections. Got placed as a trainee developer within two months of completing the course.",
+            "I was working in a non-IT job and wanted a career switch. techcadd's Java course gave me the exact foundation I needed — from basics to JDBC and collections. Got placed as a trainee developer within two months of completing the course.",
         },
         {
           name: "Manpreet Kaur",
@@ -795,7 +795,7 @@ const java: CourseOverride = {
           rating: 5,
           meta: "Java Training batch",
           quote:
-            "I researched a lot of institutes in Amritsar before joining Techcadd, and I'm so glad I chose them. Small batch size meant the trainer actually knew each student's progress and weak areas personally.",
+            "I researched a lot of institutes in Amritsar before joining techcadd, and I'm so glad I chose them. Small batch size meant the trainer actually knew each student's progress and weak areas personally.",
         },
         {
           name: "Karanveer Singh",
@@ -832,10 +832,10 @@ const java: CourseOverride = {
     faqs: [
       {
         q: "Is this Java course suitable for complete beginners with no coding background?",
-        a: "Yes. Techcadd's Java Training Course in Amritsar is designed to start from the absolute basics, including installation, syntax, and core programming logic. No prior coding experience is required to join.",
+        a: "Yes. techcadd's Java Training Course in Amritsar is designed to start from the absolute basics, including installation, syntax, and core programming logic. No prior coding experience is required to join.",
       },
       {
-        q: "What is the duration of the Java Training Course at Techcadd Amritsar?",
+        q: "What is the duration of the Java Training Course at techcadd Amritsar?",
         a: "The course duration varies based on the batch and learning pace, typically ranging from a few weeks to a few months, covering both fundamentals and advanced Java concepts along with hands-on projects.",
       },
       {
@@ -847,8 +847,8 @@ const java: CourseOverride = {
         a: "Yes. The course is project-based, meaning you'll work on real coding exercises and mini-projects throughout the training, not just theoretical lessons, so you graduate with practical, demonstrable skills.",
       },
       {
-        q: "Does Techcadd offer flexible batch timings for working professionals?",
-        a: "Yes. Techcadd Amritsar offers morning, evening, and weekend batch options, making it easy for working professionals and college students to attend classes around their existing schedules.",
+        q: "Does techcadd offer flexible batch timings for working professionals?",
+        a: "Yes. techcadd Amritsar offers morning, evening, and weekend batch options, making it easy for working professionals and college students to attend classes around their existing schedules.",
       },
       {
         q: "What topics are covered in the Java Training Course?",
@@ -860,7 +860,7 @@ const java: CourseOverride = {
       },
       {
         q: "Do I need to bring my own laptop for training?",
-        a: "Techcadd's Amritsar center is equipped with systems for hands-on lab practice, but students are welcome to bring personal laptops if they prefer practicing on their own device. Please confirm current lab availability with the center directly.",
+        a: "techcadd's Amritsar center is equipped with systems for hands-on lab practice, but students are welcome to bring personal laptops if they prefer practicing on their own device. Please confirm current lab availability with the center directly.",
       },
       {
         q: "Is Java still relevant for jobs in 2026, given so many new languages?",
@@ -868,15 +868,15 @@ const java: CourseOverride = {
       },
       {
         q: "Will I receive a certificate after completing the course?",
-        a: "Yes, students who successfully complete the Java Training Course at Techcadd Amritsar receive a course completion certificate, which can be added to your resume and professional profiles.",
+        a: "Yes, students who successfully complete the Java Training Course at techcadd Amritsar receive a course completion certificate, which can be added to your resume and professional profiles.",
       },
       {
         q: "Can this course help me switch careers from a non-technical field into software development?",
         a: "Yes. Many students join this course specifically to transition into IT from non-technical backgrounds. The beginner-friendly structure combined with practical training makes a career switch achievable.",
       },
       {
-        q: "Does Techcadd provide placement assistance after course completion?",
-        a: "Techcadd focuses on making students job-ready through practical training and interview preparation guidance. For specific placement assistance details, it's best to confirm directly with the Amritsar centre.",
+        q: "Does techcadd provide placement assistance after course completion?",
+        a: "techcadd focuses on making students job-ready through practical training and interview preparation guidance. For specific placement assistance details, it's best to confirm directly with the Amritsar centre.",
       },
     ],
 
@@ -889,21 +889,21 @@ const java: CourseOverride = {
     cta: {
       eyebrow: "Start your Java developer journey",
       heading: "Start Your Java Developer Journey Today —",
-      accent: "Enrol at Techcadd, Amritsar",
+      accent: "Enrol at techcadd, Amritsar",
       body: "Ready to build a career in software development? Whether you're a student, graduate, or job seeker, our expert-led Java training gives you the practical, hands-on skills employers are actively hiring for. Limited seats per batch — enquire now to secure your spot.",
       /* The Course Details table from the brief, read as a fact list. */
       facts: [
         "Course: Java Training Course",
         "Duration: Flexible (Weeks to Months, based on batch & pace)",
         "Mode: Offline (Classroom Training)",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Batch Timings: Morning / Evening / Weekend (Flexible)",
         "Eligibility: 12th Pass, Graduates, Job Seekers, Working Professionals — No Prior Coding Experience Required",
       ],
       assurances: [
         "No spam — our team calls only to guide, not to pressure",
         "Get honest answers about course fit, duration & career scope",
-        "Speak directly with a Techcadd Amritsar counsellor",
+        "Speak directly with a techcadd Amritsar counsellor",
         "100% free consultation, zero commitment required",
       ],
       formTitle: "📩 Quick Enquiry Form",
@@ -931,13 +931,13 @@ const java: CourseOverride = {
     demo: {
       eyebrow: "Prefer to talk now?",
       heading: "☎️ Prefer to Talk Now? Call Us for Instant Guidance",
-      body: "Visit us at Techcadd, Amritsar — or call and speak to a counsellor right away. Your Java developer career starts with one conversation; let's have it today.",
+      body: "Visit us at techcadd, Amritsar — or call and speak to a counsellor right away. Your Java developer career starts with one conversation; let's have it today.",
       action: "Request a Callback",
-      note: "✅ No spam — our team calls only to guide, not to pressure · ✅ Speak directly with a Techcadd Amritsar counsellor · ✅ 100% free consultation, zero commitment required",
+      note: "✅ No spam — our team calls only to guide, not to pressure · ✅ Speak directly with a techcadd Amritsar counsellor · ✅ 100% free consultation, zero commitment required",
     },
 
     seo: {
-      title: "Java Training Course in Amritsar | Techcadd",
+      title: "Java Training Course in Amritsar | techcadd",
       description:
         "Java Training Course in Amritsar — core Java, OOPs, collections, multithreading & JDBC with hands-on projects, flexible batches and interview prep. Enquire now.",
       keywords: [
@@ -989,7 +989,7 @@ const java: CourseOverride = {
 const cTraining: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 mirrors the primary keyword — "C Training in Amritsar" — rather
          than the generic catalogue phrasing. */
       headline: "C Training Course in",
@@ -997,7 +997,7 @@ const cTraining: CourseOverride = {
       tagline:
         "C Training is a beginner-friendly and career-focused program designed for students, graduates, job seekers, and freshers who want to start their journey in the IT field by understanding core programming concepts.",
       chips: ["Flexible batches", "Classroom & practical", "Beginner to advanced"],
-      image: "/images/courses/c-cpp.png",
+      image: "/images/courses/c-cpp.webp",
     },
 
     overview: {
@@ -1006,7 +1006,7 @@ const cTraining: CourseOverride = {
         "C Training is a beginner-friendly and career-focused program designed for students, graduates, job seekers, and freshers who want to start their journey in the IT field by understanding core programming concepts. This course introduces learners to the fundamentals of the C programming language, including variables, data types, operators, loops, functions, arrays, pointers, and memory management.",
         "If you are searching for C Training in Amritsar or want to build a strong foundation in programming, this program helps you develop essential logic-building and problem-solving skills. It is not limited to theory; instead, it focuses heavily on practical coding exercises and hands-on practice, allowing students to understand real programming environments effectively.",
         "This training is especially useful for 12th pass students, BCA/IT students, engineering beginners, and job seekers who want to move towards software development, web development, or advanced programming languages in the future.",
-        "Techcadd's student-friendly approach ensures step-by-step learning guidance so that every learner can confidently understand programming basics and build a strong foundation for a successful IT career in Amritsar and beyond.",
+        "techcadd's student-friendly approach ensures step-by-step learning guidance so that every learner can confidently understand programming basics and build a strong foundation for a successful IT career in Amritsar and beyond.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -1017,7 +1017,7 @@ const cTraining: CourseOverride = {
     },
 
     curriculumNote:
-      "A structured C Training course in Amritsar should help students move from basic programming concepts to practical coding and problem-solving. Techcadd's training approach can help beginners understand how programs are designed, written, tested, debugged, and executed.",
+      "A structured C Training course in Amritsar should help students move from basic programming concepts to practical coding and problem-solving. techcadd's training approach can help beginners understand how programs are designed, written, tested, debugged, and executed.",
 
     /* Seven starting points plus the two lines that close the section in the
        source copy, kept as an eighth tile so nothing from the brief is lost. */
@@ -1057,9 +1057,9 @@ const cTraining: CourseOverride = {
             "You do not need to be an expert programmer to start learning C. Basic computer knowledge, interest in technology, and regular practice are enough to begin. C training can start with simple programming concepts before progressing towards advanced topics. A structured C programming course for beginners in Amritsar can help learners understand coding step by step through examples, exercises, and practical projects.",
         },
         {
-          label: "Who Should Choose Techcadd's C Training?",
+          label: "Who Should Choose techcadd's C Training?",
           detail:
-            "Techcadd's program can be considered by learners who want a structured approach to learning C programming and prefer practical, career-focused training. The ideal learner is someone who is willing to practise regularly, complete coding assignments, work on projects, understand programming logic, and improve problem-solving skills. Whether you are a 12th-pass student, college student, graduate, job seeker, working professional, or beginner, C programming can be developed as a valuable technical skill when supported by consistent practice and real-world application.",
+            "techcadd's program can be considered by learners who want a structured approach to learning C programming and prefer practical, career-focused training. The ideal learner is someone who is willing to practise regularly, complete coding assignments, work on projects, understand programming logic, and improve problem-solving skills. Whether you are a 12th-pass student, college student, graduate, job seeker, working professional, or beginner, C programming can be developed as a valuable technical skill when supported by consistent practice and real-world application.",
         },
         {
           label: "Searching for C Training in Amritsar?",
@@ -1074,7 +1074,7 @@ const cTraining: CourseOverride = {
      * "What you walk away with" note. The generated line reads the span
      * straight out of the seed, and this course is not sold as a ladder of
      * fixed durations — the brief gives the duration as "As per the current
-     * Techcadd course schedule", which is why the tracks table is off below.
+     * techcadd course schedule", which is why the tracks table is off below.
      * So the note names what the student leaves holding instead of how long
      * they sat for. The heading, the intro and the four drivers are the
      * generated copy unchanged, so the rest of the section renders as it did.
@@ -1110,7 +1110,7 @@ const cTraining: CourseOverride = {
     whyChoose: {
       heading: "Why This",
       accent: "Program?",
-      body: "Choosing the right C Training course in Amritsar can help learners develop practical programming skills and prepare for opportunities in software development and technology. C is a foundational programming language that helps students understand programming logic, problem-solving, data types, operators, functions, arrays, pointers, structures, and memory management. Techcadd's C Training program is designed to provide learners with a strong foundation in programming concepts through structured lessons, practical exercises, assignments, and coding practice.",
+      body: "Choosing the right C Training course in Amritsar can help learners develop practical programming skills and prepare for opportunities in software development and technology. C is a foundational programming language that helps students understand programming logic, problem-solving, data types, operators, functions, arrays, pointers, structures, and memory management. techcadd's C Training program is designed to provide learners with a strong foundation in programming concepts through structured lessons, practical exercises, assignments, and coding practice.",
       reasons: [
         {
           title: "Learn Programming Skills That Businesses Use",
@@ -1118,7 +1118,7 @@ const cTraining: CourseOverride = {
         },
         {
           title: "Practical Learning for Beginners",
-          body: "Many students searching for C Training classes in Amritsar are beginning their programming journey. A good program should therefore explain concepts in a simple, clear, and structured manner. Techcadd's approach is suitable for beginners who want to gradually move from basic programming concepts to practical implementation. Students can work through coding exercises, assignments, logic-building questions, and small programming projects.",
+          body: "Many students searching for C Training classes in Amritsar are beginning their programming journey. A good program should therefore explain concepts in a simple, clear, and structured manner. techcadd's approach is suitable for beginners who want to gradually move from basic programming concepts to practical implementation. Students can work through coding exercises, assignments, logic-building questions, and small programming projects.",
         },
         {
           title: "Career-Focused Training",
@@ -1138,28 +1138,28 @@ const cTraining: CourseOverride = {
         },
         {
           title: "Build a Strong Programming Foundation",
-          body: "Programming languages and technologies continue to evolve, but fundamental programming concepts remain important. C helps learners understand the core principles of programming, including logic building, memory usage, functions, data structures, and program execution. Therefore, the goal of a good C Training program should not simply be to teach syntax. It should help learners develop a strong programming foundation and the ability to approach problems logically. For students searching for a job-oriented C Training course in Amritsar, Techcadd provides a structured learning path focused on programming fundamentals, practical coding skills, problem-solving, and technical development.",
+          body: "Programming languages and technologies continue to evolve, but fundamental programming concepts remain important. C helps learners understand the core principles of programming, including logic building, memory usage, functions, data structures, and program execution. Therefore, the goal of a good C Training program should not simply be to teach syntax. It should help learners develop a strong programming foundation and the ability to approach problems logically. For students searching for a job-oriented C Training course in Amritsar, techcadd provides a structured learning path focused on programming fundamentals, practical coding skills, problem-solving, and technical development.",
         },
       ],
     },
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Choose Techcadd for",
+      heading: "Why Choose techcadd for",
       accent: "Training in Amritsar?",
-      body: "Choosing the right institute is an important step when you are planning to pursue professional training in Amritsar. A practical and continuously evolving field requires more than classroom theory. Students need structured learning, practical exposure, guidance, and an understanding of how their skills are used by real businesses. Techcadd focuses on providing students with a structured and career-oriented learning environment where they can understand the fundamentals of their chosen field and gradually develop practical skills.",
+      body: "Choosing the right institute is an important step when you are planning to pursue professional training in Amritsar. A practical and continuously evolving field requires more than classroom theory. Students need structured learning, practical exposure, guidance, and an understanding of how their skills are used by real businesses. techcadd focuses on providing students with a structured and career-oriented learning environment where they can understand the fundamentals of their chosen field and gradually develop practical skills.",
       reasons: [
         {
           title: "Practical and Student-Focused Learning",
-          body: "One of the key reasons students consider Techcadd is its focus on practical learning. Concepts become easier to understand when students can connect them with real-world situations. The training can cover important topics, tools, techniques, and industry practices. Students can work on exercises, assignments, project ideas, practical activities, and other tasks to strengthen their understanding.",
+          body: "One of the key reasons students consider techcadd is its focus on practical learning. Concepts become easier to understand when students can connect them with real-world situations. The training can cover important topics, tools, techniques, and industry practices. Students can work on exercises, assignments, project ideas, practical activities, and other tasks to strengthen their understanding.",
         },
         {
           title: "Suitable for Beginners",
-          body: "You do not need to be an expert in technology or have advanced knowledge to begin learning. Students from different educational backgrounds can start with the fundamentals and progressively move towards advanced concepts. For learners searching for a professional training course for beginners in Amritsar, a structured learning path can make the subject easier to understand. Techcadd aims to help learners build their knowledge step by step rather than overwhelming them with complex terminology from the beginning.",
+          body: "You do not need to be an expert in technology or have advanced knowledge to begin learning. Students from different educational backgrounds can start with the fundamentals and progressively move towards advanced concepts. For learners searching for a professional training course for beginners in Amritsar, a structured learning path can make the subject easier to understand. techcadd aims to help learners build their knowledge step by step rather than overwhelming them with complex terminology from the beginning.",
         },
         {
           title: "Career-Oriented Approach",
-          body: "Students usually choose professional training because they want to develop skills that can support their career goals. Techcadd's program focuses on building knowledge across multiple areas so learners can identify the field that best matches their interests. Depending on their skills and experience, learners can explore different career paths and professional opportunities in their chosen field.",
+          body: "Students usually choose professional training because they want to develop skills that can support their career goals. techcadd's program focuses on building knowledge across multiple areas so learners can identify the field that best matches their interests. Depending on their skills and experience, learners can explore different career paths and professional opportunities in their chosen field.",
         },
         {
           title: "Learn Multiple Professional Skills",
@@ -1171,7 +1171,7 @@ const cTraining: CourseOverride = {
         },
         {
           title: "Useful for Freelancers and Entrepreneurs",
-          body: "Techcadd's training can also be useful for learners who do not want to follow only a traditional employment path. Freelancers can develop skills that may later be offered as professional services, while entrepreneurs can use their knowledge to better understand business operations, customer requirements, branding, online visibility, and growth opportunities.",
+          body: "techcadd's training can also be useful for learners who do not want to follow only a traditional employment path. Freelancers can develop skills that may later be offered as professional services, while entrepreneurs can use their knowledge to better understand business operations, customer requirements, branding, online visibility, and growth opportunities.",
         },
         {
           title: "Learn with a Local Perspective",
@@ -1179,7 +1179,7 @@ const cTraining: CourseOverride = {
         },
         {
           title: "A Foundation for Continuous Growth",
-          body: "Professional fields change quickly. New tools, technologies, processes, and industry practices continue to evolve. Therefore, students should aim to develop adaptable skills rather than simply memorizing concepts. Techcadd's structured approach can help learners build foundational knowledge that they can continue developing as new technologies and professional trends emerge. For students looking for a job-oriented training course in Amritsar, Techcadd offers a practical learning path designed to help beginners understand important concepts, develop useful skills, work on practical activities, and move towards their career goals with greater confidence.",
+          body: "Professional fields change quickly. New tools, technologies, processes, and industry practices continue to evolve. Therefore, students should aim to develop adaptable skills rather than simply memorizing concepts. techcadd's structured approach can help learners build foundational knowledge that they can continue developing as new technologies and professional trends emerge. For students looking for a job-oriented training course in Amritsar, techcadd offers a practical learning path designed to help beginners understand important concepts, develop useful skills, work on practical activities, and move towards their career goals with greater confidence.",
         },
         {
           title: "What Students Can Look for in C Training",
@@ -1211,7 +1211,7 @@ const cTraining: CourseOverride = {
           rating: 5,
           meta: "Practical Learning",
           quote:
-            "I joined Techcadd to learn C programming from the basics. The concepts were explained clearly, and the practical assignments helped me apply what I learned. I would recommend this type of training to students in Amritsar who want to build programming skills.",
+            "I joined techcadd to learn C programming from the basics. The concepts were explained clearly, and the practical assignments helped me apply what I learned. I would recommend this type of training to students in Amritsar who want to build programming skills.",
         },
         {
           name: "Sample Student Review",
@@ -1337,8 +1337,8 @@ const cTraining: CourseOverride = {
         a: "C programming is mainly used as a foundation for software development, embedded programming, system programming, and academic or technical projects. Learners may use their skills for programming assignments, basic software projects, or further specialization. Building a portfolio and gaining practical experience are important before offering professional programming services.",
       },
       {
-        q: "Why choose Techcadd for C training in Amritsar?",
-        a: "Students considering Techcadd can look for a structured, practical, and career-focused learning approach. The program is designed to help learners understand important C programming concepts, practise coding regularly, complete practical exercises, work on projects, and build a foundation for further programming development.",
+        q: "Why choose techcadd for C training in Amritsar?",
+        a: "Students considering techcadd can look for a structured, practical, and career-focused learning approach. The program is designed to help learners understand important C programming concepts, practise coding regularly, complete practical exercises, work on projects, and build a foundation for further programming development.",
       },
       {
         q: "Is C training useful for students and businesses in Amritsar?",
@@ -1362,22 +1362,22 @@ const cTraining: CourseOverride = {
       },
     ],
 
-    /* The brief states the duration as "As per the current Techcadd course
+    /* The brief states the duration as "As per the current techcadd course
        schedule" rather than fixed 3 / 6 / 9 month tiers, so the derived
        duration-tracks table is switched off; the course details in the enquiry
        section below carry the real answer instead. */
     tracks: false,
 
     cta: {
-      eyebrow: "Start your C training journey with Techcadd",
+      eyebrow: "Start your C training journey with techcadd",
       heading: "Start Your C Training Journey —",
       accent: "Enquire About the Course in Amritsar",
-      body: "Ready to build a strong foundation in programming and explore opportunities in software development? Techcadd's C Training Course in Amritsar is designed for students, graduates, beginners, job seekers, and aspiring programmers who want to learn the fundamentals of C programming through practical training. Learn important concepts such as variables, data types, operators, conditional statements, loops, functions, arrays, strings, pointers, structures, file handling, and basic problem-solving through a structured and practical learning approach.",
+      body: "Ready to build a strong foundation in programming and explore opportunities in software development? techcadd's C Training Course in Amritsar is designed for students, graduates, beginners, job seekers, and aspiring programmers who want to learn the fundamentals of C programming through practical training. Learn important concepts such as variables, data types, operators, conditional statements, loops, functions, arrays, strings, pointers, structures, file handling, and basic problem-solving through a structured and practical learning approach.",
       facts: [
         "Course Name: C Training Course",
-        "Centre: Techcadd – Amritsar",
+        "Centre: techcadd – Amritsar",
         "Mode: Classroom / practical training",
-        "Duration: As per the current Techcadd course schedule",
+        "Duration: As per the current techcadd course schedule",
         "Level: Beginner to advanced",
         "Suitable For: School students, 12th-pass students, graduates, beginners, job seekers and aspiring programmers",
         "Learning Focus: Programming fundamentals, coding practice, logical thinking and project-based learning",
@@ -1389,7 +1389,7 @@ const cTraining: CourseOverride = {
       ],
       formTitle: "Request a Callback",
       formNote:
-        "Fill in your details and the Techcadd team can contact you to discuss the course, current batch availability, curriculum, duration, fees, training mode, and other admission-related information.",
+        "Fill in your details and the techcadd team can contact you to discuss the course, current batch availability, curriculum, duration, fees, training mode, and other admission-related information.",
       submitLabel: "Get Course Information",
       placeholders: {
         name: "Name",
@@ -1411,7 +1411,7 @@ const cTraining: CourseOverride = {
 
     demo: {
       eyebrow: "Get course information",
-      heading: "Interested in joining? Request a callback from Techcadd today.",
+      heading: "Interested in joining? Request a callback from techcadd today.",
       body: "Get the information you need before making your decision — including course curriculum, batch timings, fees, duration, practical training and admission process.",
       action: "Request a Callback",
       note: "Course curriculum · Batch timings · Fees · Duration · Practical training · Admission process",
@@ -1420,7 +1420,7 @@ const cTraining: CourseOverride = {
     /* The C brief carries no keyword report of its own, so the metadata below
        is built from the search phrases the brief itself repeats. */
     seo: {
-      title: "C Training Course in Amritsar | Techcadd",
+      title: "C Training Course in Amritsar | techcadd",
       description:
         "Beginner-friendly, job-oriented C Training course in Amritsar — programming fundamentals, pointers, file handling, practical coding exercises and project work.",
       keywords: [
@@ -1446,7 +1446,7 @@ const cTraining: CourseOverride = {
 
 /**
  * Source copy: the Amritsar Kotlin brief (overview, eight eligibility personas
- * plus the beginners note, the "why Techcadd" argument, twelve learning blocks
+ * plus the beginners note, the "why techcadd" argument, twelve learning blocks
  * with their toolchain and project list, ten sample student reviews, sixteen
  * FAQs and the CTA/enquiry section with its course-details table). The twelve
  * learning blocks, the tool list and the project list live in `course-data.ts`
@@ -1460,7 +1460,7 @@ const cTraining: CourseOverride = {
 const kotlin: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 mirrors the primary keyword — "Kotlin Training in Amritsar" —
          rather than the generic catalogue phrasing. */
       headline: "Kotlin Training in",
@@ -1470,16 +1470,16 @@ const kotlin: CourseOverride = {
       chips: ["Flexible batches", "Classroom & online", "Beginner to advanced"],
       /* Kotlin has no render of its own yet, so the hero keeps the category
          image the builder would have chosen. */
-      image: "/images/categories/programming.png",
+      image: "/images/categories/programming.webp",
     },
 
     overview: {
       heading: "Kotlin Training in Amritsar Overview",
       paragraphs: [
-        "Looking for a Kotlin training in Amritsar that helps you build strong Android development and modern programming skills? Techcadd offers a student-focused learning path designed for 12th-pass students, graduates, job seekers, working professionals, and anyone interested in starting a career in mobile app development.",
+        "Looking for a Kotlin training in Amritsar that helps you build strong Android development and modern programming skills? techcadd offers a student-focused learning path designed for 12th-pass students, graduates, job seekers, working professionals, and anyone interested in starting a career in mobile app development.",
         "Kotlin has become one of the most preferred programming languages for Android development, widely used by startups, IT companies, and app development agencies. A structured Kotlin training course helps you understand core programming concepts, object-oriented programming, Android app development basics, UI design, APIs, and real-world project building. In Amritsar, demand for mobile app developers is growing as local businesses and startups increasingly invest in digital products and mobile applications.",
-        "At Techcadd, the focus is on practical, hands-on learning rather than just theory. Students work on real coding exercises, mini-projects, and app development tasks that help them build confidence and job-ready skills. The training is designed to prepare learners for entry-level Android developer roles, internships, freelancing opportunities, and further advanced development learning.",
-        "If your goal is to learn Kotlin in Amritsar and build a strong foundation in Android development, Techcadd provides a structured, career-oriented environment focused on skills, practice, and professional growth.",
+        "At techcadd, the focus is on practical, hands-on learning rather than just theory. Students work on real coding exercises, mini-projects, and app development tasks that help them build confidence and job-ready skills. The training is designed to prepare learners for entry-level Android developer roles, internships, freelancing opportunities, and further advanced development learning.",
+        "If your goal is to learn Kotlin in Amritsar and build a strong foundation in Android development, techcadd provides a structured, career-oriented environment focused on skills, practice, and professional growth.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -1543,7 +1543,7 @@ const kotlin: CourseOverride = {
         {
           label: "Is This Course Suitable for Beginners?",
           detail:
-            "Yes. A beginner-friendly Kotlin training course in Amritsar should start from programming basics and gradually move toward Android app development and real-world projects. You should not feel that you need advanced coding knowledge before joining. If you are a 12th-pass student, graduate, fresher, job seeker, working professional, freelancer, entrepreneur, or career switcher, Techcadd can be positioned as a practical learning option for building strong Kotlin development skills with a career-focused approach. The most important requirement is not prior experience — it is consistent practice, logical thinking, and a willingness to build real applications step by step.",
+            "Yes. A beginner-friendly Kotlin training course in Amritsar should start from programming basics and gradually move toward Android app development and real-world projects. You should not feel that you need advanced coding knowledge before joining. If you are a 12th-pass student, graduate, fresher, job seeker, working professional, freelancer, entrepreneur, or career switcher, techcadd can be positioned as a practical learning option for building strong Kotlin development skills with a career-focused approach. The most important requirement is not prior experience — it is consistent practice, logical thinking, and a willingness to build real applications step by step.",
         },
       ],
     },
@@ -1553,7 +1553,7 @@ const kotlin: CourseOverride = {
      * "What you walk away with" note. The generated line reads the span
      * straight out of the seed, and this course is not sold as a ladder of
      * fixed durations — the brief says to confirm the current batch duration
-     * with Techcadd before enrolment, which is why the tracks table is off
+     * with techcadd before enrolment, which is why the tracks table is off
      * below. So the note names what the student leaves holding instead of how
      * long they sat for. The heading, the intro and the four drivers are the
      * generated copy unchanged, so the rest of the section renders as it did.
@@ -1585,9 +1585,9 @@ const kotlin: CourseOverride = {
     },
 
     whyChoose: {
-      heading: "Why Techcadd for a Kotlin",
+      heading: "Why techcadd for a Kotlin",
       accent: "Training in Amritsar?",
-      body: "Choosing the right institute is an important decision when you are investing time and money in a Kotlin training course in Amritsar. Students should look beyond advertisements and compare factors such as practical coding exposure, curriculum structure, trainer guidance, learning environment, real-time projects, career support, and accessibility. Techcadd is a training centre offering IT and career-oriented training, including Kotlin programming. For students looking for classroom-based professional training in Amritsar, the current centre location, batch availability, and facilities should be confirmed directly with Techcadd before enrolment.",
+      body: "Choosing the right institute is an important decision when you are investing time and money in a Kotlin training course in Amritsar. Students should look beyond advertisements and compare factors such as practical coding exposure, curriculum structure, trainer guidance, learning environment, real-time projects, career support, and accessibility. techcadd is a training centre offering IT and career-oriented training, including Kotlin programming. For students looking for classroom-based professional training in Amritsar, the current centre location, batch availability, and facilities should be confirmed directly with techcadd before enrolment.",
       reasons: [
         {
           title: "Practical Coding Instead of Only Theory",
@@ -1595,7 +1595,7 @@ const kotlin: CourseOverride = {
         },
         {
           title: "A Course Designed for Different Career Goals",
-          body: "Not every student joins Kotlin training for the same reason. One learner may want to become an Android developer. Another may aim for a software development job in an IT company. Someone else may want to build mobile apps for freelancing, start a tech startup, or enhance their programming skills for better job opportunities. That is why students should understand different career paths before choosing a course. Techcadd can provide a learning environment where beginners can develop foundational programming knowledge and gradually move toward advanced Kotlin concepts such as object-oriented programming, Android app development, APIs, and project-based development.",
+          body: "Not every student joins Kotlin training for the same reason. One learner may want to become an Android developer. Another may aim for a software development job in an IT company. Someone else may want to build mobile apps for freelancing, start a tech startup, or enhance their programming skills for better job opportunities. That is why students should understand different career paths before choosing a course. techcadd can provide a learning environment where beginners can develop foundational programming knowledge and gradually move toward advanced Kotlin concepts such as object-oriented programming, Android app development, APIs, and project-based development.",
         },
         {
           title: "Local Learning Advantage in Amritsar",
@@ -1611,15 +1611,15 @@ const kotlin: CourseOverride = {
         },
         {
           title: "Support for Beginners",
-          body: "Many students hesitate before joining programming courses because they believe coding is too difficult. In reality, Kotlin is considered a beginner-friendly language compared to many traditional programming languages. With step-by-step guidance, students can learn variables, loops, functions, classes, objects, and app development gradually. What matters most is consistency, practice, logical thinking, and willingness to solve errors. Techcadd can be considered by students who want structured classroom learning instead of trying to learn programming alone from scattered online resources.",
+          body: "Many students hesitate before joining programming courses because they believe coding is too difficult. In reality, Kotlin is considered a beginner-friendly language compared to many traditional programming languages. With step-by-step guidance, students can learn variables, loops, functions, classes, objects, and app development gradually. What matters most is consistency, practice, logical thinking, and willingness to solve errors. techcadd can be considered by students who want structured classroom learning instead of trying to learn programming alone from scattered online resources.",
         },
         {
           title: "A Better Way to Choose Your Course",
           body: "Before enrolling in any Kotlin training course in Amritsar, students should ask: Does the course cover Kotlin fundamentals and advanced topics? Is there hands-on coding practice in every session? Will students build real Android applications? Are industry-relevant tools and frameworks included? Is the course suitable for absolute beginners? Does the trainer provide doubt-solving support? Are projects included in the curriculum? Is the learning schedule flexible for students? Is the institute easily accessible in Amritsar? Can students see practical coding environments before joining?",
         },
         {
-          title: "Why Choose Techcadd?",
-          body: "For students searching specifically for a Kotlin training course in Amritsar, Techcadd offers an IT skill-development environment that can be considered by learners looking for structured training. Students should confirm the current Amritsar centre location, course syllabus, trainer details, batch schedule, and facilities directly before enrolment. The real value of any programming course depends on consistent practice, project development, and problem-solving ability. Students who actively code, build apps, and complete assignments will gain the most benefit. If your goal is to start a career in Android development, improve programming skills, or enter the IT industry, Techcadd's Kotlin training in Amritsar can be considered a practical and career-focused learning option.",
+          title: "Why Choose techcadd?",
+          body: "For students searching specifically for a Kotlin training course in Amritsar, techcadd offers an IT skill-development environment that can be considered by learners looking for structured training. Students should confirm the current Amritsar centre location, course syllabus, trainer details, batch schedule, and facilities directly before enrolment. The real value of any programming course depends on consistent practice, project development, and problem-solving ability. Students who actively code, build apps, and complete assignments will gain the most benefit. If your goal is to start a career in Android development, improve programming skills, or enter the IT industry, techcadd's Kotlin training in Amritsar can be considered a practical and career-focused learning option.",
         },
       ],
     },
@@ -1646,7 +1646,7 @@ const kotlin: CourseOverride = {
           rating: 5,
           meta: "Career-Focused Learning",
           quote:
-            "I joined Techcadd to learn after graduation. I liked that the training focused on practical concepts instead of only theory. The structured approach helped me understand programming concepts and gave me opportunities to practise what I learned.",
+            "I joined techcadd to learn after graduation. I liked that the training focused on practical concepts instead of only theory. The structured approach helped me understand programming concepts and gave me opportunities to practise what I learned.",
         },
         {
           name: "Sample Student",
@@ -1740,7 +1740,7 @@ const kotlin: CourseOverride = {
         a: "A Kotlin training course in Amritsar teaches students how to develop modern applications using the Kotlin programming language. Kotlin is widely used for Android app development and is known for being concise, safe, and fully compatible with Java. Training typically includes programming basics, object-oriented concepts, Android development fundamentals, and real-world app building.",
       },
       {
-        q: "Who can join a Kotlin training at Techcadd?",
+        q: "Who can join a Kotlin training at techcadd?",
         a: "Students after 12th, graduates, freshers, IT students, engineering students, job seekers, and working professionals can join Kotlin training. Anyone interested in mobile app development or software programming can start learning Kotlin, even without prior coding experience.",
       },
       {
@@ -1777,7 +1777,7 @@ const kotlin: CourseOverride = {
       },
       {
         q: "Is classroom training available for Kotlin in Amritsar?",
-        a: "Students can enquire about classroom-based Kotlin training in Amritsar for better interaction, hands-on practice, and direct guidance from trainers. Techcadd's current classroom availability, centre address, and batch schedule should be confirmed directly before enrolment.",
+        a: "Students can enquire about classroom-based Kotlin training in Amritsar for better interaction, hands-on practice, and direct guidance from trainers. techcadd's current classroom availability, centre address, and batch schedule should be confirmed directly before enrolment.",
       },
       {
         q: "What projects will I build in Kotlin training?",
@@ -1796,8 +1796,8 @@ const kotlin: CourseOverride = {
         a: "A certificate alone is not enough. Employers look for practical skills, coding ability, real projects, problem-solving skills, and understanding of Android development concepts. A strong portfolio is more important than certification alone.",
       },
       {
-        q: "Why choose Techcadd for Kotlin training in Amritsar?",
-        a: "Techcadd can be considered for Kotlin training because of its structured learning approach, practical focus, and local training availability. Students should always review the latest syllabus, trainer experience, centre location, and lab facilities before enrolling to ensure it matches their career goals.",
+        q: "Why choose techcadd for Kotlin training in Amritsar?",
+        a: "techcadd can be considered for Kotlin training because of its structured learning approach, practical focus, and local training availability. Students should always review the latest syllabus, trainer experience, centre location, and lab facilities before enrolling to ensure it matches their career goals.",
       },
     ],
 
@@ -1808,16 +1808,16 @@ const kotlin: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Start your Kotlin training journey with Techcadd",
+      eyebrow: "Start your Kotlin training journey with techcadd",
       heading: "Ready to Learn Kotlin",
       accent: "in Amritsar?",
-      body: "Build strong programming skills with Techcadd and take the next step toward a career in Android and software development. Whether you are a student, fresher, job seeker, or working professional, you can enquire about the program and check whether it matches your learning goals.",
+      body: "Build strong programming skills with techcadd and take the next step toward a career in Android and software development. Whether you are a student, fresher, job seeker, or working professional, you can enquire about the program and check whether it matches your learning goals.",
       facts: [
         "Course: Kotlin Training Course",
-        "Location: Techcadd, Amritsar",
-        "Centre: Amritsar (confirm exact branch location with Techcadd)",
-        "Mode: Classroom / available learning options — confirm current availability with Techcadd",
-        "Duration: Confirm the current batch duration with Techcadd before enrolment",
+        "Location: techcadd, Amritsar",
+        "Centre: Amritsar (confirm exact branch location with techcadd)",
+        "Mode: Classroom / available learning options — confirm current availability with techcadd",
+        "Duration: Confirm the current batch duration with techcadd before enrolment",
         "Suitable For: Students, graduates, freshers, job seekers, professionals and career switchers",
       ],
       assurances: [
@@ -1828,7 +1828,7 @@ const kotlin: CourseOverride = {
       ],
       formTitle: "Request a Callback",
       formNote:
-        "Fill in your details and the Techcadd team can contact you to guide you about the Kotlin training program and help you choose the right batch.",
+        "Fill in your details and the techcadd team can contact you to guide you about the Kotlin training program and help you choose the right batch.",
       submitLabel: "Request a Callback",
       placeholders: {
         name: "Full Name",
@@ -1859,7 +1859,7 @@ const kotlin: CourseOverride = {
     /* The Kotlin brief carries no keyword report of its own, so the metadata
        below is built from the search phrases the brief itself repeats. */
     seo: {
-      title: "Kotlin Training Course in Amritsar | Techcadd",
+      title: "Kotlin Training Course in Amritsar | techcadd",
       description:
         "Career-focused Kotlin training in Amritsar — programming fundamentals, Android app development, APIs, databases and real project work for beginners upwards.",
       keywords: [
@@ -1885,7 +1885,7 @@ const kotlin: CourseOverride = {
 
 /**
  * Source copy: the Amritsar Web Designing brief (overview, seven eligibility
- * personas, the "why Techcadd" argument, thirteen learning blocks with their
+ * personas, the "why techcadd" argument, thirteen learning blocks with their
  * toolchain, ten student reviews, twelve FAQs, the CTA/enquiry section with its
  * course-details table, and the keyword/GEO report). The thirteen learning
  * blocks and the tool list live in `course-data.ts` instead, because they are
@@ -1895,23 +1895,23 @@ const kotlin: CourseOverride = {
 const webDesigning: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 mirrors the primary keyword — "Web Designing Training course
          Amritsar" — rather than the generic catalogue phrasing. */
       headline: "Web Designing Training in",
       accent: "Amritsar",
       tagline:
-        "Techcadd's Web Designing Training course in Amritsar is designed for students, graduates, and job seekers who want to master the art and science of creating stunning, functional websites.",
+        "techcadd's Web Designing Training course in Amritsar is designed for students, graduates, and job seekers who want to master the art and science of creating stunning, functional websites.",
       chips: ["2 – 3 months", "Classroom & flexible batches", "Beginner"],
-      image: "/images/courses/web-designing.png",
+      image: "/images/courses/web-designing.webp",
     },
 
     overview: {
-      heading: "Web Designing Training in Amritsar – Techcadd",
+      heading: "Web Designing Training in Amritsar – techcadd",
       paragraphs: [
-        "Looking to build a career in web design? Techcadd's Web Designing Training course in Amritsar is designed for students, graduates, and job seekers who want to master the art and science of creating stunning, functional websites. This hands-on program covers everything from HTML, CSS, and JavaScript fundamentals to responsive design, UI/UX principles, and modern tools like Figma, Adobe XD, WordPress, and Bootstrap.",
+        "Looking to build a career in web design? techcadd's Web Designing Training course in Amritsar is designed for students, graduates, and job seekers who want to master the art and science of creating stunning, functional websites. This hands-on program covers everything from HTML, CSS, and JavaScript fundamentals to responsive design, UI/UX principles, and modern tools like Figma, Adobe XD, WordPress, and Bootstrap.",
         "Whether you're a 12th-pass student exploring career options, a graduate looking to upskill, or a working professional wanting to switch to a creative-tech career, this course meets you where you are. Amritsar's growing IT and freelancing ecosystem makes web designing one of the most in-demand skills right now — for agencies, startups, and freelance clients alike.",
-        "At Techcadd, learning goes beyond theory. You'll build real websites, work on live projects, and create a portfolio that actually gets you hired or helps you freelance confidently. Our Amritsar-based trainers bring industry experience straight into the classroom, ensuring you learn what employers and clients are actually looking for today.",
+        "At techcadd, learning goes beyond theory. You'll build real websites, work on live projects, and create a portfolio that actually gets you hired or helps you freelance confidently. Our Amritsar-based trainers bring industry experience straight into the classroom, ensuring you learn what employers and clients are actually looking for today.",
         "Ready to design your future? Let's build it together.",
       ],
       checks: [
@@ -1928,9 +1928,9 @@ const webDesigning: CourseOverride = {
     /* Seven starting points plus the line that closes the section in the source
        copy, kept as an eighth tile so nothing from the brief is dropped. */
     eligibility: {
-      heading: "Who Can Join Techcadd's Web Designing Training in Amritsar?",
+      heading: "Who Can Join techcadd's Web Designing Training in Amritsar?",
       intro:
-        "One of the best things about web designing as a career path is that it doesn't demand a specific academic background. If you have curiosity, a creative eye, and the willingness to learn, this course is built for you. Here's a closer look at who typically joins — and thrives — in Techcadd's Web Designing Training course in Amritsar.",
+        "One of the best things about web designing as a career path is that it doesn't demand a specific academic background. If you have curiosity, a creative eye, and the willingness to learn, this course is built for you. Here's a closer look at who typically joins — and thrives — in techcadd's Web Designing Training course in Amritsar.",
       criteria: [
         {
           label: "12th Pass Students",
@@ -1970,27 +1970,27 @@ const webDesigning: CourseOverride = {
         {
           label: "Whatever Your Starting Point",
           detail:
-            "No matter your starting point, Techcadd's trainers in Amritsar ensure the course is beginner-friendly, project-based, and paced so everyone — regardless of background — walks out job-ready.",
+            "No matter your starting point, techcadd's trainers in Amritsar ensure the course is beginner-friendly, project-based, and paced so everyone — regardless of background — walks out job-ready.",
         },
       ],
     },
 
     whyChoose: {
       heading: "Why Learn Web Designing at",
-      accent: "Techcadd, Amritsar?",
-      body: "Choosing the right training institute matters just as much as choosing the right course. Here's why students across Amritsar trust Techcadd for their Web Designing Training journey.",
+      accent: "techcadd, Amritsar?",
+      body: "Choosing the right training institute matters just as much as choosing the right course. Here's why students across Amritsar trust techcadd for their Web Designing Training journey.",
       reasons: [
         {
           title: "Experienced, Industry-Active Trainers",
-          body: "At Techcadd, you don't learn from instructors reading off slides — you learn from trainers who have real, hands-on experience in web design, development, and client work. This means the lessons come with practical context: real client scenarios, common pitfalls, and industry best practices that you simply won't find in a purely academic setting.",
+          body: "At techcadd, you don't learn from instructors reading off slides — you learn from trainers who have real, hands-on experience in web design, development, and client work. This means the lessons come with practical context: real client scenarios, common pitfalls, and industry best practices that you simply won't find in a purely academic setting.",
         },
         {
           title: "Amritsar-Based, Locally Accessible Training",
-          body: "Techcadd's presence in Amritsar means you get quality, industry-grade training without needing to relocate to a bigger city. You get the benefit of personalized, in-person guidance combined with a curriculum that matches national and even global design standards — right here, close to home.",
+          body: "techcadd's presence in Amritsar means you get quality, industry-grade training without needing to relocate to a bigger city. You get the benefit of personalized, in-person guidance combined with a curriculum that matches national and even global design standards — right here, close to home.",
         },
         {
           title: "Small Batch Sizes for Personalized Attention",
-          body: "Large, crowded classrooms often mean students get left behind. Techcadd focuses on manageable batch sizes so trainers can actually engage with each student, answer doubts, review individual project work, and ensure nobody falls through the cracks.",
+          body: "Large, crowded classrooms often mean students get left behind. techcadd focuses on manageable batch sizes so trainers can actually engage with each student, answer doubts, review individual project work, and ensure nobody falls through the cracks.",
         },
         {
           title: "Real Projects, Not Just Assignments",
@@ -1998,15 +1998,15 @@ const webDesigning: CourseOverride = {
         },
         {
           title: "Updated Curriculum That Matches Industry Trends",
-          body: "Web design trends and tools evolve quickly. Techcadd continuously updates its course content to reflect current industry standards — responsive design, modern CSS frameworks, popular CMS platforms like WordPress, and design tools like Figma and Adobe XD — so you're learning what's actually used in the field today, not outdated techniques.",
+          body: "Web design trends and tools evolve quickly. techcadd continuously updates its course content to reflect current industry standards — responsive design, modern CSS frameworks, popular CMS platforms like WordPress, and design tools like Figma and Adobe XD — so you're learning what's actually used in the field today, not outdated techniques.",
         },
         {
           title: "Placement and Freelance Support",
-          body: "Techcadd doesn't just teach and send you off — the institute actively supports students with resume building, interview preparation, and portfolio guidance to help you transition smoothly into a job or start freelancing with confidence.",
+          body: "techcadd doesn't just teach and send you off — the institute actively supports students with resume building, interview preparation, and portfolio guidance to help you transition smoothly into a job or start freelancing with confidence.",
         },
         {
           title: "Flexible Learning Options",
-          body: "Understanding that students come from different situations — some balancing school, others juggling jobs — Techcadd offers flexible batch timings, making it easier to fit quality training into your schedule without compromising on learning depth.",
+          body: "Understanding that students come from different situations — some balancing school, others juggling jobs — techcadd offers flexible batch timings, making it easier to fit quality training into your schedule without compromising on learning depth.",
         },
         {
           title: "Certification That Adds Credibility",
@@ -2014,11 +2014,11 @@ const webDesigning: CourseOverride = {
         },
         {
           title: "A Genuine Track Record with Amritsar Students",
-          body: "Techcadd has trained numerous students across Amritsar who've gone on to secure design roles or build successful freelance careers. This local track record means the institute understands exactly what regional employers and clients are looking for.",
+          body: "techcadd has trained numerous students across Amritsar who've gone on to secure design roles or build successful freelance careers. This local track record means the institute understands exactly what regional employers and clients are looking for.",
         },
         {
           title: "Supportive, Doubt-Friendly Learning Environment",
-          body: "Techcadd fosters a classroom culture where asking questions is encouraged, not discouraged. Whether you're a complete beginner or already have some design exposure, you'll never feel rushed or judged for needing extra clarification.",
+          body: "techcadd fosters a classroom culture where asking questions is encouraged, not discouraged. Whether you're a complete beginner or already have some design exposure, you'll never feel rushed or judged for needing extra clarification.",
         },
       ],
     },
@@ -2045,7 +2045,7 @@ const webDesigning: CourseOverride = {
           rating: 5,
           meta: "Web Designing batch",
           quote:
-            "I joined Techcadd right after my graduation with zero design knowledge. The trainers explained everything so simply — from HTML to Figma — that within a few months I built my own portfolio website. Really happy I chose Techcadd in Amritsar for this.",
+            "I joined techcadd right after my graduation with zero design knowledge. The trainers explained everything so simply — from HTML to Figma — that within a few months I built my own portfolio website. Really happy I chose techcadd in Amritsar for this.",
         },
         {
           name: "Gurpreet Singh",
@@ -2072,7 +2072,7 @@ const webDesigning: CourseOverride = {
           rating: 5,
           meta: "Web Designing batch",
           quote:
-            "Coming from a commerce background, I thought coding would be tough for me. But the way Techcadd's trainers in Amritsar broke down HTML and CSS made it easy to follow. Got my first freelance client within a month of finishing the course!",
+            "Coming from a commerce background, I thought coding would be tough for me. But the way techcadd's trainers in Amritsar broke down HTML and CSS made it easy to follow. Got my first freelance client within a month of finishing the course!",
         },
         {
           name: "Amanpreet Kaur",
@@ -2099,7 +2099,7 @@ const webDesigning: CourseOverride = {
           rating: 5,
           meta: "Web Designing batch",
           quote:
-            "As a working professional, I needed flexible timings, and Techcadd made that possible. Learned Figma and Adobe XD from scratch and now I'm helping my family's business build their own website. Great local option in Amritsar.",
+            "As a working professional, I needed flexible timings, and techcadd made that possible. Learned Figma and Adobe XD from scratch and now I'm helping my family's business build their own website. Great local option in Amritsar.",
         },
         {
           name: "Ishaan Bhatia",
@@ -2126,7 +2126,7 @@ const webDesigning: CourseOverride = {
           rating: 5,
           meta: "Web Designing batch",
           quote:
-            "I came in as a complete beginner and left with a working portfolio and real confidence. Techcadd's trainers made web designing feel approachable instead of intimidating. Highly recommend to anyone in Amritsar exploring this field.",
+            "I came in as a complete beginner and left with a working portfolio and real confidence. techcadd's trainers made web designing feel approachable instead of intimidating. Highly recommend to anyone in Amritsar exploring this field.",
         },
       ],
     },
@@ -2135,8 +2135,8 @@ const webDesigning: CourseOverride = {
        what the FAQPage schema in the course route lifts into AI answers. */
     faqs: [
       {
-        q: "What is the duration of the Web Designing Training course at Techcadd, Amritsar?",
-        a: "The Web Designing Training course at Techcadd typically runs for 2 to 3 months, depending on the batch schedule and depth of specialization chosen. Both regular and flexible timing options are available.",
+        q: "What is the duration of the Web Designing Training course at techcadd, Amritsar?",
+        a: "The Web Designing Training course at techcadd typically runs for 2 to 3 months, depending on the batch schedule and depth of specialization chosen. Both regular and flexible timing options are available.",
       },
       {
         q: "Do I need coding knowledge to join this web designing course?",
@@ -2152,11 +2152,11 @@ const webDesigning: CourseOverride = {
       },
       {
         q: "Will I get a certificate after completing the course?",
-        a: "Yes, Techcadd provides a course completion certificate that adds credibility to your resume and portfolio when applying for jobs or freelance projects.",
+        a: "Yes, techcadd provides a course completion certificate that adds credibility to your resume and portfolio when applying for jobs or freelance projects.",
       },
       {
-        q: "Does Techcadd offer placement support after the course?",
-        a: "Yes, Techcadd provides placement assistance, including resume building, portfolio guidance, and interview preparation to help students transition into jobs or freelance work.",
+        q: "Does techcadd offer placement support after the course?",
+        a: "Yes, techcadd provides placement assistance, including resume building, portfolio guidance, and interview preparation to help students transition into jobs or freelance work.",
       },
       {
         q: "Can I do freelancing after completing this course?",
@@ -2164,7 +2164,7 @@ const webDesigning: CourseOverride = {
       },
       {
         q: "Is this course suitable for working professionals?",
-        a: "Yes, Techcadd offers flexible batch timings specifically to accommodate working professionals and students who have other daily commitments.",
+        a: "Yes, techcadd offers flexible batch timings specifically to accommodate working professionals and students who have other daily commitments.",
       },
       {
         q: "What is the difference between web designing and web development?",
@@ -2179,8 +2179,8 @@ const webDesigning: CourseOverride = {
         a: "Yes, WordPress training is included, teaching you to build and customize websites using themes, plugins, and page builders — a valuable skill for freelance and agency work.",
       },
       {
-        q: "How is Techcadd's web designing course different from online courses?",
-        a: "Techcadd offers in-person, hands-on training in Amritsar with direct trainer interaction, personalized doubt-clearing, and local placement support — advantages that many self-paced online courses lack.",
+        q: "How is techcadd's web designing course different from online courses?",
+        a: "techcadd offers in-person, hands-on training in Amritsar with direct trainer interaction, personalized doubt-clearing, and local placement support — advantages that many self-paced online courses lack.",
       },
     ],
 
@@ -2192,13 +2192,13 @@ const webDesigning: CourseOverride = {
     cta: {
       eyebrow: "Start your web design career",
       heading: "🎯 Start Your Web Design Career —",
-      accent: "Enrol Today at Techcadd, Amritsar!",
+      accent: "Enrol Today at techcadd, Amritsar!",
       body: "Turn your creativity into a career. Join Amritsar's hands-on Web Designing Training Course and build real websites, a job-ready portfolio, and the skills employers and clients are actively looking for — all with expert guidance, right here in Amritsar.",
       facts: [
         "Course Name: Web Designing Training Course",
         "Duration: 2–3 Months",
         "Mode: Offline (In-Person) / Flexible Batch Timings",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
       ],
       assurances: [
         "Free counselling call with our course advisor",
@@ -2235,7 +2235,7 @@ const webDesigning: CourseOverride = {
     },
 
     seo: {
-      title: "Web Designing Training Course in Amritsar | Techcadd",
+      title: "Web Designing Training Course in Amritsar | techcadd",
       description:
         "Hands-on Web Designing Training course in Amritsar — HTML, CSS, JavaScript, Bootstrap, Figma, WordPress and a job-ready portfolio, with placement and freelance support.",
       keywords: [
@@ -2277,23 +2277,23 @@ const webDesigning: CourseOverride = {
 const webDevelopment: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 mirrors the primary keyword — "Web Development Training course
          Amritsar" — rather than the generic catalogue phrasing. */
       headline: "Web Development Training in",
       accent: "Amritsar",
       tagline:
-        "Techcadd's Web Development Training in Amritsar is designed for students, graduates, and job seekers who want hands-on, industry-relevant skills in HTML, CSS, JavaScript, and modern frameworks.",
+        "techcadd's Web Development Training in Amritsar is designed for students, graduates, and job seekers who want hands-on, industry-relevant skills in HTML, CSS, JavaScript, and modern frameworks.",
       chips: ["3 or 6 months", "Classroom & flexible batches", "Beginner to advanced"],
-      image: "/images/courses/web-development.png",
+      image: "/images/courses/web-development.webp",
     },
 
     overview: {
       heading: "Web Development Training – Amritsar",
       paragraphs: [
-        "Looking to build a career in tech? Techcadd's Web Development Training in Amritsar is designed for students, graduates, and job seekers who want hands-on, industry-relevant skills in HTML, CSS, JavaScript, and modern frameworks. Whether you're a 12th-pass student exploring your first career path or a graduate looking to upskill, this course takes you from the basics of front-end design to building fully functional, responsive websites.",
-        "At Techcadd Amritsar, you don't just learn theory — you build real projects, work with live tools, and get guided by trainers with real industry experience. The course covers everything from coding fundamentals to deployment, preparing you for roles like Web Developer, Front-End Developer, and Junior Full Stack Developer.",
-        "With growing demand for web developers across Amritsar and Punjab's IT and business sectors, this is the right time to start. Techcadd's practical, project-based approach ensures you graduate job-ready — not just certificate-ready.",
+        "Looking to build a career in tech? techcadd's Web Development Training in Amritsar is designed for students, graduates, and job seekers who want hands-on, industry-relevant skills in HTML, CSS, JavaScript, and modern frameworks. Whether you're a 12th-pass student exploring your first career path or a graduate looking to upskill, this course takes you from the basics of front-end design to building fully functional, responsive websites.",
+        "At techcadd Amritsar, you don't just learn theory — you build real projects, work with live tools, and get guided by trainers with real industry experience. The course covers everything from coding fundamentals to deployment, preparing you for roles like Web Developer, Front-End Developer, and Junior Full Stack Developer.",
+        "With growing demand for web developers across Amritsar and Punjab's IT and business sectors, this is the right time to start. techcadd's practical, project-based approach ensures you graduate job-ready — not just certificate-ready.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -2304,14 +2304,14 @@ const webDevelopment: CourseOverride = {
     },
 
     curriculumNote:
-      "Techcadd's Web Development Training course in Amritsar takes you through a complete, structured curriculum — from the absolute basics of how websites work to building fully functional, responsive, real-world projects.",
+      "techcadd's Web Development Training course in Amritsar takes you through a complete, structured curriculum — from the absolute basics of how websites work to building fully functional, responsive, real-world projects.",
 
     /* Six starting points plus the line that closes the section in the source
        copy, kept as a seventh tile so nothing from the brief is dropped. */
     eligibility: {
       heading: "Who Can Do This Course – Web Development Training, Amritsar",
       intro:
-        "Techcadd's Web Development Training course in Amritsar is built for a wide range of learners — you don't need a coding background to get started. If you're wondering whether this course fits your situation, here's a clear breakdown of who this program is designed for.",
+        "techcadd's Web Development Training course in Amritsar is built for a wide range of learners — you don't need a coding background to get started. If you're wondering whether this course fits your situation, here's a clear breakdown of who this program is designed for.",
       criteria: [
         {
           label: "12th Pass Students (Any Stream)",
@@ -2356,7 +2356,7 @@ const webDevelopment: CourseOverride = {
     whyChoose: {
       heading: "Why This",
       accent: "Program?",
-      body: "Choosing the right web development course isn't just about learning to code — it's about learning to code the right way, with the right guidance, and in an environment that prepares you for real jobs. Here's why Techcadd's Web Development Training program in Amritsar stands out.",
+      body: "Choosing the right web development course isn't just about learning to code — it's about learning to code the right way, with the right guidance, and in an environment that prepares you for real jobs. Here's why techcadd's Web Development Training program in Amritsar stands out.",
       reasons: [
         {
           title: "Curriculum Built Around Real Industry Needs",
@@ -2368,7 +2368,7 @@ const webDevelopment: CourseOverride = {
         },
         {
           title: "Learn From Trainers With Real Development Experience",
-          body: "One of the biggest gaps in traditional education is the disconnect between classroom teaching and real-world practice. At Techcadd, you learn from trainers who've actually worked on live projects — not just textbooks. That means you get practical tips, industry best practices, and answers to the kind of questions that only come up when you're actually building something.",
+          body: "One of the biggest gaps in traditional education is the disconnect between classroom teaching and real-world practice. At techcadd, you learn from trainers who've actually worked on live projects — not just textbooks. That means you get practical tips, industry best practices, and answers to the kind of questions that only come up when you're actually building something.",
         },
         {
           title: "Flexible Learning for Every Type of Student",
@@ -2391,41 +2391,41 @@ const webDevelopment: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd for Web Development",
+      heading: "Why techcadd for Web Development",
       accent: "Training in Amritsar?",
-      body: "With so many training institutes claiming to teach web development, choosing the right one can feel overwhelming. Here's why students across Amritsar choose Techcadd for their Web Development Training.",
+      body: "With so many training institutes claiming to teach web development, choosing the right one can feel overwhelming. Here's why students across Amritsar choose techcadd for their Web Development Training.",
       reasons: [
         {
           title: "Proven Track Record in IT Training",
-          body: "Techcadd isn't new to training students for tech careers. With years of experience delivering IT and software training, Techcadd has helped hundreds of students in Amritsar and beyond move from zero coding experience to confident, job-ready developers. This track record isn't just about numbers — it's reflected in how the curriculum has been refined over time based on what actually works for students and what employers actually want.",
+          body: "techcadd isn't new to training students for tech careers. With years of experience delivering IT and software training, techcadd has helped hundreds of students in Amritsar and beyond move from zero coding experience to confident, job-ready developers. This track record isn't just about numbers — it's reflected in how the curriculum has been refined over time based on what actually works for students and what employers actually want.",
         },
         {
           title: "Industry-Relevant, Constantly Updated Curriculum",
-          body: "Web development moves fast — new tools, frameworks, and best practices emerge constantly. Techcadd's Web Development course is built and updated to reflect current industry standards, not outdated syllabi. You're not learning techniques that were relevant five years ago; you're learning what's actually being used in live projects and hiring processes today, from responsive design principles to modern JavaScript practices.",
+          body: "Web development moves fast — new tools, frameworks, and best practices emerge constantly. techcadd's Web Development course is built and updated to reflect current industry standards, not outdated syllabi. You're not learning techniques that were relevant five years ago; you're learning what's actually being used in live projects and hiring processes today, from responsive design principles to modern JavaScript practices.",
         },
         {
           title: "Trainers Who've Actually Built Real Projects",
-          body: "The instructors at Techcadd aren't just teaching from slides — they bring real, practical development experience into the classroom. This matters because coding problems in real projects rarely match textbook examples exactly. Having trainers who've faced and solved real debugging challenges, client requirements, and deployment issues means you get practical insight you simply won't find in purely academic courses.",
+          body: "The instructors at techcadd aren't just teaching from slides — they bring real, practical development experience into the classroom. This matters because coding problems in real projects rarely match textbook examples exactly. Having trainers who've faced and solved real debugging challenges, client requirements, and deployment issues means you get practical insight you simply won't find in purely academic courses.",
         },
         {
           title: "Small Batches, Personalized Attention",
-          body: "Learning to code isn't a one-size-fits-all process — some students grasp JavaScript logic quickly but need more time with CSS layouts, and vice versa. Techcadd keeps batch sizes manageable so trainers can actually address individual doubts, review your code, and give you feedback that helps you improve — instead of getting lost in an oversized classroom.",
+          body: "Learning to code isn't a one-size-fits-all process — some students grasp JavaScript logic quickly but need more time with CSS layouts, and vice versa. techcadd keeps batch sizes manageable so trainers can actually address individual doubts, review your code, and give you feedback that helps you improve — instead of getting lost in an oversized classroom.",
         },
         {
           title: "Hands-On Lab Access and Real Project Work",
-          body: "Theory alone doesn't build developers — practice does. At Techcadd, you get dedicated lab time to actually write code, build projects, and troubleshoot issues under guidance, rather than just watching demonstrations. By the end of the course, you'll have built multiple real websites and projects that form the foundation of your professional portfolio.",
+          body: "Theory alone doesn't build developers — practice does. At techcadd, you get dedicated lab time to actually write code, build projects, and troubleshoot issues under guidance, rather than just watching demonstrations. By the end of the course, you'll have built multiple real websites and projects that form the foundation of your professional portfolio.",
         },
         {
           title: "Placement Support and Career Guidance",
-          body: "Techcadd doesn't just end its responsibility at course completion. Students get support with resume building, interview preparation, and guidance on how to present their portfolio to potential employers or clients. This career-focused approach is designed to help you translate your new skills into an actual job or freelance opportunity.",
+          body: "techcadd doesn't just end its responsibility at course completion. Students get support with resume building, interview preparation, and guidance on how to present their portfolio to potential employers or clients. This career-focused approach is designed to help you translate your new skills into an actual job or freelance opportunity.",
         },
         {
           title: "Locally Rooted, Amritsar-Focused Training",
-          body: "Being based in Amritsar means Techcadd understands the local job market, the kind of roles available in the region, and what local employers are looking for. This isn't a generic, one-size-fits-all online course — it's training shaped with the Amritsar student and job seeker in mind, while still teaching globally relevant, industry-standard web development skills.",
+          body: "Being based in Amritsar means techcadd understands the local job market, the kind of roles available in the region, and what local employers are looking for. This isn't a generic, one-size-fits-all online course — it's training shaped with the Amritsar student and job seeker in mind, while still teaching globally relevant, industry-standard web development skills.",
         },
         {
           title: "Affordable Fees Without Compromising Quality",
-          body: "Quality tech training can often come with a high price tag. Techcadd is committed to keeping its Web Development course accessible and affordably priced for students and job seekers in Amritsar, without cutting corners on curriculum depth, trainer expertise, or hands-on project work.",
+          body: "Quality tech training can often come with a high price tag. techcadd is committed to keeping its Web Development course accessible and affordably priced for students and job seekers in Amritsar, without cutting corners on curriculum depth, trainer expertise, or hands-on project work.",
         },
       ],
     },
@@ -2452,7 +2452,7 @@ const webDevelopment: CourseOverride = {
           rating: 5,
           meta: "Web Development batch",
           quote:
-            "I joined Techcadd right after my 12th with zero coding background. The trainers explained everything from scratch, and by the end I had built three real websites on my own. Best decision I made in Amritsar for starting my tech career.",
+            "I joined techcadd right after my 12th with zero coding background. The trainers explained everything from scratch, and by the end I had built three real websites on my own. Best decision I made in Amritsar for starting my tech career.",
         },
         {
           name: "Gurjot Singh",
@@ -2461,7 +2461,7 @@ const webDevelopment: CourseOverride = {
           rating: 5,
           meta: "Web Development batch",
           quote:
-            "I'm a BCA graduate but honestly my college barely covered practical coding. Techcadd's Web Development course filled all those gaps — the hands-on project work made the biggest difference. I finally feel confident calling myself a developer.",
+            "I'm a BCA graduate but honestly my college barely covered practical coding. techcadd's Web Development course filled all those gaps — the hands-on project work made the biggest difference. I finally feel confident calling myself a developer.",
         },
         {
           name: "Simran Sidhu",
@@ -2470,7 +2470,7 @@ const webDevelopment: CourseOverride = {
           rating: 5,
           meta: "Web Development batch",
           quote:
-            "I was working in a retail job and wanted a career change. The flexible batch timings at Techcadd Amritsar let me learn web development while still working. Landed my first developer role within two months of completing the course.",
+            "I was working in a retail job and wanted a career change. The flexible batch timings at techcadd Amritsar let me learn web development while still working. Landed my first developer role within two months of completing the course.",
         },
         {
           name: "Harpreet Singh",
@@ -2533,7 +2533,7 @@ const webDevelopment: CourseOverride = {
           rating: 5,
           meta: "Web Development batch",
           quote:
-            "Affordable, practical, and genuinely useful. I compared a few institutes in Amritsar before joining, and Techcadd's course structure and project-based approach stood out the most.",
+            "Affordable, practical, and genuinely useful. I compared a few institutes in Amritsar before joining, and techcadd's course structure and project-based approach stood out the most.",
         },
         {
           name: "Priya Chawla",
@@ -2555,12 +2555,12 @@ const webDevelopment: CourseOverride = {
         a: "No. This course is designed for absolute beginners as well as students with some technical background. It starts from the fundamentals of HTML and CSS before progressing to JavaScript and advanced topics, so no prior coding experience is required.",
       },
       {
-        q: "Who can enroll in Techcadd's Web Development Training course in Amritsar?",
+        q: "Who can enroll in techcadd's Web Development Training course in Amritsar?",
         a: "12th pass students (any stream), graduates, job seekers looking for a career change, freelancers, small business owners, and diploma or engineering students can all join. The course is structured to accommodate different backgrounds and learning paces.",
       },
       {
         q: "What is the duration of the Web Development Training course?",
-        a: "Course duration varies based on the batch and learning track you choose. Contact Techcadd's Amritsar centre directly for current batch timings and duration options.",
+        a: "Course duration varies based on the batch and learning track you choose. Contact techcadd's Amritsar centre directly for current batch timings and duration options.",
       },
       {
         q: "Will I get hands-on project experience during the course?",
@@ -2571,12 +2571,12 @@ const webDevelopment: CourseOverride = {
         a: "You'll gain hands-on experience with HTML5, CSS3, JavaScript, responsive design techniques, modern frontend frameworks, Git & GitHub for version control, and basic deployment and hosting workflows.",
       },
       {
-        q: "Does Techcadd offer placement support after course completion?",
-        a: "Yes. Techcadd provides career guidance, resume support, and interview preparation to help students transition from course completion to actual job opportunities in web development.",
+        q: "Does techcadd offer placement support after course completion?",
+        a: "Yes. techcadd provides career guidance, resume support, and interview preparation to help students transition from course completion to actual job opportunities in web development.",
       },
       {
         q: "Can I join this course while working a full-time job?",
-        a: "Yes. Techcadd offers flexible batch timings designed to accommodate working professionals and job seekers who want to upskill without quitting their current job.",
+        a: "Yes. techcadd offers flexible batch timings designed to accommodate working professionals and job seekers who want to upskill without quitting their current job.",
       },
       {
         q: "Is this course only for IT or Computer Science students?",
@@ -2587,8 +2587,8 @@ const webDevelopment: CourseOverride = {
         a: "Graduates of this course typically pursue roles such as Web Developer, Front-End Developer, and Junior Full Stack Developer, with opportunities across IT companies, digital agencies, startups, and freelance work.",
       },
       {
-        q: "Where is Techcadd's Web Development Training course located?",
-        a: "The course is conducted at Techcadd's training centre in Amritsar, with a curriculum designed around both global web development standards and the local Amritsar job market.",
+        q: "Where is techcadd's Web Development Training course located?",
+        a: "The course is conducted at techcadd's training centre in Amritsar, with a curriculum designed around both global web development standards and the local Amritsar job market.",
       },
       {
         q: "Is web development a good career choice in 2026?",
@@ -2604,18 +2604,18 @@ const webDevelopment: CourseOverride = {
     cta: {
       eyebrow: "Start your web development career today",
       heading: "🚀 Start Your Web Development Career Today —",
-      accent: "Enrol at Techcadd, Amritsar",
-      body: "Turn your interest in tech into a real, job-ready skill. Join Techcadd's Web Development Training course in Amritsar and build the websites, portfolio, and confidence you need to launch your career — with hands-on projects and expert guidance every step of the way.",
+      accent: "Enrol at techcadd, Amritsar",
+      body: "Turn your interest in tech into a real, job-ready skill. Join techcadd's Web Development Training course in Amritsar and build the websites, portfolio, and confidence you need to launch your career — with hands-on projects and expert guidance every step of the way.",
       facts: [
         "Course Name: Web Development Training Course",
         "Duration: Flexible batches — contact centre for current schedule",
         "Mode: Offline (Classroom Training)",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
       ],
       assurances: [
         "No pressure, no obligation — just honest guidance",
         "Batch timings, fees and career fit explained up front",
-        "Speak directly with a Techcadd Amritsar counsellor",
+        "Speak directly with a techcadd Amritsar counsellor",
       ],
       formTitle: "📝 Enquire Now — Get Your Free Career Counselling Call",
       formNote:
@@ -2647,7 +2647,7 @@ const webDevelopment: CourseOverride = {
     },
 
     seo: {
-      title: "Web Development Training Course in Amritsar | Techcadd",
+      title: "Web Development Training Course in Amritsar | techcadd",
       description:
         "Hands-on Web Development Training course in Amritsar — HTML, CSS, JavaScript, modern frameworks, Git and deployment, with real projects and placement support.",
       keywords: [
@@ -2661,7 +2661,7 @@ const webDevelopment: CourseOverride = {
         "Web developer training institute near me Amritsar",
         "Coding classes for beginners Amritsar",
         "IT training institute Amritsar",
-        "Techcadd web development course",
+        "techcadd web development course",
         "Best coding institute in Amritsar for beginners",
         "Web development classes for 12th pass students Amritsar",
         "Web development training for graduates Amritsar",
@@ -2687,23 +2687,23 @@ const webDevelopment: CourseOverride = {
 const mernStack: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 the brief's on-page recommendations ask for — "MERN Stack
          Training Course in Amritsar" — rather than the catalogue phrasing. */
       headline: "MERN Stack Training Course in",
       accent: "Amritsar",
       tagline:
-        "Techcadd offers a job-ready, hands-on MERN Stack Development program designed for students, graduates, and working professionals who want to break into full-stack web development.",
+        "techcadd offers a job-ready, hands-on MERN Stack Development program designed for students, graduates, and working professionals who want to break into full-stack web development.",
       chips: ["Flexible batches", "Classroom at the Amritsar centre", "Beginner to advanced"],
-      image: "/images/courses/mern-stack.png",
+      image: "/images/courses/mern-stack.webp",
     },
 
     overview: {
-      heading: "Techcadd MERN Stack Training in Amritsar",
+      heading: "techcadd MERN Stack Training in Amritsar",
       paragraphs: [
-        "Looking for the best MERN Stack training in Amritsar? Techcadd offers a job-ready, hands-on MERN Stack Development program designed for students, graduates, and working professionals who want to break into full-stack web development. MERN — MongoDB, Express.js, React.js, and Node.js — is one of the most in-demand tech stacks powering modern web applications, and companies across India and abroad are actively hiring developers skilled in this ecosystem.",
-        "At Techcadd's Amritsar center, you'll learn directly from experienced trainers through live projects, real-world coding practice, and industry-aligned curriculum — not just theory. Whether you're a fresher exploring a career in tech, a computer science graduate looking to upskill, or a professional switching careers into web development, this course builds you from fundamentals to advanced full-stack skills.",
-        "By the end of the program, you'll be able to build, deploy, and manage complete web applications independently — backed by a portfolio, certification, and placement support from Techcadd, Amritsar's trusted name in IT training.",
+        "Looking for the best MERN Stack training in Amritsar? techcadd offers a job-ready, hands-on MERN Stack Development program designed for students, graduates, and working professionals who want to break into full-stack web development. MERN — MongoDB, Express.js, React.js, and Node.js — is one of the most in-demand tech stacks powering modern web applications, and companies across India and abroad are actively hiring developers skilled in this ecosystem.",
+        "At techcadd's Amritsar center, you'll learn directly from experienced trainers through live projects, real-world coding practice, and industry-aligned curriculum — not just theory. Whether you're a fresher exploring a career in tech, a computer science graduate looking to upskill, or a professional switching careers into web development, this course builds you from fundamentals to advanced full-stack skills.",
+        "By the end of the program, you'll be able to build, deploy, and manage complete web applications independently — backed by a portfolio, certification, and placement support from techcadd, Amritsar's trusted name in IT training.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -2720,12 +2720,12 @@ const mernStack: CourseOverride = {
     eligibility: {
       heading: "Who Can Do the MERN Stack Training in Amritsar?",
       intro:
-        "Techcadd's MERN Stack Training course in Amritsar is designed to be accessible and beneficial for a wide range of learners — whether you're just starting out or looking to pivot your career into full-stack web development. Here's a detailed look at who this course is really built for:",
+        "techcadd's MERN Stack Training course in Amritsar is designed to be accessible and beneficial for a wide range of learners — whether you're just starting out or looking to pivot your career into full-stack web development. Here's a detailed look at who this course is really built for:",
       criteria: [
         {
           label: "12th Pass Students",
           detail:
-            "If you've just completed your 12th grade (from any stream — Science, Commerce, or Arts) and are curious about a career in tech, this course is an excellent starting point. You don't need a computer science background to begin; Techcadd's curriculum starts from the fundamentals of HTML, CSS, and JavaScript before progressing into the MERN stack, so students with zero prior coding experience can follow along comfortably. This is ideal for those who want to build in-demand skills early and enter the job market with a strong technical foundation, or even before pursuing a formal degree.",
+            "If you've just completed your 12th grade (from any stream — Science, Commerce, or Arts) and are curious about a career in tech, this course is an excellent starting point. You don't need a computer science background to begin; techcadd's curriculum starts from the fundamentals of HTML, CSS, and JavaScript before progressing into the MERN stack, so students with zero prior coding experience can follow along comfortably. This is ideal for those who want to build in-demand skills early and enter the job market with a strong technical foundation, or even before pursuing a formal degree.",
         },
         {
           label: "Graduates (BCA, B.Tech, B.Sc IT, MCA, and Other Streams)",
@@ -2750,7 +2750,7 @@ const mernStack: CourseOverride = {
         {
           label: "Anyone Passionate About Web Development",
           detail:
-            "Ultimately, if you have a genuine interest in building websites and web applications and want to understand how modern, scalable web apps are built from the ground up, this course welcomes you — regardless of your educational or professional background. Techcadd's trainers focus on building conceptual clarity first, ensuring that even complete beginners can confidently progress to advanced topics like API integration, authentication, and deployment.",
+            "Ultimately, if you have a genuine interest in building websites and web applications and want to understand how modern, scalable web apps are built from the ground up, this course welcomes you — regardless of your educational or professional background. techcadd's trainers focus on building conceptual clarity first, ensuring that even complete beginners can confidently progress to advanced topics like API integration, authentication, and deployment.",
         },
       ],
     },
@@ -2758,9 +2758,9 @@ const mernStack: CourseOverride = {
     /* The source copy argues the programme and the institute separately, so
        the page draws two panels: this one is the case for the course. */
     whyChoose: {
-      heading: "Why Choose Techcadd's MERN Stack",
+      heading: "Why Choose techcadd's MERN Stack",
       accent: "Training Program in Amritsar?",
-      body: "Choosing the right training program can define the trajectory of your entire tech career. Here's why Techcadd's MERN Stack Training course stands out as a smart, future-focused investment for learners in Amritsar and nearby regions.",
+      body: "Choosing the right training program can define the trajectory of your entire tech career. Here's why techcadd's MERN Stack Training course stands out as a smart, future-focused investment for learners in Amritsar and nearby regions.",
       reasons: [
         {
           title: "Industry-Relevant, Full-Stack Curriculum",
@@ -2799,45 +2799,45 @@ const mernStack: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd is Amritsar's Trusted Choice for",
+      heading: "Why techcadd is Amritsar's Trusted Choice for",
       accent: "MERN Stack Training",
-      body: "When it comes to choosing an institute for MERN Stack training in Amritsar, the training provider matters just as much as the curriculum. Here's why Techcadd has become a preferred choice for students and professionals looking to build a career in full-stack web development.",
+      body: "When it comes to choosing an institute for MERN Stack training in Amritsar, the training provider matters just as much as the curriculum. Here's why techcadd has become a preferred choice for students and professionals looking to build a career in full-stack web development.",
       reasons: [
         {
           title: "Experienced, Industry-Practicing Trainers",
-          body: "At Techcadd, you don't learn from instructors reading off slides — you learn from trainers who understand real-world development practices, current industry standards, and the actual challenges developers face on the job. This practical grounding means the training goes beyond textbook concepts and reflects how MERN stack skills are genuinely applied in the workplace.",
+          body: "At techcadd, you don't learn from instructors reading off slides — you learn from trainers who understand real-world development practices, current industry standards, and the actual challenges developers face on the job. This practical grounding means the training goes beyond textbook concepts and reflects how MERN stack skills are genuinely applied in the workplace.",
         },
         {
           title: "Practical, Project-Driven Teaching Methodology",
-          body: "Techcadd's approach to teaching centers on doing, not just watching. From your very first modules, you're writing code, debugging errors, and building functional components — culminating in complete, deployable web applications by the end of the course. This project-first philosophy ensures you graduate with tangible proof of your abilities, not just a certificate.",
+          body: "techcadd's approach to teaching centers on doing, not just watching. From your very first modules, you're writing code, debugging errors, and building functional components — culminating in complete, deployable web applications by the end of the course. This project-first philosophy ensures you graduate with tangible proof of your abilities, not just a certificate.",
         },
         {
           title: "Small Batch Sizes for Personalized Attention",
-          body: "Learning to code effectively requires individual doubt-clearing and mentorship — something that's difficult in overcrowded classrooms. Techcadd maintains manageable batch sizes so trainers can actually engage with each student, track their progress, and provide the one-on-one support that makes a real difference, especially for beginners.",
+          body: "Learning to code effectively requires individual doubt-clearing and mentorship — something that's difficult in overcrowded classrooms. techcadd maintains manageable batch sizes so trainers can actually engage with each student, track their progress, and provide the one-on-one support that makes a real difference, especially for beginners.",
         },
         {
           title: "Well-Equipped Infrastructure in Amritsar",
-          body: "Techcadd's Amritsar training center is equipped with the systems, software, and lab environment needed for hands-on coding practice. Having access to a dedicated, distraction-free learning space — separate from studying at home — helps students stay focused and consistent throughout the course.",
+          body: "techcadd's Amritsar training center is equipped with the systems, software, and lab environment needed for hands-on coding practice. Having access to a dedicated, distraction-free learning space — separate from studying at home — helps students stay focused and consistent throughout the course.",
         },
         {
           title: "Updated, Industry-Aligned Curriculum",
-          body: "Technology moves fast, and Techcadd's MERN Stack curriculum is regularly reviewed and updated to reflect current industry practices, tools, and workflows — so you're not learning outdated methods that employers have already moved past.",
+          body: "Technology moves fast, and techcadd's MERN Stack curriculum is regularly reviewed and updated to reflect current industry practices, tools, and workflows — so you're not learning outdated methods that employers have already moved past.",
         },
         {
           title: "Strong Track Record with Local Students",
-          body: "Techcadd has built its reputation in Amritsar and the wider Punjab region by training students across multiple domains — from web development to programming languages to emerging technologies — and helping many of them transition successfully into tech careers. That local trust, built over time, is something new or purely online-only institutes simply can't replicate.",
+          body: "techcadd has built its reputation in Amritsar and the wider Punjab region by training students across multiple domains — from web development to programming languages to emerging technologies — and helping many of them transition successfully into tech careers. That local trust, built over time, is something new or purely online-only institutes simply can't replicate.",
         },
         {
           title: "End-to-End Career Support",
-          body: "Techcadd doesn't consider its job done once the syllabus is complete. The institute supports students with resume preparation, mock interviews, and placement assistance, helping bridge the gap between “course completed” and “job secured.”",
+          body: "techcadd doesn't consider its job done once the syllabus is complete. The institute supports students with resume preparation, mock interviews, and placement assistance, helping bridge the gap between “course completed” and “job secured.”",
         },
         {
           title: "Flexible Scheduling for Real Life",
-          body: "Understanding that students and professionals have different daily commitments, Techcadd offers multiple batch timing options — so you can pursue this training without having to pause your studies or your job.",
+          body: "Understanding that students and professionals have different daily commitments, techcadd offers multiple batch timing options — so you can pursue this training without having to pause your studies or your job.",
         },
         {
           title: "Genuine Investment in Student Outcomes",
-          body: "Ultimately, what sets Techcadd apart is a training philosophy centered on outcomes — not just attendance. The goal isn't simply to teach MERN Stack concepts, but to make sure every student walks away job-ready, confident, and equipped to build real-world applications independently.",
+          body: "Ultimately, what sets techcadd apart is a training philosophy centered on outcomes — not just attendance. The goal isn't simply to teach MERN Stack concepts, but to make sure every student walks away job-ready, confident, and equipped to build real-world applications independently.",
         },
       ],
     },
@@ -2864,7 +2864,7 @@ const mernStack: CourseOverride = {
           rating: 5,
           meta: "MERN Stack batch",
           quote:
-            "I joined Techcadd's MERN Stack course right after finishing my BCA, and it completely changed how I understood web development. The trainers explained React concepts so clearly, and by the end I had built three real projects for my portfolio. Got placed as a Junior Developer within two months of completing the course!",
+            "I joined techcadd's MERN Stack course right after finishing my BCA, and it completely changed how I understood web development. The trainers explained React concepts so clearly, and by the end I had built three real projects for my portfolio. Got placed as a Junior Developer within two months of completing the course!",
         },
         {
           name: "Harpreet Singh",
@@ -2873,7 +2873,7 @@ const mernStack: CourseOverride = {
           rating: 5,
           meta: "MERN Stack batch",
           quote:
-            "Best decision I made after 12th. I had zero coding background, but the way Techcadd structured the course — starting from HTML/CSS/JS basics before jumping into React and Node — made it easy to follow. The Amritsar center has a great learning environment.",
+            "Best decision I made after 12th. I had zero coding background, but the way techcadd structured the course — starting from HTML/CSS/JS basics before jumping into React and Node — made it easy to follow. The Amritsar center has a great learning environment.",
         },
         {
           name: "Simran Kaur",
@@ -2891,7 +2891,7 @@ const mernStack: CourseOverride = {
           rating: 5,
           meta: "MERN Stack batch",
           quote:
-            "The project-based approach is what sets Techcadd apart. We weren't just copying code — we were building actual applications and debugging real errors. My trainer's industry experience really showed in how he explained backend concepts.",
+            "The project-based approach is what sets techcadd apart. We weren't just copying code — we were building actual applications and debugging real errors. My trainer's industry experience really showed in how he explained backend concepts.",
         },
         {
           name: "Manpreet Kaur",
@@ -2918,7 +2918,7 @@ const mernStack: CourseOverride = {
           rating: 5,
           meta: "MERN Stack batch",
           quote:
-            "I came in as a complete beginner and honestly didn't think I'd be building full applications by the end. Techcadd's step-by-step teaching style made even backend concepts like APIs and authentication easy to grasp.",
+            "I came in as a complete beginner and honestly didn't think I'd be building full applications by the end. techcadd's step-by-step teaching style made even backend concepts like APIs and authentication easy to grasp.",
         },
         {
           name: "Rajwinder Singh",
@@ -2945,7 +2945,7 @@ const mernStack: CourseOverride = {
           rating: 5,
           meta: "MERN Stack batch",
           quote:
-            "Techcadd's reputation in Amritsar is well earned. The MERN Stack course gave me exactly what I needed — real project experience, a portfolio, and the confidence to walk into interviews knowing I could actually build what I claimed to know.",
+            "techcadd's reputation in Amritsar is well earned. The MERN Stack course gave me exactly what I needed — real project experience, a portfolio, and the confidence to walk into interviews knowing I could actually build what I claimed to know.",
         },
         {
           name: "Sukhmani Kaur",
@@ -2954,7 +2954,7 @@ const mernStack: CourseOverride = {
           rating: 5,
           meta: "MERN Stack batch",
           quote:
-            "I researched a few institutes before choosing Techcadd, and I'm glad I did. Small batch size meant the trainer actually knew each student's progress. Learned React, Node, Express, and MongoDB thoroughly with hands-on practice throughout.",
+            "I researched a few institutes before choosing techcadd, and I'm glad I did. Small batch size meant the trainer actually knew each student's progress. Learned React, Node, Express, and MongoDB thoroughly with hands-on practice throughout.",
         },
       ],
     },
@@ -2967,7 +2967,7 @@ const mernStack: CourseOverride = {
         a: "MERN Stack is a combination of four technologies — MongoDB, Express.js, React.js, and Node.js — used to build complete, full-stack web applications. It's popular because a single developer can work on both frontend and backend, making MERN developers highly valuable to startups and IT companies.",
       },
       {
-        q: "Who can join Techcadd's MERN Stack Training course in Amritsar?",
+        q: "Who can join techcadd's MERN Stack Training course in Amritsar?",
         a: "This course is open to 12th pass students, graduates (BCA, B.Tech, MCA, or any stream), job seekers, working professionals looking to switch careers, and freelancers — no prior coding experience is required, as the course starts from the basics.",
       },
       {
@@ -2975,16 +2975,16 @@ const mernStack: CourseOverride = {
         a: "No. The course begins with foundational HTML, CSS, and JavaScript before progressing into React, Node.js, Express, and MongoDB, so complete beginners can follow the curriculum comfortably.",
       },
       {
-        q: "How long is the MERN Stack Training course at Techcadd, Amritsar?",
-        a: "Course duration varies based on the batch and learning pace; Techcadd offers structured timelines with both regular and flexible options. Contact the Amritsar center directly for current batch duration and schedule details.",
+        q: "How long is the MERN Stack Training course at techcadd, Amritsar?",
+        a: "Course duration varies based on the batch and learning pace; techcadd offers structured timelines with both regular and flexible options. Contact the Amritsar center directly for current batch duration and schedule details.",
       },
       {
         q: "Will I build real projects during the course?",
         a: "Yes. The course is project-based from the start, and you'll build multiple real-world applications, culminating in a capstone project that demonstrates your full-stack development skills to potential employers.",
       },
       {
-        q: "Does Techcadd provide placement assistance after the course?",
-        a: "Yes. Techcadd supports students with resume building, interview preparation, and placement assistance to help them transition from course completion to actual job opportunities.",
+        q: "Does techcadd provide placement assistance after the course?",
+        a: "Yes. techcadd supports students with resume building, interview preparation, and placement assistance to help them transition from course completion to actual job opportunities.",
       },
       {
         q: "What tools and technologies will I learn in this course?",
@@ -2992,19 +2992,19 @@ const mernStack: CourseOverride = {
       },
       {
         q: "Are there flexible batch timings for working professionals?",
-        a: "Yes. Techcadd offers multiple batch options, including weekday, weekend, and evening timings, so working professionals and students with existing commitments can join without scheduling conflicts.",
+        a: "Yes. techcadd offers multiple batch options, including weekday, weekend, and evening timings, so working professionals and students with existing commitments can join without scheduling conflicts.",
       },
       {
         q: "Is MERN Stack development a good career choice in 2026?",
         a: "Yes. Full-stack development remains one of the most in-demand tech skills, with strong hiring activity from startups, IT service companies, and product-based businesses across India, including growing opportunities in Punjab's IT sector.",
       },
       {
-        q: "Where is Techcadd's MERN Stack Training center located in Amritsar?",
-        a: "Techcadd's training center is located in Amritsar, offering in-person classes, hands-on lab access, and direct mentorship from trainers. Contact Techcadd for the exact address and directions.",
+        q: "Where is techcadd's MERN Stack Training center located in Amritsar?",
+        a: "techcadd's training center is located in Amritsar, offering in-person classes, hands-on lab access, and direct mentorship from trainers. Contact techcadd for the exact address and directions.",
       },
       {
         q: "Will I get a certificate after completing the course?",
-        a: "Yes. Students who complete the MERN Stack Training course receive a certification from Techcadd, which can be added to your resume and professional profiles like LinkedIn.",
+        a: "Yes. Students who complete the MERN Stack Training course receive a certification from techcadd, which can be added to your resume and professional profiles like LinkedIn.",
       },
       {
         q: "Can I learn MERN Stack if I'm from a non-technical background?",
@@ -3015,14 +3015,14 @@ const mernStack: CourseOverride = {
     cta: {
       eyebrow: "Start your full-stack developer journey today",
       heading: "🚀 Start Your Full-Stack Developer Journey Today —",
-      accent: "Enroll at Techcadd, Amritsar",
+      accent: "Enroll at techcadd, Amritsar",
       body: "Turn your interest in web development into a job-ready skill set. Whether you're a student, graduate, or working professional looking to switch careers, our hands-on MERN Stack program gives you the practical experience employers are actively looking for — backed by real projects, expert mentorship, and dedicated placement support.",
       /* The brief's "📋 Course Details" table, row for row. */
       facts: [
         "Course Name: MERN Stack Training (MongoDB, Express.js, React.js, Node.js)",
         "Duration: Flexible (Regular / Weekend / Fast-Track batches available)",
         "Mode: Offline (In-Person) at Amritsar Center",
-        "Center: Techcadd, Amritsar",
+        "Center: techcadd, Amritsar",
         "Ideal For: 12th Pass Students, Graduates, Job Seekers, Working Professionals",
       ],
       assurances: [
@@ -3054,15 +3054,15 @@ const mernStack: CourseOverride = {
     demo: {
       eyebrow: "Prefer to talk first?",
       heading: "📞 Call Now for Instant Enquiry",
-      body: "📍 Visit us at Techcadd, Amritsar. Not ready to fill in the form? Call the centre directly and a course counselor will walk you through the syllabus, batch timings, fees and career support options.",
+      body: "📍 Visit us at techcadd, Amritsar. Not ready to fill in the form? Call the centre directly and a course counselor will walk you through the syllabus, batch timings, fees and career support options.",
       action: "Request a Free Callback",
       note: "No spam calls · Your information is kept 100% confidential · Honest answers before you enroll",
     },
 
     seo: {
-      title: "MERN Stack Training Course in Amritsar | Techcadd",
+      title: "MERN Stack Training Course in Amritsar | techcadd",
       description:
-        "Learn MERN Stack (MongoDB, Express, React, Node.js) at Techcadd, Amritsar. Hands-on projects, expert trainers & placement support. Enroll today!",
+        "Learn MERN Stack (MongoDB, Express, React, Node.js) at techcadd, Amritsar. Hands-on projects, expert trainers & placement support. Enroll today!",
       keywords: [
         "MERN Stack Training course Amritsar",
         "MERN Stack course Amritsar",
@@ -3073,7 +3073,7 @@ const mernStack: CourseOverride = {
         "Full Stack Developer course near me Amritsar",
         "React Node MongoDB course Amritsar",
         "Full Stack Web Development classes Amritsar",
-        "Techcadd MERN Stack course",
+        "techcadd MERN Stack course",
         "MERN Stack training with placement Amritsar",
         "Best institute for MERN Stack training in Amritsar",
         "MERN Stack course for beginners Amritsar",
@@ -3113,7 +3113,7 @@ const mernStack: CourseOverride = {
 const meanStack: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 the brief's on-page recommendations ask for — "MEAN Stack
          Training in Amritsar" — rather than the catalogue phrasing. */
       headline: "MEAN Stack Training in",
@@ -3121,15 +3121,15 @@ const meanStack: CourseOverride = {
       tagline:
         "Hands-on, industry-relevant training in MongoDB, Express.js, Angular and Node.js — the four technologies that power modern, scalable web applications.",
       chips: ["Flexible batches", "Classroom & online", "Beginner to advanced"],
-      image: "/images/courses/mean-stack.png",
+      image: "/images/courses/mean-stack.webp",
     },
 
     overview: {
       heading: "MEAN Stack Training in Amritsar",
       paragraphs: [
-        "Looking to build a career in full-stack web development? The MEAN Stack Training in Amritsar at Techcadd is designed for students, graduates, and job seekers who want hands-on, industry-relevant skills in MongoDB, Express.js, Angular, and Node.js — the four technologies that power modern, scalable web applications.",
+        "Looking to build a career in full-stack web development? The MEAN Stack Training in Amritsar at techcadd is designed for students, graduates, and job seekers who want hands-on, industry-relevant skills in MongoDB, Express.js, Angular, and Node.js — the four technologies that power modern, scalable web applications.",
         "This course takes you from the fundamentals of front-end and back-end development to building complete, real-world web applications using a single JavaScript-based technology stack. You'll learn database management with MongoDB, server-side scripting with Express and Node.js, and dynamic front-end interfaces with Angular — all under the guidance of experienced trainers based right here in Amritsar.",
-        "Whether you're a 12th-pass student exploring tech careers, a graduate looking to upskill, or a working professional switching to development, Techcadd's MEAN Stack Training gives you practical project experience, portfolio-ready work, and placement support — making it one of the most career-focused full-stack training programs available in Amritsar.",
+        "Whether you're a 12th-pass student exploring tech careers, a graduate looking to upskill, or a working professional switching to development, techcadd's MEAN Stack Training gives you practical project experience, portfolio-ready work, and placement support — making it one of the most career-focused full-stack training programs available in Amritsar.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -3140,7 +3140,7 @@ const meanStack: CourseOverride = {
     },
 
     curriculumNote:
-      "Techcadd's MEAN Stack Training in Amritsar takes you through a structured, layer-by-layer curriculum covering everything you need to build complete, production-ready web applications.",
+      "techcadd's MEAN Stack Training in Amritsar takes you through a structured, layer-by-layer curriculum covering everything you need to build complete, production-ready web applications.",
 
     /* The six starting points the brief names, in its order, followed by the
        two notes that close the section — what you don't need to join, and what
@@ -3149,17 +3149,17 @@ const meanStack: CourseOverride = {
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "Techcadd's MEAN Stack Training in Amritsar is built for a wide range of learners — whether you're just starting your career journey or looking to switch into the fast-growing field of web development. Here's a closer look at who this course is ideal for:",
+        "techcadd's MEAN Stack Training in Amritsar is built for a wide range of learners — whether you're just starting your career journey or looking to switch into the fast-growing field of web development. Here's a closer look at who this course is ideal for:",
       criteria: [
         {
           label: "12th Pass Students",
           detail:
-            "If you've just finished school and are exploring career options in technology, this course is a strong starting point. You don't need prior coding experience — Techcadd's MEAN Stack Training begins with the fundamentals of programming logic, HTML, CSS, and JavaScript before moving into the core MEAN stack technologies. It's a practical alternative for students who want job-ready skills without committing to a lengthy traditional degree first.",
+            "If you've just finished school and are exploring career options in technology, this course is a strong starting point. You don't need prior coding experience — techcadd's MEAN Stack Training begins with the fundamentals of programming logic, HTML, CSS, and JavaScript before moving into the core MEAN stack technologies. It's a practical alternative for students who want job-ready skills without committing to a lengthy traditional degree first.",
         },
         {
           label: "Graduates (BCA, B.Tech, B.Sc IT, MCA, and Other Streams)",
           detail:
-            "Many graduates complete their degrees but still lack hands-on, industry-relevant coding experience. This course bridges that gap. Whether you studied computer science, IT, or even a non-technical field, Techcadd's structured curriculum helps you build real, deployable projects using MongoDB, Express.js, Angular, and Node.js — the exact skills recruiters look for in full-stack developer roles.",
+            "Many graduates complete their degrees but still lack hands-on, industry-relevant coding experience. This course bridges that gap. Whether you studied computer science, IT, or even a non-technical field, techcadd's structured curriculum helps you build real, deployable projects using MongoDB, Express.js, Angular, and Node.js — the exact skills recruiters look for in full-stack developer roles.",
         },
         {
           label: "Job Seekers Looking to Enter Tech",
@@ -3179,7 +3179,7 @@ const meanStack: CourseOverride = {
         {
           label: "Students Preparing for Amritsar's Local IT Job Market",
           detail:
-            "Amritsar's IT and tech services sector is steadily growing, with increasing demand for developers who can work on live projects for local businesses, startups, and remote/international clients. Techcadd's Amritsar-based training ensures you learn in a local environment, with access to placement support and industry connections relevant to the regional job market — plus the flexibility to pursue remote opportunities nationwide.",
+            "Amritsar's IT and tech services sector is steadily growing, with increasing demand for developers who can work on live projects for local businesses, startups, and remote/international clients. techcadd's Amritsar-based training ensures you learn in a local environment, with access to placement support and industry connections relevant to the regional job market — plus the flexibility to pursue remote opportunities nationwide.",
         },
         {
           label: "What You Don't Need to Join",
@@ -3189,7 +3189,7 @@ const meanStack: CourseOverride = {
         {
           label: "What Helps (But Isn't Required)",
           detail:
-            "Basic computer literacy. Interest in logical problem-solving. Willingness to practice coding regularly through hands-on projects. Techcadd's MEAN Stack Training is designed to be inclusive and beginner-friendly while still delivering the depth and rigor needed to prepare you for real, professional full-stack development roles.",
+            "Basic computer literacy. Interest in logical problem-solving. Willingness to practice coding regularly through hands-on projects. techcadd's MEAN Stack Training is designed to be inclusive and beginner-friendly while still delivering the depth and rigor needed to prepare you for real, professional full-stack development roles.",
         },
       ],
     },
@@ -3199,7 +3199,7 @@ const meanStack: CourseOverride = {
     whyChoose: {
       heading: "Why This",
       accent: "Program",
-      body: "Choosing the right web development training program can shape the trajectory of your entire career. Here's why Techcadd's MEAN Stack Training in Amritsar stands out as a smart, future-ready choice:",
+      body: "Choosing the right web development training program can shape the trajectory of your entire career. Here's why techcadd's MEAN Stack Training in Amritsar stands out as a smart, future-ready choice:",
       reasons: [
         {
           title: "A Complete, In-Demand Skill Set — Not Just Fragments",
@@ -3227,7 +3227,7 @@ const meanStack: CourseOverride = {
         },
         {
           title: "Strong Placement and Career Support",
-          body: "Techcadd doesn't just teach you to code — the program is structured around career outcomes, including interview preparation, resume building, and placement assistance, so you're supported not just during training but as you transition into the job market.",
+          body: "techcadd doesn't just teach you to code — the program is structured around career outcomes, including interview preparation, resume building, and placement assistance, so you're supported not just during training but as you transition into the job market.",
         },
         {
           title: "Future-Proof, Scalable Technology",
@@ -3243,20 +3243,20 @@ const meanStack: CourseOverride = {
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
       heading: "Why",
-      accent: "Techcadd",
-      body: "When it comes to choosing where to learn MEAN Stack development in Amritsar, the training institute matters just as much as the curriculum. Here's why Techcadd is a trusted choice for students and job seekers across the region:",
+      accent: "techcadd",
+      body: "When it comes to choosing where to learn MEAN Stack development in Amritsar, the training institute matters just as much as the curriculum. Here's why techcadd is a trusted choice for students and job seekers across the region:",
       reasons: [
         {
           title: "Experienced, Industry-Aware Trainers",
-          body: "Techcadd's instructors bring real, practical development experience into the classroom — not just theoretical knowledge. This means you're learning current, industry-relevant practices for building and deploying MongoDB, Express.js, Angular, and Node.js applications, taught by people who understand how these skills are actually used on the job.",
+          body: "techcadd's instructors bring real, practical development experience into the classroom — not just theoretical knowledge. This means you're learning current, industry-relevant practices for building and deploying MongoDB, Express.js, Angular, and Node.js applications, taught by people who understand how these skills are actually used on the job.",
         },
         {
           title: "Hands-On, Project-Driven Teaching Method",
-          body: "Techcadd's training philosophy centers on “learn by building.” Instead of long stretches of passive lectures, you'll spend significant time writing code, building components, connecting databases, and troubleshooting real application issues — the same kind of problem-solving you'll face in an actual developer role.",
+          body: "techcadd's training philosophy centers on “learn by building.” Instead of long stretches of passive lectures, you'll spend significant time writing code, building components, connecting databases, and troubleshooting real application issues — the same kind of problem-solving you'll face in an actual developer role.",
         },
         {
           title: "Small Batch Sizes for Personalized Attention",
-          body: "Unlike oversized classrooms where individual doubts go unanswered, Techcadd keeps batch sizes manageable so trainers can give focused, one-on-one attention. If you're stuck on a bug or don't understand a concept, you get real support — not just a scheduled lecture and a “figure it out yourself” approach.",
+          body: "Unlike oversized classrooms where individual doubts go unanswered, techcadd keeps batch sizes manageable so trainers can give focused, one-on-one attention. If you're stuck on a bug or don't understand a concept, you get real support — not just a scheduled lecture and a “figure it out yourself” approach.",
         },
         {
           title: "Structured, Step-by-Step Curriculum",
@@ -3268,23 +3268,23 @@ const meanStack: CourseOverride = {
         },
         {
           title: "Career Support Beyond the Classroom",
-          body: "Techcadd's support doesn't end when the course does. Students get guidance on resume building, interview preparation, and placement assistance, helping bridge the gap between “completing a course” and “landing a job.”",
+          body: "techcadd's support doesn't end when the course does. Students get guidance on resume building, interview preparation, and placement assistance, helping bridge the gap between “completing a course” and “landing a job.”",
         },
         {
           title: "Local Presence, Local Understanding",
-          body: "As an Amritsar-based training center, Techcadd understands the local student community, the regional job market, and the specific challenges students face — from balancing part-time work with studies to preparing for both local and remote/national job opportunities. You're not learning from a generic, one-size-fits-all online program; you're learning from trainers who know your context.",
+          body: "As an Amritsar-based training center, techcadd understands the local student community, the regional job market, and the specific challenges students face — from balancing part-time work with studies to preparing for both local and remote/national job opportunities. You're not learning from a generic, one-size-fits-all online program; you're learning from trainers who know your context.",
         },
         {
           title: "Flexible Learning for Different Student Needs",
-          body: "Whether you're a 12th-pass student with time to dedicate fully to learning, a graduate balancing job applications, or a working professional upskilling on the side, Techcadd's program structure and support are designed to accommodate different starting points and schedules.",
+          body: "Whether you're a 12th-pass student with time to dedicate fully to learning, a graduate balancing job applications, or a working professional upskilling on the side, techcadd's program structure and support are designed to accommodate different starting points and schedules.",
         },
         {
           title: "Focus on Practical Employability, Not Just Course Completion",
-          body: "Techcadd's core philosophy is that finishing a course should mean being genuinely job-ready — not just having attended classes. Every part of the training, from projects to mock interviews, is oriented toward making sure students can confidently step into real developer roles.",
+          body: "techcadd's core philosophy is that finishing a course should mean being genuinely job-ready — not just having attended classes. Every part of the training, from projects to mock interviews, is oriented toward making sure students can confidently step into real developer roles.",
         },
         {
           title: "Trusted Track Record",
-          body: "Techcadd has built a reputation in Amritsar as a training institute that prioritizes practical skill-building and student outcomes over rote, certificate-only learning — making it a dependable choice for students serious about a career in tech.",
+          body: "techcadd has built a reputation in Amritsar as a training institute that prioritizes practical skill-building and student outcomes over rote, certificate-only learning — making it a dependable choice for students serious about a career in tech.",
         },
       ],
     },
@@ -3311,7 +3311,7 @@ const meanStack: CourseOverride = {
           rating: 5,
           meta: "MEAN Stack batch",
           quote:
-            "I joined Techcadd's MEAN Stack course right after my B.Sc IT with almost zero real coding confidence. The trainers broke everything down step by step — by the time we reached the Angular and Node.js modules, I was actually building working apps on my own. Amritsar doesn't have too many institutes with this kind of hands-on approach.",
+            "I joined techcadd's MEAN Stack course right after my B.Sc IT with almost zero real coding confidence. The trainers broke everything down step by step — by the time we reached the Angular and Node.js modules, I was actually building working apps on my own. Amritsar doesn't have too many institutes with this kind of hands-on approach.",
         },
         {
           name: "Harpreet Singh",
@@ -3320,7 +3320,7 @@ const meanStack: CourseOverride = {
           rating: 5,
           meta: "MEAN Stack batch",
           quote:
-            "Best decision I made after 12th. Instead of jumping straight into a generic degree, I did the MEAN Stack Training at Techcadd first. Now I have real projects in my portfolio and a much clearer direction for my career in web development.",
+            "Best decision I made after 12th. Instead of jumping straight into a generic degree, I did the MEAN Stack Training at techcadd first. Now I have real projects in my portfolio and a much clearer direction for my career in web development.",
         },
         {
           name: "Simranjit Kaur",
@@ -3338,7 +3338,7 @@ const meanStack: CourseOverride = {
           rating: 5,
           meta: "MEAN Stack batch",
           quote:
-            "I was working in a completely different field and wanted to switch to tech. Techcadd's trainers were patient with someone starting from scratch. The full-stack project at the end really helped me understand how everything connects — front-end, back-end, database, all of it.",
+            "I was working in a completely different field and wanted to switch to tech. techcadd's trainers were patient with someone starting from scratch. The full-stack project at the end really helped me understand how everything connects — front-end, back-end, database, all of it.",
         },
         {
           name: "Amanpreet Kaur",
@@ -3365,7 +3365,7 @@ const meanStack: CourseOverride = {
           rating: 5,
           meta: "MEAN Stack batch",
           quote:
-            "As a graduate who didn't study computer science, I was nervous about keeping up. But Techcadd starts from the fundamentals, so I never felt lost. By the end, I'd built a full project connecting Angular to a Node/Express backend with MongoDB — something I couldn't have imagined doing before.",
+            "As a graduate who didn't study computer science, I was nervous about keeping up. But techcadd starts from the fundamentals, so I never felt lost. By the end, I'd built a full project connecting Angular to a Node/Express backend with MongoDB — something I couldn't have imagined doing before.",
         },
         {
           name: "Karanveer Singh",
@@ -3392,7 +3392,7 @@ const meanStack: CourseOverride = {
           rating: 5,
           meta: "MEAN Stack batch",
           quote:
-            "I looked at a few institutes in Amritsar before choosing Techcadd, and I'm glad I did. The one-on-one attention in small batches made a huge difference when I got stuck on bugs. Ended the course with a working project I'm genuinely proud of.",
+            "I looked at a few institutes in Amritsar before choosing techcadd, and I'm glad I did. The one-on-one attention in small batches made a huge difference when I got stuck on bugs. Ended the course with a working project I'm genuinely proud of.",
         },
         {
           name: "Simran Kaur",
@@ -3423,15 +3423,15 @@ const meanStack: CourseOverride = {
       },
       {
         q: "How long does the MEAN Stack Training course take to complete?",
-        a: "Course duration depends on the batch schedule and learning pace, typically structured across weekly sessions with a progressive curriculum. Contact Techcadd's Amritsar centre for exact batch timings and duration.",
+        a: "Course duration depends on the batch schedule and learning pace, typically structured across weekly sessions with a progressive curriculum. Contact techcadd's Amritsar centre for exact batch timings and duration.",
       },
       {
         q: "Will I build real projects during the course?",
         a: "Yes. The course is project-based, and you'll build functional, deployable web applications — including full-stack projects connecting Angular front-ends to Node.js/Express back-ends with MongoDB databases — giving you a portfolio to show employers.",
       },
       {
-        q: "Does Techcadd provide placement support after the course?",
-        a: "Yes. Techcadd offers career support including resume building, interview preparation, and placement assistance to help students transition from training into full-stack developer roles.",
+        q: "Does techcadd provide placement support after the course?",
+        a: "Yes. techcadd offers career support including resume building, interview preparation, and placement assistance to help students transition from training into full-stack developer roles.",
       },
       {
         q: "What is the difference between MEAN Stack and other web development courses?",
@@ -3446,26 +3446,26 @@ const meanStack: CourseOverride = {
         a: "You'll work with Visual Studio Code, Git and GitHub, Postman for API testing, npm for package management, MongoDB Compass, and Chrome DevTools — the same tools used by professional developers.",
       },
       {
-        q: "Why should I choose Techcadd for MEAN Stack Training in Amritsar?",
-        a: "Techcadd offers experienced trainers, small batch sizes for personalized attention, a project-driven curriculum, and career support — combined with a local, Amritsar-based learning environment tailored to regional students.",
+        q: "Why should I choose techcadd for MEAN Stack Training in Amritsar?",
+        a: "techcadd offers experienced trainers, small batch sizes for personalized attention, a project-driven curriculum, and career support — combined with a local, Amritsar-based learning environment tailored to regional students.",
       },
       {
         q: "Can I get a job in web development after completing this course?",
-        a: "Yes. Full-stack developers with MEAN stack skills are in demand across startups, IT service companies, and product-based businesses. Combined with Techcadd's placement support and portfolio-building approach, students are positioned for front-end, back-end, or full-stack developer roles.",
+        a: "Yes. Full-stack developers with MEAN stack skills are in demand across startups, IT service companies, and product-based businesses. Combined with techcadd's placement support and portfolio-building approach, students are positioned for front-end, back-end, or full-stack developer roles.",
       },
     ],
 
     cta: {
       eyebrow: "Start your full-stack career journey",
       heading: "🚀 Start Your Full-Stack Career Journey — Enroll in MEAN Stack Training at",
-      accent: "Techcadd, Amritsar",
+      accent: "techcadd, Amritsar",
       body: "Ready to become a job-ready full-stack developer? Get hands-on training in MongoDB, Express.js, Angular, and Node.js — with real projects, expert mentorship, and placement support to help you land your first developer role.",
       /* The brief's "📌 Course Details" table, row for row. */
       facts: [
         "Course Name: MEAN Stack Training",
-        "Duration: Confirm current batch duration with the Techcadd Amritsar centre",
+        "Duration: Confirm current batch duration with the techcadd Amritsar centre",
         "Mode: Classroom (Amritsar Centre) / Online options available",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Eligibility: 12th Pass, Graduates, Job Seekers, Career Switchers",
       ],
       assurances: [
@@ -3494,13 +3494,13 @@ const meanStack: CourseOverride = {
       heading: "📞 Request a Free Callback",
       body: "Request a free callback — no obligation, no pressure. Our counsellors will walk you through the course curriculum, fee structure, and career outcomes so you can make an informed decision. Classroom sessions run at the Amritsar centre, with online options available.",
       action: "Request Callback",
-      note: "Seats fill up quickly each batch — enquire today to secure your spot in the next MEAN Stack Training batch at Techcadd, Amritsar.",
+      note: "Seats fill up quickly each batch — enquire today to secure your spot in the next MEAN Stack Training batch at techcadd, Amritsar.",
     },
 
     seo: {
-      title: "MEAN Stack Training in Amritsar | Techcadd",
+      title: "MEAN Stack Training in Amritsar | techcadd",
       description:
-        "Learn MEAN Stack (MongoDB, Express.js, Angular, Node.js) at Techcadd, Amritsar. Hands-on projects, expert trainers & placement support. Enquire today!",
+        "Learn MEAN Stack (MongoDB, Express.js, Angular, Node.js) at techcadd, Amritsar. Hands-on projects, expert trainers & placement support. Enquire today!",
       keywords: [
         "MEAN stack training Amritsar",
         "MEAN stack course Amritsar",
@@ -3544,7 +3544,7 @@ const meanStack: CourseOverride = {
 const phpFullStack: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Programming · TechCadd Amritsar",
+      eyebrow: "Programming · techcadd Amritsar",
       /* The H1 the brief's on-page recommendations ask for — "PHP Full Stack
          Training in Amritsar" — rather than the catalogue phrasing. */
       headline: "PHP Full Stack Training in",
@@ -3552,14 +3552,14 @@ const phpFullStack: CourseOverride = {
       tagline:
         "Practical frontend, backend and database skills for students, graduates and beginners — HTML, CSS, JavaScript, PHP and MySQL, learned through projects.",
       chips: ["Classroom & practical training", "Frontend + backend + database", "Beginner-friendly"],
-      image: "/images/courses/php-full-stack.png",
+      image: "/images/courses/php-full-stack.webp",
     },
 
     overview: {
       heading: "PHP Full Stack Training in Amritsar",
       paragraphs: [
         "Looking to build a practical career in web development? PHP Full Stack Training in Amritsar can help students and aspiring developers develop the skills needed to create complete, dynamic websites and web applications. Full-stack development covers both the front end that users interact with and the back end that powers application logic, databases, authentication, and server-side functionality.",
-        "At Techcadd, the training is designed for students, fresh graduates, job seekers, and beginners who want to develop industry-relevant web development skills through structured learning and practical projects. The course can cover essential technologies such as HTML, CSS, JavaScript, PHP, MySQL, responsive web development, and backend integration, along with practical development workflows.",
+        "At techcadd, the training is designed for students, fresh graduates, job seekers, and beginners who want to develop industry-relevant web development skills through structured learning and practical projects. The course can cover essential technologies such as HTML, CSS, JavaScript, PHP, MySQL, responsive web development, and backend integration, along with practical development workflows.",
         "For students searching for PHP training in Amritsar, PHP full stack development course in Amritsar, or full stack web development training in Amritsar, a project-focused learning approach can provide a stronger foundation than studying individual technologies separately.",
         "The goal is to help learners progress from understanding basic web concepts to developing functional, database-driven web applications and building a portfolio that can support future internship and career opportunities.",
       ],
@@ -3685,13 +3685,13 @@ const phpFullStack: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd for PHP Full Stack",
+      heading: "Why techcadd for PHP Full Stack",
       accent: "Training in Amritsar?",
-      body: "Choosing a training institute is an important step for students who want to build practical web development skills. Techcadd focuses on helping learners understand development concepts through structured learning and hands-on practice. For students searching for PHP Full Stack Training in Amritsar, the program can provide a pathway from basic web development concepts to building complete, database-driven applications.",
+      body: "Choosing a training institute is an important step for students who want to build practical web development skills. techcadd focuses on helping learners understand development concepts through structured learning and hands-on practice. For students searching for PHP Full Stack Training in Amritsar, the program can provide a pathway from basic web development concepts to building complete, database-driven applications.",
       reasons: [
         {
           title: "Practical Learning Approach",
-          body: "Web development is best understood through practice. At Techcadd, students can work with concepts through practical exercises and development projects rather than depending entirely on theoretical learning. Learners can practise technologies such as HTML, CSS, JavaScript, PHP, and MySQL while understanding how these technologies work together. Practical tasks can help students become more comfortable with writing code, identifying errors, connecting databases, and developing functional web pages and applications.",
+          body: "Web development is best understood through practice. At techcadd, students can work with concepts through practical exercises and development projects rather than depending entirely on theoretical learning. Learners can practise technologies such as HTML, CSS, JavaScript, PHP, and MySQL while understanding how these technologies work together. Practical tasks can help students become more comfortable with writing code, identifying errors, connecting databases, and developing functional web pages and applications.",
         },
         {
           title: "Beginner-Friendly Learning",
@@ -3707,7 +3707,7 @@ const phpFullStack: CourseOverride = {
         },
         {
           title: "Career-Focused Skill Development",
-          body: "Techcadd's approach can be useful for students who are learning web development with a career objective. Along with technical knowledge, learners should develop problem-solving ability, debugging skills, communication, and an understanding of development workflows. Students can use their training as a foundation while preparing for opportunities such as junior web development, PHP development, backend development, WordPress development, internships, or freelance projects.",
+          body: "techcadd's approach can be useful for students who are learning web development with a career objective. Along with technical knowledge, learners should develop problem-solving ability, debugging skills, communication, and an understanding of development workflows. Students can use their training as a foundation while preparing for opportunities such as junior web development, PHP development, backend development, WordPress development, internships, or freelance projects.",
         },
         {
           title: "Learn With Industry-Relevant Technologies",
@@ -3726,8 +3726,8 @@ const phpFullStack: CourseOverride = {
           body: "PHP full-stack skills can support several career directions. Depending on individual interests and additional skills, learners can explore web development, backend development, WordPress development, freelance web development, or further specialise in frameworks and advanced technologies. Students can therefore use the training as a starting point rather than treating it as the end of their learning journey.",
         },
         {
-          title: "Why Students in Amritsar Can Consider Techcadd",
-          body: "For learners specifically searching for PHP Full Stack Training in Amritsar, choosing a nearby training centre can make regular classroom participation and practical learning more convenient. Techcadd aims to provide a structured environment where students can learn web development concepts, practise technologies, work on projects, and prepare themselves for the next stage of their careers. Ultimately, successful development careers require more than completing a certificate. Students should continue practising, build projects, understand modern development practices, improve their portfolios, and stay updated with changing technologies. Techcadd can provide the structured learning foundation; consistent practice and continuous learning can help students turn that foundation into long-term development skills.",
+          title: "Why Students in Amritsar Can Consider techcadd",
+          body: "For learners specifically searching for PHP Full Stack Training in Amritsar, choosing a nearby training centre can make regular classroom participation and practical learning more convenient. techcadd aims to provide a structured environment where students can learn web development concepts, practise technologies, work on projects, and prepare themselves for the next stage of their careers. Ultimately, successful development careers require more than completing a certificate. Students should continue practising, build projects, understand modern development practices, improve their portfolios, and stay updated with changing technologies. techcadd can provide the structured learning foundation; consistent practice and continuous learning can help students turn that foundation into long-term development skills.",
         },
       ],
     },
@@ -3906,7 +3906,7 @@ const phpFullStack: CourseOverride = {
       },
       {
         q: "How long does PHP Full Stack Training take?",
-        a: "The duration depends on the institute, syllabus, learning mode, and depth of practical training. Students should check the current course duration directly with Techcadd before enrolment because schedules and course structures can change.",
+        a: "The duration depends on the institute, syllabus, learning mode, and depth of practical training. Students should check the current course duration directly with techcadd before enrolment because schedules and course structures can change.",
       },
       {
         q: "Is practical training important for PHP development?",
@@ -3921,18 +3921,18 @@ const phpFullStack: CourseOverride = {
     cta: {
       eyebrow: "Start your PHP full stack learning journey in Amritsar",
       heading: "Build Practical Web Development Skills with",
-      accent: "Techcadd",
-      body: "Ready to move from learning programming concepts to building real web applications? Techcadd's PHP Full Stack Training in Amritsar is designed for students, graduates, beginners, and aspiring developers who want to develop practical frontend, backend, and database skills. Learn technologies such as HTML, CSS, JavaScript, PHP, and MySQL, practise through projects, and develop a stronger foundation for your next step in web development.",
+      accent: "techcadd",
+      body: "Ready to move from learning programming concepts to building real web applications? techcadd's PHP Full Stack Training in Amritsar is designed for students, graduates, beginners, and aspiring developers who want to develop practical frontend, backend, and database skills. Learn technologies such as HTML, CSS, JavaScript, PHP, and MySQL, practise through projects, and develop a stronger foundation for your next step in web development.",
       /* The brief's "Course Details" table, row for row, closing on the note it
          prints under the table. */
       facts: [
         "Course Name: PHP Full Stack Training",
         "Location: Amritsar, Punjab",
         "Mode: Classroom / Practical Training",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Suitable For: Students, Graduates, Beginners & Job Seekers",
         "Focus: Frontend + Backend + Database Development",
-        "Please confirm the latest duration, batch timings, fees, and available learning modes directly with Techcadd, as these details may change.",
+        "Please confirm the latest duration, batch timings, fees, and available learning modes directly with techcadd, as these details may change.",
       ],
       /* The brief's "Why Enquire? Get information about:" list. */
       assurances: [
@@ -3944,7 +3944,7 @@ const phpFullStack: CourseOverride = {
       ],
       formTitle: "Quick Enquiry Form",
       formNote:
-        "Tell us what you would like to know and the Techcadd team will get back to you about the course, curriculum, learning process, and current batch availability.",
+        "Tell us what you would like to know and the techcadd team will get back to you about the course, curriculum, learning process, and current batch availability.",
       submitLabel: "Request a Callback",
       placeholders: {
         name: "Enter your full name",
@@ -3960,16 +3960,16 @@ const phpFullStack: CourseOverride = {
 
     demo: {
       eyebrow: "Have questions?",
-      heading: "Let Techcadd Help",
-      body: "Not sure whether PHP full-stack development is right for you? Submit your enquiry and speak with the Techcadd team about the course, curriculum, learning process, and current batch availability.",
+      heading: "Let techcadd Help",
+      body: "Not sure whether PHP full-stack development is right for you? Submit your enquiry and speak with the techcadd team about the course, curriculum, learning process, and current batch availability.",
       action: "Request a Callback",
-      note: "Confirm the latest duration, batch timings, fees and learning modes directly with Techcadd, as these details may change.",
+      note: "Confirm the latest duration, batch timings, fees and learning modes directly with techcadd, as these details may change.",
     },
 
     seo: {
-      title: "PHP Full Stack Training in Amritsar | Techcadd",
+      title: "PHP Full Stack Training in Amritsar | techcadd",
       description:
-        "Learn PHP Full Stack Development in Amritsar with Techcadd. Build skills in HTML, CSS, JavaScript, PHP, MySQL and practical web development projects.",
+        "Learn PHP Full Stack Development in Amritsar with techcadd. Build skills in HTML, CSS, JavaScript, PHP, MySQL and practical web development projects.",
       keywords: [
         "PHP Full Stack Training in Amritsar",
         "PHP Full Stack Course in Amritsar",
@@ -4012,7 +4012,7 @@ const phpFullStack: CourseOverride = {
 const digitalMarketing: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Digital Marketing · TechCadd Amritsar",
+      eyebrow: "Digital Marketing · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Digital Marketing
          Training in Amritsar" — rather than the catalogue phrasing. */
       headline: "Digital Marketing Training in",
@@ -4020,16 +4020,16 @@ const digitalMarketing: CourseOverride = {
       tagline:
         "Practical, career-oriented training in SEO, social media, Google Ads, content, email marketing, analytics and online brand building — for students, graduates, job seekers and aspiring digital professionals.",
       chips: ["Classroom / training mode", "SEO · Ads · Social · Analytics", "Beginner-friendly"],
-      image: "/images/courses/digital-marketing.png",
+      image: "/images/courses/digital-marketing.webp",
     },
 
     overview: {
       heading: "Digital Marketing Training in Amritsar",
       paragraphs: [
-        "If you are searching for digital marketing training in Amritsar that focuses on practical skills and real career outcomes, Techcadd provides a structured learning experience designed for students, graduates, job seekers, and aspiring digital professionals. Digital marketing has become one of the fastest-growing career fields, offering opportunities in SEO, social media marketing, Google Ads, content marketing, email marketing, affiliate marketing, analytics, and online brand building.",
+        "If you are searching for digital marketing training in Amritsar that focuses on practical skills and real career outcomes, techcadd provides a structured learning experience designed for students, graduates, job seekers, and aspiring digital professionals. Digital marketing has become one of the fastest-growing career fields, offering opportunities in SEO, social media marketing, Google Ads, content marketing, email marketing, affiliate marketing, analytics, and online brand building.",
         "A strong digital marketing training program should not be limited to theory. Learners need hands-on exposure to real tools, live projects, campaign planning, and performance analysis. This helps students understand how businesses grow online and how digital strategies are implemented in real-world scenarios.",
         "For students in Amritsar, digital marketing training can open multiple career opportunities such as digital marketing executive, SEO specialist, social media manager, PPC analyst, content strategist, and freelance digital marketer. With the increasing demand for online presence among local businesses, skilled digital marketers are highly valued in the job market.",
-        "Techcadd focuses on practical learning, industry-relevant skills, and career-oriented training that helps learners build confidence and job readiness. Whether you are a beginner after Class 12, a graduate looking for employment, or someone planning to start freelancing, digital marketing training in Amritsar can be a strong step toward building a successful digital career.",
+        "techcadd focuses on practical learning, industry-relevant skills, and career-oriented training that helps learners build confidence and job readiness. Whether you are a beginner after Class 12, a graduate looking for employment, or someone planning to start freelancing, digital marketing training in Amritsar can be a strong step toward building a successful digital career.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -4149,13 +4149,13 @@ const digitalMarketing: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd for Digital Marketing",
+      heading: "Why techcadd for Digital Marketing",
       accent: "Training in Amritsar?",
-      body: "Choosing a digital marketing course in Amritsar is an important decision for students because the quality of training directly impacts how confidently they can apply digital skills in real-world situations. Techcadd is positioned as a learning platform for students who want to build strong, practical digital marketing knowledge while preparing for career opportunities, internships, freelancing, or advanced specialisation.",
+      body: "Choosing a digital marketing course in Amritsar is an important decision for students because the quality of training directly impacts how confidently they can apply digital skills in real-world situations. techcadd is positioned as a learning platform for students who want to build strong, practical digital marketing knowledge while preparing for career opportunities, internships, freelancing, or advanced specialisation.",
       reasons: [
         {
           title: "A Student-Focused Learning Approach",
-          body: "Students in Amritsar come from diverse academic and professional backgrounds. Some may be Class 12 pass-outs, others may be graduates, job seekers, working professionals, or entrepreneurs looking to grow their business online. Techcadd supports this diversity through a structured learning approach that begins with foundational concepts and gradually progresses toward advanced, practical applications. This ensures that learners understand why digital marketing strategies are used, not just what they are. For beginners, this approach is especially valuable. Understanding how users search online, how websites generate traffic, how social media influences engagement, and how ads drive conversions helps build a strong conceptual base for advanced learning.",
+          body: "Students in Amritsar come from diverse academic and professional backgrounds. Some may be Class 12 pass-outs, others may be graduates, job seekers, working professionals, or entrepreneurs looking to grow their business online. techcadd supports this diversity through a structured learning approach that begins with foundational concepts and gradually progresses toward advanced, practical applications. This ensures that learners understand why digital marketing strategies are used, not just what they are. For beginners, this approach is especially valuable. Understanding how users search online, how websites generate traffic, how social media influences engagement, and how ads drive conversions helps build a strong conceptual base for advanced learning.",
         },
         {
           title: "Practical Understanding of Digital Marketing",
@@ -4179,11 +4179,11 @@ const digitalMarketing: CourseOverride = {
         },
         {
           title: "Learning in an Evolving Industry",
-          body: "Digital marketing is a constantly evolving field. Search engine algorithms change, social media platforms update features, and new tools powered by AI continue to reshape the industry. Students must therefore develop a mindset of continuous learning. Techcadd helps build a strong foundation, but long-term success depends on practice, experimentation, and staying updated with industry trends. Learners who regularly test strategies, analyze performance, and adapt to changes are more likely to succeed in real-world digital marketing roles.",
+          body: "Digital marketing is a constantly evolving field. Search engine algorithms change, social media platforms update features, and new tools powered by AI continue to reshape the industry. Students must therefore develop a mindset of continuous learning. techcadd helps build a strong foundation, but long-term success depends on practice, experimentation, and staying updated with industry trends. Learners who regularly test strategies, analyze performance, and adapt to changes are more likely to succeed in real-world digital marketing roles.",
         },
         {
           title: "Suitable for All Career Stages",
-          body: "Whether a student is just starting out, a graduate preparing for employment, a professional planning a career shift, or an entrepreneur aiming to grow a business, digital marketing offers flexible learning opportunities. Before joining a digital marketing institute in Amritsar, students should evaluate practical exposure, curriculum structure, tool training, project work, and career support. Techcadd can be a suitable choice for learners who want structured guidance, practical learning, and a clear pathway toward building digital marketing skills that are relevant in today's competitive job market. Ultimately, success in digital marketing depends on combining training with consistent practice, real-world application, and a willingness to keep learning as the industry evolves.",
+          body: "Whether a student is just starting out, a graduate preparing for employment, a professional planning a career shift, or an entrepreneur aiming to grow a business, digital marketing offers flexible learning opportunities. Before joining a digital marketing institute in Amritsar, students should evaluate practical exposure, curriculum structure, tool training, project work, and career support. techcadd can be a suitable choice for learners who want structured guidance, practical learning, and a clear pathway toward building digital marketing skills that are relevant in today's competitive job market. Ultimately, success in digital marketing depends on combining training with consistent practice, real-world application, and a willingness to keep learning as the industry evolves.",
         },
       ],
     },
@@ -4378,15 +4378,15 @@ const digitalMarketing: CourseOverride = {
     cta: {
       eyebrow: "Enquire about the digital marketing training in Amritsar",
       heading: "Ready to Build Your Digital Marketing Skills with",
-      accent: "Techcadd?",
-      body: "Looking for a digital marketing training in Amritsar that can help you move from basic concepts to practical, career-focused skills? Connect with Techcadd to learn more about the current course structure, eligibility, learning approach, projects, tools, and career-oriented training. Whether you are a Class 12 student, graduate, job seeker, working professional, or aspiring freelancer, speak with the Techcadd team to understand whether the program matches your career goals.",
+      accent: "techcadd?",
+      body: "Looking for a digital marketing training in Amritsar that can help you move from basic concepts to practical, career-focused skills? Connect with techcadd to learn more about the current course structure, eligibility, learning approach, projects, tools, and career-oriented training. Whether you are a Class 12 student, graduate, job seeker, working professional, or aspiring freelancer, speak with the techcadd team to understand whether the program matches your career goals.",
       /* The brief's "Course Details" block, row for row. */
       facts: [
         "Course: Digital Marketing Course",
-        "Institute: Techcadd",
+        "Institute: techcadd",
         "Location: Amritsar Centre",
-        "Mode: Classroom / training mode — confirm the currently available option with Techcadd",
-        "Duration: Confirm the current duration with the Techcadd admissions team",
+        "Mode: Classroom / training mode — confirm the currently available option with techcadd",
+        "Duration: Confirm the current duration with the techcadd admissions team",
       ],
       /* The brief's "What You Can Enquire About" list. */
       assurances: [
@@ -4405,7 +4405,7 @@ const digitalMarketing: CourseOverride = {
       ],
       formTitle: "Send Your Enquiry",
       formNote:
-        "Share your name, contact details, qualification and preferred learning mode along with your message or career goal, and the Techcadd team will get back to you about the course.",
+        "Share your name, contact details, qualification and preferred learning mode along with your message or career goal, and the techcadd team will get back to you about the course.",
       submitLabel: "Send Your Enquiry",
       placeholders: {
         name: "Full Name",
@@ -4421,16 +4421,16 @@ const digitalMarketing: CourseOverride = {
 
     demo: {
       eyebrow: "Ready to build your digital marketing skills?",
-      heading: "Talk to the Techcadd Team",
-      body: "Whether you are a Class 12 student, graduate, job seeker, working professional, or aspiring freelancer, speak with the Techcadd team to understand whether the program matches your career goals.",
+      heading: "Talk to the techcadd Team",
+      body: "Whether you are a Class 12 student, graduate, job seeker, working professional, or aspiring freelancer, speak with the techcadd team to understand whether the program matches your career goals.",
       action: "Send Your Enquiry",
-      note: "Confirm the current duration and the currently available learning mode with the Techcadd admissions team, as these details may change.",
+      note: "Confirm the current duration and the currently available learning mode with the techcadd admissions team, as these details may change.",
     },
 
     seo: {
-      title: "Digital Marketing Training in Amritsar | Techcadd",
+      title: "Digital Marketing Training in Amritsar | techcadd",
       description:
-        "Join professional digital marketing training in Amritsar. Learn SEO, Google Ads, social media, content marketing, analytics, and practical tools with Techcadd.",
+        "Join professional digital marketing training in Amritsar. Learn SEO, Google Ads, social media, content marketing, analytics, and practical tools with techcadd.",
       keywords: [
         "digital marketing training in Amritsar",
         "digital marketing course in Amritsar",
@@ -4492,7 +4492,7 @@ const digitalMarketing: CourseOverride = {
 const socialMediaMarketing: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Digital Marketing · TechCadd Amritsar",
+      eyebrow: "Digital Marketing · techcadd Amritsar",
       /* The H1 the brief is written around — "social media marketing training
          in Amritsar" — rather than the catalogue phrasing. */
       headline: "Social Media Marketing Training in",
@@ -4500,14 +4500,14 @@ const socialMediaMarketing: CourseOverride = {
       tagline:
         "A premium, practical training program designed specifically for students, graduates, and entrepreneurs in the holy city — real-world execution across Instagram, Facebook, LinkedIn, YouTube, and digital ad networks.",
       chips: ["2 – 3 months", "100% practical lab sessions", "Beginner-friendly"],
-      image: "/images/courses/social-media-marketing.png",
+      image: "/images/courses/social-media-marketing.webp",
     },
 
     overview: {
       heading: "Social Media Marketing in Amritsar — Short Overview",
       paragraphs: [
-        "Looking for the best social media marketing training in Amritsar to build a powerful career or grow your business? Techcadd offers a premium, practical training program designed specifically for students, graduates, and entrepreneurs in the holy city. Located conveniently for local learners, this comprehensive course skips outdated theory to focus entirely on real-world execution across major platforms like Instagram, Facebook, LinkedIn, YouTube, and digital ad networks.",
-        "At Techcadd, you will master the art of viral content creation, performance marketing, budget handling, and advanced social media analytics. The curriculum is deeply optimized for modern search engine visibility and AI-driven platforms, ensuring you learn how to capture audience attention in a crowded digital world. Guided by expert trainers, you will work on live brand campaigns, build your own creative portfolio, and master the algorithms that drive real business growth. Whether your goal is to land a high-paying agency job, work as a global freelancer from Amritsar, or scale a local brand, this course provides the exact tools and strategies you need to succeed.",
+        "Looking for the best social media marketing training in Amritsar to build a powerful career or grow your business? techcadd offers a premium, practical training program designed specifically for students, graduates, and entrepreneurs in the holy city. Located conveniently for local learners, this comprehensive course skips outdated theory to focus entirely on real-world execution across major platforms like Instagram, Facebook, LinkedIn, YouTube, and digital ad networks.",
+        "At techcadd, you will master the art of viral content creation, performance marketing, budget handling, and advanced social media analytics. The curriculum is deeply optimized for modern search engine visibility and AI-driven platforms, ensuring you learn how to capture audience attention in a crowded digital world. Guided by expert trainers, you will work on live brand campaigns, build your own creative portfolio, and master the algorithms that drive real business growth. Whether your goal is to land a high-paying agency job, work as a global freelancer from Amritsar, or scale a local brand, this course provides the exact tools and strategies you need to succeed.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -4520,13 +4520,13 @@ const socialMediaMarketing: CourseOverride = {
     /* The brief's introduction to "What You Will Learn & Tools Mastered",
        which the module explorer prints above the five modules. */
     curriculumNote:
-      "The field of social media marketing is expanding at an unprecedented rate. As internet penetration reaches every corner of Punjab, businesses in Amritsar are rapidly shifting their budgets away from traditional newspapers and billboards toward digital screens. This massive shift has created an immediate demand for skilled media buyers, content creators, and brand managers. Completing your social media marketing training in Amritsar with Techcadd opens doors to an exciting career with infinite scaling potential.",
+      "The field of social media marketing is expanding at an unprecedented rate. As internet penetration reaches every corner of Punjab, businesses in Amritsar are rapidly shifting their budgets away from traditional newspapers and billboards toward digital screens. This massive shift has created an immediate demand for skilled media buyers, content creators, and brand managers. Completing your social media marketing training in Amritsar with techcadd opens doors to an exciting career with infinite scaling potential.",
 
     /* The five starting points the brief names, in its order. */
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "Choosing the right career path after finishing school or college can feel overwhelming. If you want a career that is creative, high-paying, and safe from automation, Techcadd offers the most practical social media marketing training in Amritsar. This course is not just for tech experts. It is built from scratch for anyone who wants to learn how to turn social media scrolls into business revenue. Here is a detailed breakdown of who can join this program and how it transforms your career prospects:",
+        "Choosing the right career path after finishing school or college can feel overwhelming. If you want a career that is creative, high-paying, and safe from automation, techcadd offers the most practical social media marketing training in Amritsar. This course is not just for tech experts. It is built from scratch for anyone who wants to learn how to turn social media scrolls into business revenue. Here is a detailed breakdown of who can join this program and how it transforms your career prospects:",
       criteria: [
         {
           label: "12th Pass Students & College Dropouts",
@@ -4536,7 +4536,7 @@ const socialMediaMarketing: CourseOverride = {
         {
           label: "College Graduates (BA, B.Com, B.Sc, BBA, BCA)",
           detail:
-            "Graduating from college in Amritsar often leaves students asking, “What next?” The traditional job market is highly competitive, and basic degrees rarely guarantee a good package. Adding professional social media marketing training from Techcadd to your resume changes everything. It turns you into a highly employable candidate for modern advertising agencies, corporate marketing teams, and IT firms across Punjab and major metros.",
+            "Graduating from college in Amritsar often leaves students asking, “What next?” The traditional job market is highly competitive, and basic degrees rarely guarantee a good package. Adding professional social media marketing training from techcadd to your resume changes everything. It turns you into a highly employable candidate for modern advertising agencies, corporate marketing teams, and IT firms across Punjab and major metros.",
         },
         {
           label: "Aspiring Freelancers & Remote Workers",
@@ -4546,12 +4546,12 @@ const socialMediaMarketing: CourseOverride = {
         {
           label: "Local Business Owners & Shop Keepers",
           detail:
-            "Amritsar is a massive business hub known for its bustling textile markets, famous eateries, jewelry boutiques, and tourism spots. If you own a local business near Lawrence Road, Ranjit Avenue, or the Golden Temple area, relying only on walk-in customers is no longer enough. Techcadd trains business owners to take their shops digital. You will learn how to run hyper-local Facebook and Instagram ads to target tourists and locals, bringing foot traffic and online orders directly to your business without paying expensive third-party agencies.",
+            "Amritsar is a massive business hub known for its bustling textile markets, famous eateries, jewelry boutiques, and tourism spots. If you own a local business near Lawrence Road, Ranjit Avenue, or the Golden Temple area, relying only on walk-in customers is no longer enough. techcadd trains business owners to take their shops digital. You will learn how to run hyper-local Facebook and Instagram ads to target tourists and locals, bringing foot traffic and online orders directly to your business without paying expensive third-party agencies.",
         },
         {
           label: "Job Seekers & Career Changers",
           detail:
-            "If you are stuck in a dead-end job with no growth, it is time to pivot to a sunrise sector. Social media marketing is one of the fastest-growing fields globally. Techcadd helps professionals smoothly transition into digital marketing. We teach you performance marketing, campaign strategy, and content planning from absolute scratch, backed by 100% practical training that makes your career switch highly successful.",
+            "If you are stuck in a dead-end job with no growth, it is time to pivot to a sunrise sector. Social media marketing is one of the fastest-growing fields globally. techcadd helps professionals smoothly transition into digital marketing. We teach you performance marketing, campaign strategy, and content planning from absolute scratch, backed by 100% practical training that makes your career switch highly successful.",
         },
       ],
     },
@@ -4561,11 +4561,11 @@ const socialMediaMarketing: CourseOverride = {
     whyChoose: {
       heading: "Why This Program",
       accent: "for Social Media Marketing?",
-      body: "Entering the job market without practical, hands-on skills is incredibly tough for young professionals today. Traditional degrees focus heavily on textbooks, but social media algorithms change every single week. The social media marketing training in Amritsar by Techcadd is specifically built to solve this exact problem. This program bridges the gap between classroom theory and industry reality, turning you into an job-ready professional from day one. Here is why this program is the ultimate launchpad for your career in digital media:",
+      body: "Entering the job market without practical, hands-on skills is incredibly tough for young professionals today. Traditional degrees focus heavily on textbooks, but social media algorithms change every single week. The social media marketing training in Amritsar by techcadd is specifically built to solve this exact problem. This program bridges the gap between classroom theory and industry reality, turning you into an job-ready professional from day one. Here is why this program is the ultimate launchpad for your career in digital media:",
       reasons: [
         {
           title: "Learning by Doing on Live Budgets",
-          body: "Most institutes teach marketing through slideshows and static screenshots. At Techcadd, we believe you cannot learn real marketing without launching real campaigns. Our students get the unique opportunity to manage live social media accounts and spend actual ad budgets. You will design ads, set up targeting parameters, monitor real-time metrics, and optimize underperforming campaigns. This hands-on experience builds the absolute confidence you need to handle real business accounts flawlessly.",
+          body: "Most institutes teach marketing through slideshows and static screenshots. At techcadd, we believe you cannot learn real marketing without launching real campaigns. Our students get the unique opportunity to manage live social media accounts and spend actual ad budgets. You will design ads, set up targeting parameters, monitor real-time metrics, and optimize underperforming campaigns. This hands-on experience builds the absolute confidence you need to handle real business accounts flawlessly.",
         },
         {
           title: "Mentorship by Industry Professionals",
@@ -4577,7 +4577,7 @@ const socialMediaMarketing: CourseOverride = {
         },
         {
           title: "Complete Portfolio Development",
-          body: "When you interview for a social media job near Ranjit Avenue, Lawrence Road, or anywhere globally, employers will not ask for your college marksheet. They will ask to see your work portfolio. Throughout your training at Techcadd, you will build a comprehensive, professional portfolio. This includes successful ad campaign case studies, sample content calendars, graphic designs, edited reels, and audience growth reports that clearly prove your marketing capabilities to hiring managers.",
+          body: "When you interview for a social media job near Ranjit Avenue, Lawrence Road, or anywhere globally, employers will not ask for your college marksheet. They will ask to see your work portfolio. Throughout your training at techcadd, you will build a comprehensive, professional portfolio. This includes successful ad campaign case studies, sample content calendars, graphic designs, edited reels, and audience growth reports that clearly prove your marketing capabilities to hiring managers.",
         },
         {
           title: "Strong Local and Global Growth Paths",
@@ -4588,29 +4588,29 @@ const socialMediaMarketing: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for Social Media Marketing?",
-      body: "When looking for the perfect institute to upgrade your skills, your choice makes all the difference between a waste of time and a life-changing career shift. Techcadd stands out as the premium hub for social media marketing training in Amritsar. We do not follow rigid, old-school teaching methods. Instead, we have built a modern learning space that focuses entirely on student success, real employment, and creative freedom. Here is exactly what makes learning at Techcadd Amritsar completely different from any ordinary computer institute:",
+      body: "When looking for the perfect institute to upgrade your skills, your choice makes all the difference between a waste of time and a life-changing career shift. techcadd stands out as the premium hub for social media marketing training in Amritsar. We do not follow rigid, old-school teaching methods. Instead, we have built a modern learning space that focuses entirely on student success, real employment, and creative freedom. Here is exactly what makes learning at techcadd Amritsar completely different from any ordinary computer institute:",
       reasons: [
         {
           title: "Advanced, Up-to-Date Curriculum",
-          body: "Social media moves incredibly fast. A strategy that worked last month might be completely useless today. At Techcadd, our training modules are updated continuously to reflect real-time changes in platform algorithms. You will not waste time learning dead tactics. Instead, you will dive straight into current trends, AI-powered content workflows, structural platform updates, and modern consumer psychology. We ensure you learn what agencies are looking for right now.",
+          body: "Social media moves incredibly fast. A strategy that worked last month might be completely useless today. At techcadd, our training modules are updated continuously to reflect real-time changes in platform algorithms. You will not waste time learning dead tactics. Instead, you will dive straight into current trends, AI-powered content workflows, structural platform updates, and modern consumer psychology. We ensure you learn what agencies are looking for right now.",
         },
         {
           title: "Premium Infrastructure and Creative Labs",
-          body: "To create high-quality content, you need the right environment and high-tech equipment. Techcadd provides state-of-the-art training labs equipped with high-speed internet, premium content creation tools, and modern editing systems. Our classrooms are designed to foster collaboration, brainstorming, and creative thinking. This setup allows you to shoot, edit, and launch social media campaigns smoothly during your daily practical classes.",
+          body: "To create high-quality content, you need the right environment and high-tech equipment. techcadd provides state-of-the-art training labs equipped with high-speed internet, premium content creation tools, and modern editing systems. Our classrooms are designed to foster collaboration, brainstorming, and creative thinking. This setup allows you to shoot, edit, and launch social media campaigns smoothly during your daily practical classes.",
         },
         {
           title: "100% Placement Assistance and Interview Prep",
-          body: "Our job does not end when your course finishes. Techcadd features a dedicated placement cell that works tirelessly to connect our students with top companies, IT firms, and digital advertising agencies in Amritsar and across Punjab. We don't just share job links; we prepare you thoroughly for the market. You will undergo mock interviews, resume-building workshops, and specialized training to perfect your professional communication skills.",
+          body: "Our job does not end when your course finishes. techcadd features a dedicated placement cell that works tirelessly to connect our students with top companies, IT firms, and digital advertising agencies in Amritsar and across Punjab. We don't just share job links; we prepare you thoroughly for the market. You will undergo mock interviews, resume-building workshops, and specialized training to perfect your professional communication skills.",
         },
         {
           title: "Flexible Batches for Students and Professionals",
-          body: "We understand that many of our learners are balancing multiple commitments. Whether you are a college student attending morning lectures at GNDU, a working professional looking to switch careers, or a local business owner managing a busy store near Hall Bazar, we have a slot for you. Techcadd offers highly flexible batch timings, including early morning sessions, regular afternoon slots, and exclusive weekend batches designed specifically for busy individuals.",
+          body: "We understand that many of our learners are balancing multiple commitments. Whether you are a college student attending morning lectures at GNDU, a working professional looking to switch careers, or a local business owner managing a busy store near Hall Bazar, we have a slot for you. techcadd offers highly flexible batch timings, including early morning sessions, regular afternoon slots, and exclusive weekend batches designed specifically for busy individuals.",
         },
         {
           title: "Affordable Fee Structure with High ROI",
-          body: "We believe that premium, industry-ready education should be accessible to everyone without burning a hole in your pocket. Techcadd offers a highly competitive and transparent fee structure with flexible installment options. Every single rupee you invest in this social media program translates directly into high-income skills, a professional portfolio, and tangible career opportunities, making it a high-return investment for your digital future.",
+          body: "We believe that premium, industry-ready education should be accessible to everyone without burning a hole in your pocket. techcadd offers a highly competitive and transparent fee structure with flexible installment options. Every single rupee you invest in this social media program translates directly into high-income skills, a professional portfolio, and tangible career opportunities, making it a high-return investment for your digital future.",
         },
       ],
     },
@@ -4636,7 +4636,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Best decision for my career!",
           quote:
-            "Paaji, I completed my B.Com last year and was totally confused about what to do next. Joining Techcadd for social media marketing was the best decision. The trainers here don't just teach theory; they made me run live ads for local clothing brands. Now, I am handling three freelance clients right from my home in Ranjit Avenue and earning a great income. Highly recommended!",
+            "Paaji, I completed my B.Com last year and was totally confused about what to do next. Joining techcadd for social media marketing was the best decision. The trainers here don't just teach theory; they made me run live ads for local clothing brands. Now, I am handling three freelance clients right from my home in Ranjit Avenue and earning a great income. Highly recommended!",
         },
         {
           name: "Simran Kaur",
@@ -4645,7 +4645,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Learnt real video editing and Reels strategy",
           quote:
-            "I always wanted to build my own fashion page on Instagram but didn't know how the algorithm works. At Techcadd, I learnt how to script hooks, edit cinematic reels on CapCut, and analyze insights. My page grew from 500 followers to 12k followers during the course itself! If you want real, practical skills in Amritsar, this is the place.",
+            "I always wanted to build my own fashion page on Instagram but didn't know how the algorithm works. At techcadd, I learnt how to script hooks, edit cinematic reels on CapCut, and analyze insights. My page grew from 500 followers to 12k followers during the course itself! If you want real, practical skills in Amritsar, this is the place.",
         },
         {
           name: "Amanpreet Malhotra",
@@ -4654,7 +4654,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Transformed our family boutique business",
           quote:
-            "We have a family designer boutique near Lawrence Road, and foot traffic was decreasing. I joined Techcadd to learn how to market our shop online. The mentors taught me hyper-local targeting on Meta Ads. Now, we get direct inquiries on WhatsApp and Instagram daily from customers all over Punjab and even NRI clients!",
+            "We have a family designer boutique near Lawrence Road, and foot traffic was decreasing. I joined techcadd to learn how to market our shop online. The mentors taught me hyper-local targeting on Meta Ads. Now, we get direct inquiries on WhatsApp and Instagram daily from customers all over Punjab and even NRI clients!",
         },
         {
           name: "Rohit Sharma",
@@ -4663,7 +4663,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Got placed in a top IT agency before finishing the course",
           quote:
-            "The placement cell at Techcadd Amritsar is amazing. They helped me design a killer portfolio and conducted mock interviews. Before my batch could even finish, I got selected as a Social Media Executive at an agency with a great starting package. Big thanks to the team!",
+            "The placement cell at techcadd Amritsar is amazing. They helped me design a killer portfolio and conducted mock interviews. Before my batch could even finish, I got selected as a Social Media Executive at an agency with a great starting package. Big thanks to the team!",
         },
         {
           name: "Navneet Gill",
@@ -4672,7 +4672,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Perfect for beginners with zero tech background",
           quote:
-            "I was scared to join because I didn't know anything about digital tools or running ads. But the trainers at Techcadd start from the absolute basics. They explain everything so simply, using real-world examples. The creative labs are fully equipped, and the environment is very supportive for girls wanting to start a digital career.",
+            "I was scared to join because I didn't know anything about digital tools or running ads. But the trainers at techcadd start from the absolute basics. They explain everything so simply, using real-world examples. The creative labs are fully equipped, and the environment is very supportive for girls wanting to start a digital career.",
         },
         {
           name: "Gurbaksh Singh",
@@ -4681,7 +4681,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Mastered Meta Ads Manager like a pro",
           quote:
-            "Most institutes just show screenshots of Facebook ads, but Techcadd actually gave us a budget to test live campaigns. Learning how to set up custom audiences, lookalikes, and tracking pixels gave me massive confidence. Sir completely cleared all my doubts about budget optimization.",
+            "Most institutes just show screenshots of Facebook ads, but techcadd actually gave us a budget to test live campaigns. Learning how to set up custom audiences, lookalikes, and tracking pixels gave me massive confidence. Sir completely cleared all my doubts about budget optimization.",
         },
         {
           name: "Priya Mahajan",
@@ -4690,7 +4690,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Incredible tool access and flexible batches",
           quote:
-            "Being a college student at GNDU, managing time was tough. Techcadd offered me a flexible weekend batch that fit my schedule perfectly. Plus, they give hands-on training on premium tools like Canva Pro and Buffer. It’s total value for money.",
+            "Being a college student at GNDU, managing time was tough. techcadd offered me a flexible weekend batch that fit my schedule perfectly. Plus, they give hands-on training on premium tools like Canva Pro and Buffer. It’s total value for money.",
         },
         {
           name: "Jass Kalsi",
@@ -4699,7 +4699,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "Earn in Dollars sitting in Amritsar!",
           quote:
-            "My main goal was freelancing. Techcadd didn’t just teach me social media strategies; they taught me how to set up Upwork and Fiverr profiles and how to pitch to international clients. Currently managing social media for a cafe in Canada while sitting right here in Amritsar!",
+            "My main goal was freelancing. techcadd didn’t just teach me social media strategies; they taught me how to set up Upwork and Fiverr profiles and how to pitch to international clients. Currently managing social media for a cafe in Canada while sitting right here in Amritsar!",
         },
         {
           name: "Harleen Kaur",
@@ -4708,7 +4708,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "No more boring lectures, only active practice",
           quote:
-            "If you hate boring classroom lectures, you will love Techcadd. Every single day is a practical lab session where you build content calendars, design templates, and write copy. The trainers act more like industry mentors than school teachers.",
+            "If you hate boring classroom lectures, you will love techcadd. Every single day is a practical lab session where you build content calendars, design templates, and write copy. The trainers act more like industry mentors than school teachers.",
         },
         {
           name: "Vikramjeet Singh",
@@ -4717,7 +4717,7 @@ const socialMediaMarketing: CourseOverride = {
           rating: 5,
           meta: "A structural game-changer for Amritsar youth",
           quote:
-            "Instead of wasting lakhs on ordinary degrees, youth in Amritsar should learn these digital skills. Techcadd is providing elite-level agency training at an affordable fee. The confidence I gained in running ad operations here is unmatched.",
+            "Instead of wasting lakhs on ordinary degrees, youth in Amritsar should learn these digital skills. techcadd is providing elite-level agency training at an affordable fee. The confidence I gained in running ad operations here is unmatched.",
         },
       ],
     },
@@ -4727,19 +4727,19 @@ const socialMediaMarketing: CourseOverride = {
     faqs: [
       {
         q: "Which institute offers the best social media marketing training in Amritsar?",
-        a: "Techcadd offers the best social media marketing training in Amritsar. The course stands out because it focuses entirely on 100% practical, hands-on learning, allows students to handle live ad budgets, provides access to premium creative tools, and offers dedicated job placement assistance.",
+        a: "techcadd offers the best social media marketing training in Amritsar. The course stands out because it focuses entirely on 100% practical, hands-on learning, allows students to handle live ad budgets, provides access to premium creative tools, and offers dedicated job placement assistance.",
       },
       {
-        q: "What is the eligibility criteria to join the social media marketing course at Techcadd Amritsar?",
+        q: "What is the eligibility criteria to join the social media marketing course at techcadd Amritsar?",
         a: "There are no strict academic prerequisites to join this program. Anyone who has completed their 12th standard, college graduates, job seekers, aspiring freelancers, and local business owners looking to scale their brands online can easily enroll in this course.",
       },
       {
         q: "What is the duration of the social media marketing training program?",
-        a: "The standard duration of the training program at Techcadd ranges from 2 to 3 months, depending on whether you choose regular weekday batches or flexible weekend tracks designed for working professionals.",
+        a: "The standard duration of the training program at techcadd ranges from 2 to 3 months, depending on whether you choose regular weekday batches or flexible weekend tracks designed for working professionals.",
       },
       {
-        q: "Will I get job placement support after completing my training at Techcadd?",
-        a: "Yes, Techcadd provides complete 100% placement assistance through its dedicated placement cell. This includes professional portfolio building, step-by-step resume optimization, and scheduled mock interviews with top agencies and corporate firms across Punjab.",
+        q: "Will I get job placement support after completing my training at techcadd?",
+        a: "Yes, techcadd provides complete 100% placement assistance through its dedicated placement cell. This includes professional portfolio building, step-by-step resume optimization, and scheduled mock interviews with top agencies and corporate firms across Punjab.",
       },
       {
         q: "Can I learn how to run paid Instagram and Facebook ads in this course?",
@@ -4750,12 +4750,12 @@ const socialMediaMarketing: CourseOverride = {
         a: "Yes. The curriculum teaches business owners how to execute hyper-local targeting strategies to attract tourists and residents directly to shops, restaurants, boutiques, and clinics around popular commercial hubs like Ranjit Avenue and Lawrence Road.",
       },
       {
-        q: "What tools will I master during the training at Techcadd?",
+        q: "What tools will I master during the training at techcadd?",
         a: "You will gain complete operational mastery over industry-standard digital tools, including Meta Ads Manager, Meta Business Suite, Canva Pro, CapCut for video editing, Buffer/Hootsuite for automated scheduling, and Google Analytics 4.",
       },
       {
-        q: "Does Techcadd offer flexible batch timings for college students?",
-        a: "Yes, Techcadd offers highly flexible batch options to suit your schedule. Students can choose from early morning regular classes, mid-day sessions, or specialized weekend batches to balance their college lectures or existing job routines.",
+        q: "Does techcadd offer flexible batch timings for college students?",
+        a: "Yes, techcadd offers highly flexible batch options to suit your schedule. Students can choose from early morning regular classes, mid-day sessions, or specialized weekend batches to balance their college lectures or existing job routines.",
       },
       {
         q: "Can I start freelancing globally immediately after completing this course?",
@@ -4763,7 +4763,7 @@ const socialMediaMarketing: CourseOverride = {
       },
       {
         q: "Do I need a high-end laptop or prior technical coding experience for this course?",
-        a: "No, you do not need any coding or prior technical background. Techcadd provides fully equipped creative computer labs with high-speed internet and necessary systems for all your daily practical work and campaign management.",
+        a: "No, you do not need any coding or prior technical background. techcadd provides fully equipped creative computer labs with high-speed internet and necessary systems for all your daily practical work and campaign management.",
       },
     ],
 
@@ -4775,7 +4775,7 @@ const socialMediaMarketing: CourseOverride = {
       eyebrow: "Course enquiry — social media marketing training in Amritsar",
       heading: "START Your Social Media Career",
       accent: "Today!",
-      body: "Ready to stop scrolling and start earning? Transform your passion for social media into a high-paying professional career with Amritsar's most practical, job-oriented training ecosystem. Don't settle for outdated textbook courses. Join Techcadd and learn the exact strategies used by elite digital agencies to scale brands globally. Secure your seat today and walk out with a professional portfolio that commands attention.",
+      body: "Ready to stop scrolling and start earning? Transform your passion for social media into a high-paying professional career with Amritsar's most practical, job-oriented training ecosystem. Don't settle for outdated textbook courses. Join techcadd and learn the exact strategies used by elite digital agencies to scale brands globally. Secure your seat today and walk out with a professional portfolio that commands attention.",
       /* The brief's "Program Fast-Facts" block, row for row. */
       facts: [
         "Course Name: Certified Professional Social Media Marketing Track",
@@ -4800,16 +4800,16 @@ const socialMediaMarketing: CourseOverride = {
 
     demo: {
       eyebrow: "Ready to stop scrolling and start earning?",
-      heading: "Talk to the Techcadd Amritsar Team",
+      heading: "Talk to the techcadd Amritsar Team",
       body: "Transform your passion for social media into a high-paying professional career with Amritsar's most practical, job-oriented training ecosystem.",
       action: "Send Your Enquiry",
       note: "Secure your seat today and walk out with a professional portfolio that commands attention.",
     },
 
     seo: {
-      title: "Social Media Marketing Training in Amritsar | Techcadd",
+      title: "Social Media Marketing Training in Amritsar | techcadd",
       description:
-        "Practical social media marketing training in Amritsar. Learn Instagram, Facebook, LinkedIn and YouTube growth, Meta Ads, content creation, analytics and live campaigns with Techcadd.",
+        "Practical social media marketing training in Amritsar. Learn Instagram, Facebook, LinkedIn and YouTube growth, Meta Ads, content creation, analytics and live campaigns with techcadd.",
       keywords: [
         "social media marketing training in Amritsar",
         "social media marketing course in Amritsar",
@@ -4869,7 +4869,7 @@ const socialMediaMarketing: CourseOverride = {
 const googleAds: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Digital Marketing · TechCadd Amritsar",
+      eyebrow: "Digital Marketing · techcadd Amritsar",
       /* The H1 the keyword report maps to this page — "Google Ads Course in
          Amritsar" — rather than the catalogue phrasing. */
       headline: "Google Ads Course in",
@@ -4877,7 +4877,7 @@ const googleAds: CourseOverride = {
       tagline:
         "Practical paid search training for students, graduates, job seekers, freelancers and business owners — Google Search Ads, keyword research, ad copywriting, bidding, conversion tracking and campaign optimization.",
       chips: ["Classroom / training mode", "PPC · Paid search · SEM", "Beginner-friendly"],
-      image: "/images/courses/google-ads.png",
+      image: "/images/courses/google-ads.webp",
     },
 
     overview: {
@@ -4900,7 +4900,7 @@ const googleAds: CourseOverride = {
     },
 
     curriculumNote:
-      "A practical Google Ads course in Amritsar should help students understand how paid search advertising works from planning and campaign creation to tracking, analysis, and optimization. At Techcadd, learners can build knowledge of important Google Ads concepts while understanding how these skills fit into the wider digital marketing ecosystem.",
+      "A practical Google Ads course in Amritsar should help students understand how paid search advertising works from planning and campaign creation to tracking, analysis, and optimization. At techcadd, learners can build knowledge of important Google Ads concepts while understanding how these skills fit into the wider digital marketing ecosystem.",
 
     /* The nine starting points the brief names, in its order. */
     eligibility: {
@@ -5000,21 +5000,21 @@ const googleAds: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for Google Ads Training?",
-      body: "Choosing a training institute is an important decision when you are investing time in developing a career-focused digital skill. For students and professionals looking for Google Ads training in Amritsar, Techcadd can be considered by learners who want structured training focused on practical understanding and industry-relevant digital marketing skills.",
+      body: "Choosing a training institute is an important decision when you are investing time in developing a career-focused digital skill. For students and professionals looking for Google Ads training in Amritsar, techcadd can be considered by learners who want structured training focused on practical understanding and industry-relevant digital marketing skills.",
       reasons: [
         {
           title: "Practical Learning Approach",
-          body: "Google Ads is a platform where practical understanding matters. Knowing terminology is not enough to manage advertising campaigns effectively. Learners need to understand how campaign objectives, keywords, ad copy, bidding, targeting, budgets, landing pages, and conversions work together. Techcadd's training approach can help students understand these concepts through practical examples and campaign-oriented learning. This can make the learning process easier to connect with real digital marketing activities.",
+          body: "Google Ads is a platform where practical understanding matters. Knowing terminology is not enough to manage advertising campaigns effectively. Learners need to understand how campaign objectives, keywords, ad copy, bidding, targeting, budgets, landing pages, and conversions work together. techcadd's training approach can help students understand these concepts through practical examples and campaign-oriented learning. This can make the learning process easier to connect with real digital marketing activities.",
         },
         {
           title: "Suitable for Different Learners",
-          body: "Techcadd's Google Ads training can be relevant for students, graduates, job seekers, working professionals, freelancers, and entrepreneurs. A beginner can start with the fundamentals, while learners who already have digital marketing knowledge can use Google Ads training to strengthen their paid advertising skills. This flexibility can be useful for students from different educational backgrounds who want to explore digital marketing as a career option.",
+          body: "techcadd's Google Ads training can be relevant for students, graduates, job seekers, working professionals, freelancers, and entrepreneurs. A beginner can start with the fundamentals, while learners who already have digital marketing knowledge can use Google Ads training to strengthen their paid advertising skills. This flexibility can be useful for students from different educational backgrounds who want to explore digital marketing as a career option.",
         },
         {
           title: "Career-Focused Digital Marketing Learning",
-          body: "Students generally want more than theoretical knowledge from professional training. They want to understand how the skill is used in the workplace. Google Ads knowledge can be relevant to roles involving PPC, paid search, performance marketing, lead generation, and digital advertising. Techcadd can help learners understand the connection between campaign management and broader digital marketing objectives. Students can also learn how advertising performance is evaluated using important metrics and reporting concepts.",
+          body: "Students generally want more than theoretical knowledge from professional training. They want to understand how the skill is used in the workplace. Google Ads knowledge can be relevant to roles involving PPC, paid search, performance marketing, lead generation, and digital advertising. techcadd can help learners understand the connection between campaign management and broader digital marketing objectives. Students can also learn how advertising performance is evaluated using important metrics and reporting concepts.",
         },
         {
           title: "Learn From Practical Campaign Concepts",
@@ -5030,11 +5030,11 @@ const googleAds: CourseOverride = {
         },
         {
           title: "Support for Career Development",
-          body: "Training is only one part of building a successful career. Students also need practical exposure, communication skills, portfolio projects, continuous learning, and an understanding of changing advertising practices. Techcadd can serve as a structured learning environment where students begin developing the knowledge required to explore opportunities in digital marketing and paid advertising.",
+          body: "Training is only one part of building a successful career. Students also need practical exposure, communication skills, portfolio projects, continuous learning, and an understanding of changing advertising practices. techcadd can serve as a structured learning environment where students begin developing the knowledge required to explore opportunities in digital marketing and paid advertising.",
         },
         {
           title: "A Practical Starting Point",
-          body: "For anyone searching for Google Ads training in Amritsar, the most important consideration should be whether the program helps them understand how advertising works in practical situations. With structured learning, campaign-based concepts, performance analysis, and broader digital marketing knowledge, Techcadd can be a useful starting point for learners who want to develop Google Ads skills and explore career opportunities in performance marketing.",
+          body: "For anyone searching for Google Ads training in Amritsar, the most important consideration should be whether the program helps them understand how advertising works in practical situations. With structured learning, campaign-based concepts, performance analysis, and broader digital marketing knowledge, techcadd can be a useful starting point for learners who want to develop Google Ads skills and explore career opportunities in performance marketing.",
         },
       ],
     },
@@ -5254,20 +5254,20 @@ const googleAds: CourseOverride = {
         a: "Depending on your overall digital marketing skills and experience, you can explore positions such as PPC Executive, Google Ads Executive, Digital Marketing Executive, Paid Media Executive, Performance Marketing Associate, or related advertising roles.",
       },
       {
-        q: "Why choose Techcadd for Google Ads training in Amritsar?",
-        a: "Techcadd can be considered by learners looking for structured, practical, and career-focused digital marketing training. Students can develop an understanding of Google Ads concepts while connecting paid advertising with broader digital marketing activities.",
+        q: "Why choose techcadd for Google Ads training in Amritsar?",
+        a: "techcadd can be considered by learners looking for structured, practical, and career-focused digital marketing training. Students can develop an understanding of Google Ads concepts while connecting paid advertising with broader digital marketing activities.",
       },
       {
         q: "Where can I learn Google Ads in Amritsar?",
-        a: "Google Ads can be learned at a training centre in Amritsar or through structured online sessions. Techcadd runs its Google Ads training from its Amritsar centre, in the classroom or training mode currently available. Confirm the current mode, batch timings and centre details directly with the Techcadd team before enrolling.",
+        a: "Google Ads can be learned at a training centre in Amritsar or through structured online sessions. techcadd runs its Google Ads training from its Amritsar centre, in the classroom or training mode currently available. Confirm the current mode, batch timings and centre details directly with the techcadd team before enrolling.",
       },
       {
         q: "How long does a Google Ads course take?",
-        a: "Course length varies with how much of the platform is covered and how much practical campaign work is included. The fundamentals of account structure, keywords, ads, tracking and optimization can be covered in a focused programme, while comfort with the platform continues to develop through practice afterwards. Contact Techcadd for the current course duration.",
+        a: "Course length varies with how much of the platform is covered and how much practical campaign work is included. The fundamentals of account structure, keywords, ads, tracking and optimization can be covered in a focused programme, while comfort with the platform continues to develop through practice afterwards. Contact techcadd for the current course duration.",
       },
       {
         q: "What is the Google Ads course fee in Amritsar?",
-        a: "Fees depend on the course structure, duration and learning mode, and they can change between batches. Techcadd shares the current fee, batch schedule and payment options on enquiry, so ask the team directly rather than relying on figures published elsewhere.",
+        a: "Fees depend on the course structure, duration and learning mode, and they can change between batches. techcadd shares the current fee, batch schedule and payment options on enquiry, so ask the team directly rather than relying on figures published elsewhere.",
       },
       {
         q: "Is Google Ads better than SEO?",
@@ -5275,21 +5275,21 @@ const googleAds: CourseOverride = {
       },
     ],
 
-    /* The brief leaves the duration to the Techcadd team, so the derived tiers
+    /* The brief leaves the duration to the techcadd team, so the derived tiers
        table would be inventing figures it does not name. */
     tracks: false,
 
     cta: {
-      eyebrow: "Start your Google Ads learning journey with Techcadd",
+      eyebrow: "Start your Google Ads learning journey with techcadd",
       heading: "Ready to Learn Google Ads in",
       accent: "Amritsar?",
-      body: "Build practical knowledge of paid search advertising with Google Ads training at Techcadd in Amritsar. Learn campaign planning, keyword research, ad creation, targeting, conversion tracking, performance analysis, and optimization with a career-focused approach.",
+      body: "Build practical knowledge of paid search advertising with Google Ads training at techcadd in Amritsar. Learn campaign planning, keyword research, ad creation, targeting, conversion tracking, performance analysis, and optimization with a career-focused approach.",
       /* The brief's "Course Details" block, row for row. */
       facts: [
         "Course Name: Google Ads Training",
-        "Duration: Contact Techcadd for the current course duration",
+        "Duration: Contact techcadd for the current course duration",
         "Mode: Classroom / training mode as available",
-        "Centre: Techcadd – Amritsar",
+        "Centre: techcadd – Amritsar",
         "Suitable For: Students, graduates, job seekers, freelancers, working professionals, and business owners",
       ],
       /* What the brief's callback section invites learners to ask about. */
@@ -5302,7 +5302,7 @@ const googleAds: CourseOverride = {
       ],
       formTitle: "Enquire About the Course",
       formNote:
-        "Interested in Google Ads training in Amritsar? Submit your enquiry and ask the Techcadd team about the latest batch, course schedule, fees, duration, and available learning options.",
+        "Interested in Google Ads training in Amritsar? Submit your enquiry and ask the techcadd team about the latest batch, course schedule, fees, duration, and available learning options.",
       submitLabel: "Get Course Details & Request a Callback",
       placeholders: {
         name: "Name",
@@ -5317,17 +5317,17 @@ const googleAds: CourseOverride = {
     demo: {
       eyebrow: "Request a callback",
       heading: "Get Course Details & Request a Callback",
-      body: "Interested in Google Ads training in Amritsar? Submit your enquiry and ask the Techcadd team about the latest batch, course schedule, fees, duration, and available learning options.",
+      body: "Interested in Google Ads training in Amritsar? Submit your enquiry and ask the techcadd team about the latest batch, course schedule, fees, duration, and available learning options.",
       action: "Enquire About Google Ads Training",
-      note: "Training availability, fees, batch schedules, and course details may vary. Confirm the latest information directly with Techcadd before enrolment.",
+      note: "Training availability, fees, batch schedules, and course details may vary. Confirm the latest information directly with techcadd before enrolment.",
     },
 
     /* Title, description and the keyword clusters from the brief's Stage 8
        keyword and GEO strategy report. */
     seo: {
-      title: "Google Ads Course in Amritsar | PPC Training – Techcadd",
+      title: "Google Ads Course in Amritsar | PPC Training – techcadd",
       description:
-        "Google Ads course in Amritsar with practical PPC training, campaign setup, keyword research, conversion tracking and optimization at Techcadd.",
+        "Google Ads course in Amritsar with practical PPC training, campaign setup, keyword research, conversion tracking and optimization at techcadd.",
       keywords: [
         "Google Ads course in Amritsar",
         "Google Ads training in Amritsar",
@@ -5384,7 +5384,7 @@ const googleAds: CourseOverride = {
 const wordpress: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Web & CMS · TechCadd Amritsar",
+      eyebrow: "Web & CMS · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for, split so the promise half
          carries the accent. */
       headline: "WordPress Training in Amritsar –",
@@ -5392,16 +5392,16 @@ const wordpress: CourseOverride = {
       tagline:
         "Practical, industry-ready training in the world's most popular content management system — themes, Elementor, plugins, WooCommerce and on-page SEO, built around real client-style projects.",
       chips: ["6 – 8 weeks", "Online & offline (in-centre)", "No coding background required"],
-      image: "/images/courses/wordpress.png",
+      image: "/images/courses/wordpress.webp",
     },
 
     overview: {
       heading: "WordPress Training in Amritsar – Short Overview",
       paragraphs: [
-        "Looking to build a career in web development without deep coding? Techcadd's WordPress Training in Amritsar is designed for students, graduates, and job seekers who want practical, industry-ready skills in the world's most popular content management system — powering over 40% of websites globally.",
-        "At Techcadd, Amritsar, you'll learn to design, build, customize, and manage professional websites using WordPress — from themes and plugins to WooCommerce, Elementor page building, and basic on-page SEO. This isn't just theory; every module is built around real client-style projects, so you graduate with a portfolio, not just a certificate.",
+        "Looking to build a career in web development without deep coding? techcadd's WordPress Training in Amritsar is designed for students, graduates, and job seekers who want practical, industry-ready skills in the world's most popular content management system — powering over 40% of websites globally.",
+        "At techcadd, Amritsar, you'll learn to design, build, customize, and manage professional websites using WordPress — from themes and plugins to WooCommerce, Elementor page building, and basic on-page SEO. This isn't just theory; every module is built around real client-style projects, so you graduate with a portfolio, not just a certificate.",
         "Whether you're a 12th-pass student exploring tech careers, a graduate wanting a practical skill add-on, or a job seeker aiming for freelancing or a full-time web developer/WordPress developer role, this course meets you where you are.",
-        "With hands-on mentorship, small batches, and Amritsar's growing demand for local website developers, Techcadd's WordPress Training is your practical entry point into the web development and digital freelancing world.",
+        "With hands-on mentorship, small batches, and Amritsar's growing demand for local website developers, techcadd's WordPress Training is your practical entry point into the web development and digital freelancing world.",
       ],
       /* The facts the brief's AEO note asks to keep near the top of the page,
          where an answer engine can extract them. */
@@ -5423,7 +5423,7 @@ const wordpress: CourseOverride = {
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "Techcadd's WordPress Training in Amritsar is built for anyone who wants to build real websites — no prior coding background required. If you've ever wondered how businesses get their websites online, or you want a practical, in-demand skill that doesn't need years of programming study, this course is your starting point.",
+        "techcadd's WordPress Training in Amritsar is built for anyone who wants to build real websites — no prior coding background required. If you've ever wondered how businesses get their websites online, or you want a practical, in-demand skill that doesn't need years of programming study, this course is your starting point.",
       criteria: [
         {
           label: "12th Pass Students",
@@ -5463,7 +5463,7 @@ const wordpress: CourseOverride = {
         {
           label: "No Prerequisites Needed",
           detail:
-            "You don't need prior coding knowledge, a technical degree, or design experience. Basic computer literacy (using a browser, typing, navigating files) is enough to get started. Techcadd's trainers build every concept from the ground up, so whether you're a complete beginner or someone with some tech exposure, you'll be able to follow along and build real websites by the end of the course.",
+            "You don't need prior coding knowledge, a technical degree, or design experience. Basic computer literacy (using a browser, typing, navigating files) is enough to get started. techcadd's trainers build every concept from the ground up, so whether you're a complete beginner or someone with some tech exposure, you'll be able to follow along and build real websites by the end of the course.",
         },
       ],
     },
@@ -5473,11 +5473,11 @@ const wordpress: CourseOverride = {
     whyChoose: {
       heading: "Why This Program",
       accent: "for WordPress Training?",
-      body: "This combination of practical skill-building, mentorship, and career focus is why students across Amritsar choose Techcadd for their WordPress training — not just to learn a tool, but to build a real, usable skill set.",
+      body: "This combination of practical skill-building, mentorship, and career focus is why students across Amritsar choose techcadd for their WordPress training — not just to learn a tool, but to build a real, usable skill set.",
       reasons: [
         {
           title: "A Curriculum Built Around Real Websites, Not Just Theory",
-          body: "Techcadd's WordPress Training in Amritsar isn't about memorizing menus and settings — it's about building. From week one, you'll be working inside the WordPress dashboard, installing themes, customizing layouts, and creating pages that actually function. By the time you finish, you won't just \"know\" WordPress — you'll have a portfolio of live, working websites to show employers or clients.",
+          body: "techcadd's WordPress Training in Amritsar isn't about memorizing menus and settings — it's about building. From week one, you'll be working inside the WordPress dashboard, installing themes, customizing layouts, and creating pages that actually function. By the time you finish, you won't just \"know\" WordPress — you'll have a portfolio of live, working websites to show employers or clients.",
         },
         {
           title: "End-to-End Website Building Skills",
@@ -5485,11 +5485,11 @@ const wordpress: CourseOverride = {
         },
         {
           title: "Hands-On, Project-Based Learning",
-          body: "Every concept taught at Techcadd is reinforced through practical application. Instead of long lecture sessions, you'll spend most of your time inside WordPress, solving real building challenges — designing a business homepage, setting up an online store, building a blog, or creating a portfolio site. This project-based approach means you retain what you learn because you've actually done it, not just heard about it.",
+          body: "Every concept taught at techcadd is reinforced through practical application. Instead of long lecture sessions, you'll spend most of your time inside WordPress, solving real building challenges — designing a business homepage, setting up an online store, building a blog, or creating a portfolio site. This project-based approach means you retain what you learn because you've actually done it, not just heard about it.",
         },
         {
           title: "Small Batches, Personal Mentorship",
-          body: "Techcadd keeps batch sizes manageable so trainers can actually pay attention to where each student is stuck. If you're someone who learns better with one-on-one doubt-clearing rather than getting lost in a crowd, this matters. You're not just watching a trainer build a website — you're building alongside them, with guidance available when you hit a wall.",
+          body: "techcadd keeps batch sizes manageable so trainers can actually pay attention to where each student is stuck. If you're someone who learns better with one-on-one doubt-clearing rather than getting lost in a crowd, this matters. You're not just watching a trainer build a website — you're building alongside them, with guidance available when you hit a wall.",
         },
         {
           title: "Freelance & Job Readiness Built In",
@@ -5501,48 +5501,48 @@ const wordpress: CourseOverride = {
         },
         {
           title: "Room to Grow Further",
-          body: "WordPress is also a strong foundation if you later want to move into more advanced web development, digital marketing, or e-commerce management. Understanding how websites are structured and function gives you a real advantage when you explore HTML/CSS, SEO, or paid advertising down the line — many students at Techcadd use this course as their entry point before advancing to deeper technical or marketing specializations.",
+          body: "WordPress is also a strong foundation if you later want to move into more advanced web development, digital marketing, or e-commerce management. Understanding how websites are structured and function gives you a real advantage when you explore HTML/CSS, SEO, or paid advertising down the line — many students at techcadd use this course as their entry point before advancing to deeper technical or marketing specializations.",
         },
       ],
     },
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for WordPress Training?",
-      body: "A trusted name in Amritsar's IT and training ecosystem: when choosing where to learn a skill that shapes your career, the training institute matters as much as the course itself. Techcadd has built a reputation in Amritsar as a practical, results-driven training center — not a place that hands out certificates for attendance, but one that pushes students to actually build, create, and deliver real work before they graduate.",
+      body: "A trusted name in Amritsar's IT and training ecosystem: when choosing where to learn a skill that shapes your career, the training institute matters as much as the course itself. techcadd has built a reputation in Amritsar as a practical, results-driven training center — not a place that hands out certificates for attendance, but one that pushes students to actually build, create, and deliver real work before they graduate.",
       reasons: [
         {
           title: "Trainers Who've Actually Built Websites",
-          body: "At Techcadd, you're not learning WordPress from someone who only knows the theory. Our trainers bring real project experience — client websites, e-commerce stores, business portfolios — into the classroom. This means when you hit a real-world snag (a plugin conflict, a theme that won't cooperate, a client who wants something \"impossible\"), your trainer has likely solved that exact problem before and can guide you through it, not just point you to documentation.",
+          body: "At techcadd, you're not learning WordPress from someone who only knows the theory. Our trainers bring real project experience — client websites, e-commerce stores, business portfolios — into the classroom. This means when you hit a real-world snag (a plugin conflict, a theme that won't cooperate, a client who wants something \"impossible\"), your trainer has likely solved that exact problem before and can guide you through it, not just point you to documentation.",
         },
         {
           title: "Practical, Project-First Teaching Method",
-          body: "Techcadd doesn't believe in long PowerPoint lectures. From your very first sessions, you're inside the WordPress dashboard — building, breaking, fixing, and building again. This \"learn by doing\" philosophy means you finish the course with something tangible: real websites in your portfolio that you can show in interviews or to freelance clients, not just a completion certificate.",
+          body: "techcadd doesn't believe in long PowerPoint lectures. From your very first sessions, you're inside the WordPress dashboard — building, breaking, fixing, and building again. This \"learn by doing\" philosophy means you finish the course with something tangible: real websites in your portfolio that you can show in interviews or to freelance clients, not just a completion certificate.",
         },
         {
           title: "Small Batch Sizes for Real Mentorship",
-          body: "We intentionally keep our batches small. Large, packed classrooms mean trainers can't give individual attention — and in a hands-on skill like WordPress development, individual attention is exactly what helps you move from \"confused\" to \"confident.\" At Techcadd, when you're stuck, you get real help, not a generic FAQ link.",
+          body: "We intentionally keep our batches small. Large, packed classrooms mean trainers can't give individual attention — and in a hands-on skill like WordPress development, individual attention is exactly what helps you move from \"confused\" to \"confident.\" At techcadd, when you're stuck, you get real help, not a generic FAQ link.",
         },
         {
           title: "Updated Curriculum That Matches Industry Needs",
-          body: "Web development tools and best practices change constantly — new page builders, new plugin standards, new SEO requirements. Techcadd regularly updates its WordPress curriculum to reflect what's actually being used in the industry right now, so you're not learning outdated methods that employers or clients have already moved past.",
+          body: "Web development tools and best practices change constantly — new page builders, new plugin standards, new SEO requirements. techcadd regularly updates its WordPress curriculum to reflect what's actually being used in the industry right now, so you're not learning outdated methods that employers or clients have already moved past.",
         },
         {
           title: "Career Support, Not Just Course Completion",
-          body: "Techcadd's job isn't done when you finish the course — that's often where the real support begins. From resume guidance to portfolio review to interview preparation, we help bridge the gap between \"I completed a course\" and \"I'm ready to get hired or take on clients.\" For freelancing-focused students, we also help you understand how to price and pitch your services professionally.",
+          body: "techcadd's job isn't done when you finish the course — that's often where the real support begins. From resume guidance to portfolio review to interview preparation, we help bridge the gap between \"I completed a course\" and \"I'm ready to get hired or take on clients.\" For freelancing-focused students, we also help you understand how to price and pitch your services professionally.",
         },
         {
           title: "A Local Institute That Understands the Local Market",
-          body: "Being based in Amritsar means Techcadd understands the local business landscape — the kinds of businesses that need websites, the skills local employers are actually hiring for, and the freelance opportunities available in and around the city. This local insight shapes how we teach and what we emphasize, giving Amritsar students a practical edge.",
+          body: "Being based in Amritsar means techcadd understands the local business landscape — the kinds of businesses that need websites, the skills local employers are actually hiring for, and the freelance opportunities available in and around the city. This local insight shapes how we teach and what we emphasize, giving Amritsar students a practical edge.",
         },
         {
           title: "Flexible Learning That Fits Real Life",
-          body: "Whether you're a student balancing college, a graduate job-hunting, or a working professional upskilling in the evenings, Techcadd offers batch timings designed to fit real schedules — because a great course only helps if you can actually attend it consistently.",
+          body: "Whether you're a student balancing college, a graduate job-hunting, or a working professional upskilling in the evenings, techcadd offers batch timings designed to fit real schedules — because a great course only helps if you can actually attend it consistently.",
         },
         {
           title: "One Outcome to Judge Us On",
-          body: "Choosing Techcadd means choosing a training partner focused on one outcome: making sure you can actually do the job, not just talk about it.",
+          body: "Choosing techcadd means choosing a training partner focused on one outcome: making sure you can actually do the job, not just talk about it.",
         },
       ],
     },
@@ -5568,7 +5568,7 @@ const wordpress: CourseOverride = {
           rating: 5,
           meta: "WordPress training",
           quote:
-            "I joined Techcadd's WordPress course right after finishing my B.Com with zero coding background. Honestly, I was scared I wouldn't understand anything technical. But the trainers broke everything down so simply. Within 2 months I built my own portfolio website and even helped my uncle set up a site for his shop!",
+            "I joined techcadd's WordPress course right after finishing my B.Com with zero coding background. Honestly, I was scared I wouldn't understand anything technical. But the trainers broke everything down so simply. Within 2 months I built my own portfolio website and even helped my uncle set up a site for his shop!",
         },
         {
           name: "Gurpreet Singh",
@@ -5577,7 +5577,7 @@ const wordpress: CourseOverride = {
           rating: 5,
           meta: "WordPress training",
           quote:
-            "Best decision after 12th. I wanted something practical, not just theory classes. At Techcadd, we were building real websites from day one. Now I'm doing freelance work for two local businesses in Amritsar while continuing my graduation.",
+            "Best decision after 12th. I wanted something practical, not just theory classes. At techcadd, we were building real websites from day one. Now I'm doing freelance work for two local businesses in Amritsar while continuing my graduation.",
         },
         {
           name: "Simran Kaur",
@@ -5595,7 +5595,7 @@ const wordpress: CourseOverride = {
           rating: 5,
           meta: "WordPress training",
           quote:
-            "I was working a random sales job and wanted a technical skill switch. Techcadd's small batch size really helped — trainer knew exactly where I was stuck with Elementor and helped one-on-one. Got a junior web developer job within a month of finishing!",
+            "I was working a random sales job and wanted a technical skill switch. techcadd's small batch size really helped — trainer knew exactly where I was stuck with Elementor and helped one-on-one. Got a junior web developer job within a month of finishing!",
         },
         {
           name: "Manpreet Kaur",
@@ -5631,7 +5631,7 @@ const wordpress: CourseOverride = {
           rating: 5,
           meta: "WordPress training",
           quote:
-            "I run a small tuition center in Amritsar and needed a website but couldn't afford to hire someone every time I wanted changes. Now I manage my own site completely — updates, new pages, everything myself. Techcadd made this possible.",
+            "I run a small tuition center in Amritsar and needed a website but couldn't afford to hire someone every time I wanted changes. Now I manage my own site completely — updates, new pages, everything myself. techcadd made this possible.",
         },
         {
           name: "Jaspreet Kaur",
@@ -5640,7 +5640,7 @@ const wordpress: CourseOverride = {
           rating: 5,
           meta: "WordPress training",
           quote:
-            "Trainers at Techcadd actually have real project experience, you can tell. When my plugin wasn't working, my trainer immediately knew what the issue was because she'd faced it with a client before. That kind of practical knowledge you don't get everywhere.",
+            "Trainers at techcadd actually have real project experience, you can tell. When my plugin wasn't working, my trainer immediately knew what the issue was because she'd faced it with a client before. That kind of practical knowledge you don't get everywhere.",
         },
         {
           name: "Rohit Sharma",
@@ -5667,20 +5667,20 @@ const wordpress: CourseOverride = {
        its AEO note asks, and emitted as FAQPage JSON-LD from the course route. */
     faqs: [
       {
-        q: "What is the duration of the WordPress Training course at Techcadd Amritsar?",
-        a: "The course duration typically ranges from 6 to 8 weeks for a foundational program, depending on batch pace and whether you choose weekday or weekend classes. Techcadd offers flexible scheduling to fit both students and working professionals.",
+        q: "What is the duration of the WordPress Training course at techcadd Amritsar?",
+        a: "The course duration typically ranges from 6 to 8 weeks for a foundational program, depending on batch pace and whether you choose weekday or weekend classes. techcadd offers flexible scheduling to fit both students and working professionals.",
       },
       {
         q: "Do I need coding knowledge to join this WordPress course?",
-        a: "No. This course is designed for complete beginners. WordPress is largely a no-code/low-code platform, and Techcadd's trainers build every concept from the basics — you only need basic computer literacy to get started.",
+        a: "No. This course is designed for complete beginners. WordPress is largely a no-code/low-code platform, and techcadd's trainers build every concept from the basics — you only need basic computer literacy to get started.",
       },
       {
-        q: "Who can join Techcadd's WordPress Training in Amritsar?",
+        q: "Who can join techcadd's WordPress Training in Amritsar?",
         a: "12th-pass students, graduates from any stream, job seekers, freelancers, small business owners, and working professionals looking to upskill can all join. There are no strict eligibility restrictions.",
       },
       {
         q: "Will I get a certificate after completing the course?",
-        a: "Yes, Techcadd provides a course completion certificate that you can add to your resume, LinkedIn profile, or freelance portfolio to showcase your skills to employers or clients.",
+        a: "Yes, techcadd provides a course completion certificate that you can add to your resume, LinkedIn profile, or freelance portfolio to showcase your skills to employers or clients.",
       },
       {
         q: "Can I build an online store using what I learn in this course?",
@@ -5688,7 +5688,7 @@ const wordpress: CourseOverride = {
       },
       {
         q: "Is this course useful for freelancing?",
-        a: "Absolutely. Many Techcadd students start freelancing for local Amritsar businesses — building and maintaining websites — either during or immediately after the course. The curriculum also covers client-handling and pricing basics.",
+        a: "Absolutely. Many techcadd students start freelancing for local Amritsar businesses — building and maintaining websites — either during or immediately after the course. The curriculum also covers client-handling and pricing basics.",
       },
       {
         q: "What tools and software will I learn during the course?",
@@ -5704,15 +5704,15 @@ const wordpress: CourseOverride = {
       },
       {
         q: "Are classes held online, offline, or both?",
-        a: "Techcadd offers both online and offline (in-center, Amritsar) classes, so you can choose the format that best suits your schedule and learning preference.",
+        a: "techcadd offers both online and offline (in-center, Amritsar) classes, so you can choose the format that best suits your schedule and learning preference.",
       },
       {
         q: "Is prior design experience necessary for this course?",
         a: "No prior design experience is needed. Elementor's drag-and-drop interface is taught from scratch, and design principles are explained in a simple, practical way throughout the course.",
       },
       {
-        q: "How is Techcadd's WordPress course different from free YouTube tutorials?",
-        a: "Unlike scattered free tutorials, Techcadd offers structured learning, hands-on mentorship, doubt resolution, real project practice, and career support — helping you build job-ready skills faster and with fewer gaps.",
+        q: "How is techcadd's WordPress course different from free YouTube tutorials?",
+        a: "Unlike scattered free tutorials, techcadd offers structured learning, hands-on mentorship, doubt resolution, real project practice, and career support — helping you build job-ready skills faster and with fewer gaps.",
       },
     ],
 
@@ -5721,16 +5721,16 @@ const wordpress: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Enrol at Techcadd, Amritsar",
+      eyebrow: "Enrol at techcadd, Amritsar",
       heading: "Start Your WordPress Career Journey —",
-      accent: "Enroll at Techcadd, Amritsar",
-      body: "Turn your interest in web development into a real, job-ready skill. Whether you're aiming for a job, a freelance career, or your own business website, Techcadd's WordPress Training gives you hands-on experience building live, professional websites — guided by mentors who've done it for real clients.",
+      accent: "Enroll at techcadd, Amritsar",
+      body: "Turn your interest in web development into a real, job-ready skill. Whether you're aiming for a job, a freelance career, or your own business website, techcadd's WordPress Training gives you hands-on experience building live, professional websites — guided by mentors who've done it for real clients.",
       /* The brief's "Course Details" table, row for row. */
       facts: [
         "Course Name: WordPress Training",
         "Duration: 6–8 Weeks (Flexible Batches)",
         "Mode: Online & Offline (In-Center)",
-        "Centre Location: Techcadd, Amritsar",
+        "Centre Location: techcadd, Amritsar",
         "Eligibility: 12th Pass, Graduates, Job Seekers — No Coding Background Required",
       ],
       assurances: [
@@ -5756,7 +5756,7 @@ const wordpress: CourseOverride = {
 
     demo: {
       eyebrow: "Request a free callback",
-      heading: "Talk to a Techcadd Counselor",
+      heading: "Talk to a techcadd Counselor",
       body: "Fill in your details and our counselor will get in touch with you within 24 hours to guide you on batch timings, fees, and course structure — no pressure, just clear answers.",
       action: "Submit Enquiry",
       note: "Online and offline (in-centre, Amritsar) batches both run — pick the format that fits your schedule.",
@@ -5765,9 +5765,9 @@ const wordpress: CourseOverride = {
     /* Title, description and the keyword clusters from the brief's Stage 8
        keyword and GEO strategy report. */
     seo: {
-      title: "WordPress Training in Amritsar | Techcadd",
+      title: "WordPress Training in Amritsar | techcadd",
       description:
-        "Learn WordPress website building at Techcadd, Amritsar — hands-on training, real projects, no coding needed. Enroll now.",
+        "Learn WordPress website building at techcadd, Amritsar — hands-on training, real projects, no coding needed. Enroll now.",
       keywords: [
         "WordPress training Amritsar",
         "WordPress course in Amritsar",
@@ -5794,12 +5794,12 @@ const wordpress: CourseOverride = {
         "website building course for small business owners Amritsar",
         "short-term IT courses in Amritsar",
         "WordPress training institute in Amritsar city center",
-        "Techcadd Amritsar",
+        "techcadd Amritsar",
       ],
     },
 
     closing:
-      "This combination of practical skill-building, mentorship, and career focus is why students across Amritsar choose Techcadd for their WordPress training — not just to learn a tool, but to build a real, usable skill set. Choosing Techcadd means choosing a training partner focused on one outcome: making sure you can actually do the job, not just talk about it.",
+      "This combination of practical skill-building, mentorship, and career focus is why students across Amritsar choose techcadd for their WordPress training — not just to learn a tool, but to build a real, usable skill set. Choosing techcadd means choosing a training partner focused on one outcome: making sure you can actually do the job, not just talk about it.",
   },
 };
 
@@ -5816,7 +5816,7 @@ const wordpress: CourseOverride = {
 const shopify: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "E-Commerce · TechCadd Amritsar",
+      eyebrow: "E-Commerce · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Shopify training course
          Amritsar" — rather than the catalogue phrasing. */
       headline: "Shopify Training Course in",
@@ -5824,15 +5824,15 @@ const shopify: CourseOverride = {
       tagline:
         "Hands-on, practical training in one of the world's most in-demand e-commerce platforms — from store setup to theme customization, payments, shipping and Shopify SEO.",
       chips: ["Weekday & weekend batches", "In-person & online", "No coding required"],
-      image: "/images/courses/shopify.png",
+      image: "/images/courses/shopify.webp",
     },
 
     overview: {
       heading: "Shopify Training Course in Amritsar – Short Overview",
       paragraphs: [
-        "Looking to build your own online store or launch a career in e-commerce? The Shopify Training Course in Amritsar by Techcadd is designed for students, graduates, and entrepreneurs who want hands-on, practical skills in one of the world's most in-demand e-commerce platforms. Amritsar's growing startup and small-business ecosystem is creating fresh demand for Shopify-skilled professionals and store owners — from local handicraft and apparel sellers to full-scale D2C brands.",
+        "Looking to build your own online store or launch a career in e-commerce? The Shopify Training Course in Amritsar by techcadd is designed for students, graduates, and entrepreneurs who want hands-on, practical skills in one of the world's most in-demand e-commerce platforms. Amritsar's growing startup and small-business ecosystem is creating fresh demand for Shopify-skilled professionals and store owners — from local handicraft and apparel sellers to full-scale D2C brands.",
         "This course takes you from the basics of store setup to advanced skills like theme customization, product and inventory management, payment gateway integration, shipping configuration, and Shopify SEO — everything needed to launch and grow a profitable online store.",
-        "Whether you're a 12th-pass student exploring e-commerce as a career, a graduate seeking a job-ready skill, or someone wanting to start your own Shopify business from Amritsar, Techcadd's Shopify Training Course gives you real, practical, portfolio-ready experience — not just theory.",
+        "Whether you're a 12th-pass student exploring e-commerce as a career, a graduate seeking a job-ready skill, or someone wanting to start your own Shopify business from Amritsar, techcadd's Shopify Training Course gives you real, practical, portfolio-ready experience — not just theory.",
         "Learn Shopify the right way, right here in Amritsar.",
       ],
       /* The facts the brief's AEO note asks to keep near the top of the page,
@@ -5841,19 +5841,19 @@ const shopify: CourseOverride = {
         "Flexible batches — weekday and weekend options available",
         "In-person at the Amritsar centre, and online",
         "No coding, design or business background required",
-        "Techcadd course completion certificate, plus a live store you built",
+        "techcadd course completion certificate, plus a live store you built",
       ],
     },
 
     curriculumNote:
-      "Techcadd's Shopify Training Course in Amritsar is designed to take you from complete beginner to confidently managing a live, functional online store. Here's a detailed breakdown of what the course covers.",
+      "techcadd's Shopify Training Course in Amritsar is designed to take you from complete beginner to confidently managing a live, functional online store. Here's a detailed breakdown of what the course covers.",
 
     /* The six starting points the brief names, closing on its own
        no-prerequisites note. */
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "Techcadd's Shopify Training Course in Amritsar is built for anyone who wants to turn e-commerce into a career or business — no prior technical background required. If you've ever wondered how online stores are built, managed, and scaled, this course gives you the exact skill set to do it yourself.",
+        "techcadd's Shopify Training Course in Amritsar is built for anyone who wants to turn e-commerce into a career or business — no prior technical background required. If you've ever wondered how online stores are built, managed, and scaled, this course gives you the exact skill set to do it yourself.",
       criteria: [
         {
           label: "12th Pass Students",
@@ -5888,7 +5888,7 @@ const shopify: CourseOverride = {
         {
           label: "No Prerequisites Needed",
           detail:
-            "You don't need coding knowledge, design experience, or a business background. Basic computer familiarity and internet usage is enough — Techcadd's trainers build every concept from the ground up, using real store examples relevant to the Amritsar and Punjab market.",
+            "You don't need coding knowledge, design experience, or a business background. Basic computer familiarity and internet usage is enough — techcadd's trainers build every concept from the ground up, using real store examples relevant to the Amritsar and Punjab market.",
         },
       ],
     },
@@ -5898,7 +5898,7 @@ const shopify: CourseOverride = {
     whyChoose: {
       heading: "Why This Program",
       accent: "for Shopify Training?",
-      body: "The Shopify Training Course in Amritsar at Techcadd isn't just about learning a software tool — it's about understanding how to build a real, functioning online business from scratch. Here's why this program stands out as the right choice for students and professionals in Amritsar.",
+      body: "The Shopify Training Course in Amritsar at techcadd isn't just about learning a software tool — it's about understanding how to build a real, functioning online business from scratch. Here's why this program stands out as the right choice for students and professionals in Amritsar.",
       reasons: [
         {
           title: "E-commerce Is Growing Faster Than Traditional Retail",
@@ -5922,7 +5922,7 @@ const shopify: CourseOverride = {
         },
         {
           title: "Designed Around the Local Market",
-          body: "Techcadd's training doesn't rely on generic, one-size-fits-all examples. The course is taught with real reference points relevant to Amritsar's business landscape — local product categories, regional shipping and COD considerations, and the kind of small-business use cases students are likely to encounter or start themselves.",
+          body: "techcadd's training doesn't rely on generic, one-size-fits-all examples. The course is taught with real reference points relevant to Amritsar's business landscape — local product categories, regional shipping and COD considerations, and the kind of small-business use cases students are likely to encounter or start themselves.",
         },
         {
           title: "Hands-On Trainer-Led Learning",
@@ -5930,56 +5930,56 @@ const shopify: CourseOverride = {
         },
         {
           title: "Built for Exactly That Outcome",
-          body: "If you're in Amritsar and looking for a practical, high-demand, low-barrier skill that opens up employment, freelancing, and entrepreneurship all at once, Shopify training through Techcadd is built exactly for that outcome.",
+          body: "If you're in Amritsar and looking for a practical, high-demand, low-barrier skill that opens up employment, freelancing, and entrepreneurship all at once, Shopify training through techcadd is built exactly for that outcome.",
         },
       ],
     },
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for Shopify Training?",
-      body: "Choosing the right training institute matters just as much as choosing the right course — and Techcadd has built its reputation in Amritsar and across Punjab as a practical, career-focused training provider. Here's why students choose Techcadd for their Shopify Training Course.",
+      body: "Choosing the right training institute matters just as much as choosing the right course — and techcadd has built its reputation in Amritsar and across Punjab as a practical, career-focused training provider. Here's why students choose techcadd for their Shopify Training Course.",
       reasons: [
         {
           title: "Career-First Training Philosophy",
-          body: "Techcadd doesn't design courses around theory-heavy syllabi. Every module is built with one question in mind: \"Will this help the student get a job, a client, or launch a business?\" The Shopify Training Course is structured the same way — practical, outcome-driven, and directly tied to real e-commerce work.",
+          body: "techcadd doesn't design courses around theory-heavy syllabi. Every module is built with one question in mind: \"Will this help the student get a job, a client, or launch a business?\" The Shopify Training Course is structured the same way — practical, outcome-driven, and directly tied to real e-commerce work.",
         },
         {
           title: "Experienced, Industry-Aware Trainers",
-          body: "Techcadd's trainers bring hands-on experience in e-commerce, digital marketing, and store management — not just academic knowledge. This means students learn current best practices, real troubleshooting scenarios, and the kind of practical judgment that only comes from working with live stores and real clients.",
+          body: "techcadd's trainers bring hands-on experience in e-commerce, digital marketing, and store management — not just academic knowledge. This means students learn current best practices, real troubleshooting scenarios, and the kind of practical judgment that only comes from working with live stores and real clients.",
         },
         {
           title: "Real Store-Building, Not Just Theory",
-          body: "Students at Techcadd don't just watch tutorials — they build. From setting up a store, choosing and customizing themes, uploading products, configuring payment and shipping options, to applying basic SEO — every student leaves with a working store they built themselves, ready to show in interviews or to potential clients.",
+          body: "Students at techcadd don't just watch tutorials — they build. From setting up a store, choosing and customizing themes, uploading products, configuring payment and shipping options, to applying basic SEO — every student leaves with a working store they built themselves, ready to show in interviews or to potential clients.",
         },
         {
           title: "Local Presence, Local Understanding",
-          body: "Being based in Amritsar means Techcadd understands the local student base, the regional business landscape, and the specific opportunities available in and around Punjab. Training is contextualized with examples and use cases relevant to local businesses — not generic, imported case studies.",
+          body: "Being based in Amritsar means techcadd understands the local student base, the regional business landscape, and the specific opportunities available in and around Punjab. Training is contextualized with examples and use cases relevant to local businesses — not generic, imported case studies.",
         },
         {
           title: "Small Batches & Personal Attention",
-          body: "Techcadd keeps batch sizes manageable so that every student gets adequate time with trainers, gets their doubts cleared, and receives feedback on their individual store projects — something that's often missing in oversized classroom setups or generic online courses.",
+          body: "techcadd keeps batch sizes manageable so that every student gets adequate time with trainers, gets their doubts cleared, and receives feedback on their individual store projects — something that's often missing in oversized classroom setups or generic online courses.",
         },
         {
           title: "Career Support Beyond the Classroom",
-          body: "Techcadd's support doesn't end when the course does. Students receive guidance on resume building, portfolio presentation, and interview preparation, along with awareness of freelancing platforms and local job opportunities where Shopify skills are in demand.",
+          body: "techcadd's support doesn't end when the course does. Students receive guidance on resume building, portfolio presentation, and interview preparation, along with awareness of freelancing platforms and local job opportunities where Shopify skills are in demand.",
         },
         {
           title: "Certification That Adds Credibility",
-          body: "On successful completion, students receive a course completion certificate from Techcadd — a credential that adds weight to your resume, LinkedIn profile, or freelance portfolio, and signals to employers or clients that you've been trained in a structured, practical environment.",
+          body: "On successful completion, students receive a course completion certificate from techcadd — a credential that adds weight to your resume, LinkedIn profile, or freelance portfolio, and signals to employers or clients that you've been trained in a structured, practical environment.",
         },
         {
           title: "Trusted Track Record",
-          body: "Techcadd has trained students across multiple in-demand skills — from web development and digital marketing to programming and design — building a consistent track record of turning beginners into job-ready or business-ready professionals. The Shopify Training Course carries forward that same standard of practical, results-oriented training.",
+          body: "techcadd has trained students across multiple in-demand skills — from web development and digital marketing to programming and design — building a consistent track record of turning beginners into job-ready or business-ready professionals. The Shopify Training Course carries forward that same standard of practical, results-oriented training.",
         },
         {
           title: "Affordable, Accessible Training",
-          body: "Quality skill training shouldn't be out of reach. Techcadd prices its courses to be accessible for students and job seekers in Amritsar, without compromising on training quality, trainer experience, or hands-on practice time.",
+          body: "Quality skill training shouldn't be out of reach. techcadd prices its courses to be accessible for students and job seekers in Amritsar, without compromising on training quality, trainer experience, or hands-on practice time.",
         },
         {
           title: "The Complete Package",
-          body: "For students in Amritsar who want more than just a certificate — who want real skills, real support, and a real shot at a career or business in e-commerce — Techcadd offers the complete package.",
+          body: "For students in Amritsar who want more than just a certificate — who want real skills, real support, and a real shot at a career or business in e-commerce — techcadd offers the complete package.",
         },
       ],
     },
@@ -6005,7 +6005,7 @@ const shopify: CourseOverride = {
           rating: 5,
           meta: "Shopify Training Course",
           quote:
-            "I joined Techcadd's Shopify course right after my graduation, not really knowing what e-commerce meant beyond online shopping. Within two months I had built my own store selling phulkari dupattas. The trainers explained everything in a very simple way — no confusing jargon. Best decision I made this year.",
+            "I joined techcadd's Shopify course right after my graduation, not really knowing what e-commerce meant beyond online shopping. Within two months I had built my own store selling phulkari dupattas. The trainers explained everything in a very simple way — no confusing jargon. Best decision I made this year.",
         },
         {
           name: "Harpreet Singh",
@@ -6041,7 +6041,7 @@ const shopify: CourseOverride = {
           rating: 5,
           meta: "Shopify Training Course",
           quote:
-            "I'm a housewife and always wanted to start something of my own. Techcadd's trainers were very patient with me since I wasn't very comfortable with computers initially. Now I run my own small home-based store for candles and gifting items. Truly grateful.",
+            "I'm a housewife and always wanted to start something of my own. techcadd's trainers were very patient with me since I wasn't very comfortable with computers initially. Now I run my own small home-based store for candles and gifting items. Truly grateful.",
         },
         {
           name: "Jasdeep Singh",
@@ -6086,7 +6086,7 @@ const shopify: CourseOverride = {
           rating: 5,
           meta: "Shopify Training Course",
           quote:
-            "I run a small food products business and wanted to expand online. Techcadd's trainers helped me understand not just the tech side but also how to think about my store from a customer's point of view. Store is live now and getting steady orders.",
+            "I run a small food products business and wanted to expand online. techcadd's trainers helped me understand not just the tech side but also how to think about my store from a customer's point of view. Store is live now and getting steady orders.",
         },
         {
           name: "Prabhjot Kaur",
@@ -6105,8 +6105,8 @@ const shopify: CourseOverride = {
        the course route. */
     faqs: [
       {
-        q: "What is the Shopify Training Course at Techcadd Amritsar about?",
-        a: "Techcadd's Shopify Training Course teaches students how to build, customize, and manage a complete online store using Shopify — covering store setup, theme customization, product and inventory management, payments, shipping, SEO, and basic marketing.",
+        q: "What is the Shopify Training Course at techcadd Amritsar about?",
+        a: "techcadd's Shopify Training Course teaches students how to build, customize, and manage a complete online store using Shopify — covering store setup, theme customization, product and inventory management, payments, shipping, SEO, and basic marketing.",
       },
       {
         q: "Do I need coding knowledge to join this course?",
@@ -6118,7 +6118,7 @@ const shopify: CourseOverride = {
       },
       {
         q: "How long is the Shopify Training Course?",
-        a: "Course duration varies by batch and mode, typically ranging from a few weeks to a couple of months, with both weekday and weekend batch options available. Contact Techcadd Amritsar for current batch schedules.",
+        a: "Course duration varies by batch and mode, typically ranging from a few weeks to a couple of months, with both weekday and weekend batch options available. Contact techcadd Amritsar for current batch schedules.",
       },
       {
         q: "Will I build a real Shopify store during the course?",
@@ -6129,8 +6129,8 @@ const shopify: CourseOverride = {
         a: "Graduates can pursue roles as Shopify store managers, e-commerce executives, or digital operations associates, work as freelancers offering store setup services, or launch their own online store or business.",
       },
       {
-        q: "Does Techcadd provide a certificate after course completion?",
-        a: "Yes. Students receive a course completion certificate from Techcadd upon successfully finishing the Shopify Training Course, which can be added to resumes, LinkedIn profiles, and freelance portfolios.",
+        q: "Does techcadd provide a certificate after course completion?",
+        a: "Yes. Students receive a course completion certificate from techcadd upon successfully finishing the Shopify Training Course, which can be added to resumes, LinkedIn profiles, and freelance portfolios.",
       },
       {
         q: "Is this course useful for someone who wants to start their own online business?",
@@ -6138,7 +6138,7 @@ const shopify: CourseOverride = {
       },
       {
         q: "Are classes available online or only in-person at the Amritsar centre?",
-        a: "Techcadd offers flexible learning options at its Amritsar centre; contact the institute directly to confirm current online and in-person batch availability.",
+        a: "techcadd offers flexible learning options at its Amritsar centre; contact the institute directly to confirm current online and in-person batch availability.",
       },
       {
         q: "Does the course cover Shopify SEO and marketing?",
@@ -6149,8 +6149,8 @@ const shopify: CourseOverride = {
         a: "No prior business or e-commerce experience is needed. The course starts from the fundamentals and builds up, making it suitable for complete beginners.",
       },
       {
-        q: "How is Techcadd's Shopify course different from free online tutorials?",
-        a: "Unlike free tutorials, Techcadd offers structured, trainer-led learning with real-time doubt resolution, hands-on project guidance, local market context, and a certificate — along with career support like resume and portfolio guidance.",
+        q: "How is techcadd's Shopify course different from free online tutorials?",
+        a: "Unlike free tutorials, techcadd offers structured, trainer-led learning with real-time doubt resolution, hands-on project guidance, local market context, and a certificate — along with career support like resume and portfolio guidance.",
       },
     ],
 
@@ -6162,14 +6162,14 @@ const shopify: CourseOverride = {
       eyebrow: "Start your e-commerce journey today",
       heading: "Build Your Own Shopify Store —",
       accent: "Learn by Doing, Right Here in Amritsar",
-      body: "Turn your interest in e-commerce into a real, job-ready skill or a live online business. Techcadd's Shopify Training Course gives you hands-on, trainer-led learning designed for students, job seekers, and entrepreneurs in Amritsar.",
+      body: "Turn your interest in e-commerce into a real, job-ready skill or a live online business. techcadd's Shopify Training Course gives you hands-on, trainer-led learning designed for students, job seekers, and entrepreneurs in Amritsar.",
       /* The brief's "Course Details" table, row for row. */
       facts: [
         "Course Name: Shopify Training Course",
         "Duration: Flexible batches — weekday & weekend options available",
         "Mode: In-person (Amritsar centre) & Online",
-        "Centre: Techcadd, Amritsar",
-        "Certification: Yes — Techcadd Course Completion Certificate",
+        "Centre: techcadd, Amritsar",
+        "Certification: Yes — techcadd Course Completion Certificate",
       ],
       assurances: [
         "Limited seats per batch",
@@ -6203,9 +6203,9 @@ const shopify: CourseOverride = {
     /* Built from the brief's Stage 8 keyword and GEO strategy report: the
        primary, secondary, long-tail, audience and GEO-modifier clusters. */
     seo: {
-      title: "Shopify Training Course in Amritsar | Techcadd",
+      title: "Shopify Training Course in Amritsar | techcadd",
       description:
-        "Learn Shopify at Techcadd, Amritsar — hands-on training in store setup, theme customization, products, payments, shipping, SEO and marketing. No coding needed.",
+        "Learn Shopify at techcadd, Amritsar — hands-on training in store setup, theme customization, products, payments, shipping, SEO and marketing. No coding needed.",
       keywords: [
         "Shopify training course Amritsar",
         "Shopify course Amritsar",
@@ -6227,7 +6227,7 @@ const shopify: CourseOverride = {
         "e-commerce business course for beginners Amritsar",
         "Shopify SEO training Amritsar",
         "dropshipping and Shopify course Amritsar",
-        "Techcadd Shopify course Amritsar",
+        "techcadd Shopify course Amritsar",
         "Shopify institute near me",
         "Shopify course near Ranjit Avenue Amritsar",
         "Shopify training near Hall Bazaar Amritsar",
@@ -6237,7 +6237,7 @@ const shopify: CourseOverride = {
     },
 
     closing:
-      "For students in Amritsar who want more than just a certificate — who want real skills, real support, and a real shot at a career or business in e-commerce — Techcadd offers the complete package.",
+      "For students in Amritsar who want more than just a certificate — who want real skills, real support, and a real shot at a career or business in e-commerce — techcadd offers the complete package.",
   },
 };
 
@@ -6254,7 +6254,7 @@ const shopify: CourseOverride = {
 const seo: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Digital Marketing · TechCadd Amritsar",
+      eyebrow: "Digital Marketing · techcadd Amritsar",
       /* The H1 the brief is written around — "SEO Training Course in Amritsar"
          — rather than the catalogue phrasing. */
       headline: "SEO Training Course in",
@@ -6262,16 +6262,16 @@ const seo: CourseOverride = {
       tagline:
         "Practical, industry-relevant training in on-page, off-page, technical and local SEO — plus GEO and AEO for AI-driven search — on live projects and industry-standard tools.",
       chips: ["Weekday / weekend / evening batches", "In-person classroom training", "No coding required"],
-      image: "/images/courses/seo.png",
+      image: "/images/courses/seo.webp",
     },
 
     overview: {
       heading: "SEO Training Course in Amritsar – Short Overview",
       paragraphs: [
-        "Looking to build a career in Search Engine Optimization? Techcadd's SEO Training Course in Amritsar is designed for students, graduates, and job seekers who want practical, industry-relevant skills to rank websites on Google and drive real organic growth.",
+        "Looking to build a career in Search Engine Optimization? techcadd's SEO Training Course in Amritsar is designed for students, graduates, and job seekers who want practical, industry-relevant skills to rank websites on Google and drive real organic growth.",
         "This course covers on-page SEO, off-page SEO, technical SEO, keyword research, content optimization, local SEO, and the latest AI-driven search trends like GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization). You'll work on live projects, real websites, and industry-standard tools such as Google Search Console, Ahrefs, SEMrush, and Google Analytics.",
         "Whether you're a 12th-pass student, a graduate exploring digital careers, or a working professional looking to upskill, this Amritsar-based SEO training gives you hands-on experience and a strong foundation for roles like SEO Executive, SEO Analyst, or Digital Marketing Specialist.",
-        "At Techcadd, we combine expert mentorship, practical assignments, and placement support to help you turn SEO skills into a real career — right here in Amritsar.",
+        "At techcadd, we combine expert mentorship, practical assignments, and placement support to help you turn SEO skills into a real career — right here in Amritsar.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -6282,14 +6282,14 @@ const seo: CourseOverride = {
     },
 
     curriculumNote:
-      "Techcadd's SEO Training Course is designed to take you from complete beginner to job-ready SEO professional through a structured, hands-on curriculum. Here's a detailed breakdown of what the course covers.",
+      "techcadd's SEO Training Course is designed to take you from complete beginner to job-ready SEO professional through a structured, hands-on curriculum. Here's a detailed breakdown of what the course covers.",
 
     /* The seven starting points the brief names, closing on its own no-coding
        note. */
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "Techcadd's SEO Training Course in Amritsar is built for a wide range of learners — you don't need a technical background to get started. If you're curious about how websites rank on Google and want a career in digital growth, this course is for you.",
+        "techcadd's SEO Training Course in Amritsar is built for a wide range of learners — you don't need a technical background to get started. If you're curious about how websites rank on Google and want a career in digital growth, this course is for you.",
       criteria: [
         {
           label: "12th Pass Students",
@@ -6329,7 +6329,7 @@ const seo: CourseOverride = {
         {
           label: "No Prior Coding Knowledge Required",
           detail:
-            "Techcadd's course starts from the fundamentals and gradually moves into advanced, practical concepts — making it accessible for absolute beginners while still valuable for those with some existing marketing experience.",
+            "techcadd's course starts from the fundamentals and gradually moves into advanced, practical concepts — making it accessible for absolute beginners while still valuable for those with some existing marketing experience.",
         },
       ],
     },
@@ -6339,7 +6339,7 @@ const seo: CourseOverride = {
     whyChoose: {
       heading: "Why This Program",
       accent: "for SEO Training?",
-      body: "Choosing the right SEO training program can make the difference between learning theory and actually building a career. Here's why Techcadd's SEO Training Course in Amritsar stands out for students and job seekers alike.",
+      body: "Choosing the right SEO training program can make the difference between learning theory and actually building a career. Here's why techcadd's SEO Training Course in Amritsar stands out for students and job seekers alike.",
       reasons: [
         {
           title: "Practical, Project-Based Learning",
@@ -6351,7 +6351,7 @@ const seo: CourseOverride = {
         },
         {
           title: "Covers Modern Search — Not Just Traditional SEO",
-          body: "Search is evolving fast. Beyond classic on-page and off-page SEO, this program introduces you to GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization) — how content gets picked up by AI tools like ChatGPT, Google AI Overviews, and voice assistants. Most local training institutes haven't updated their syllabus for this shift. Techcadd has.",
+          body: "Search is evolving fast. Beyond classic on-page and off-page SEO, this program introduces you to GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization) — how content gets picked up by AI tools like ChatGPT, Google AI Overviews, and voice assistants. Most local training institutes haven't updated their syllabus for this shift. techcadd has.",
         },
         {
           title: "Local Focus, Global Relevance",
@@ -6386,13 +6386,13 @@ const seo: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for SEO Training in Amritsar?",
-      body: "When it comes to choosing a training institute for SEO in Amritsar, the choice matters as much as the course content itself. Here's why Techcadd is the preferred choice for students and professionals across the region.",
+      body: "When it comes to choosing a training institute for SEO in Amritsar, the choice matters as much as the course content itself. Here's why techcadd is the preferred choice for students and professionals across the region.",
       reasons: [
         {
           title: "Years of Training Experience Across Digital Skills",
-          body: "Techcadd has trained hundreds of students across digital marketing, web development, and design disciplines. This isn't a single-course institute — it's a training organization with a track record of helping students transition into real tech and marketing careers.",
+          body: "techcadd has trained hundreds of students across digital marketing, web development, and design disciplines. This isn't a single-course institute — it's a training organization with a track record of helping students transition into real tech and marketing careers.",
         },
         {
           title: "Trainers with Real Industry Experience",
@@ -6400,7 +6400,7 @@ const seo: CourseOverride = {
         },
         {
           title: "Curriculum Updated for 2026 Search Trends",
-          body: "SEO has changed dramatically with AI-powered search. Techcadd's syllabus is regularly updated to include not just traditional SEO but also GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization) — preparing you for how people search today, using tools like ChatGPT, Google AI Overviews, and voice search, not just classic Google results pages.",
+          body: "SEO has changed dramatically with AI-powered search. techcadd's syllabus is regularly updated to include not just traditional SEO but also GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization) — preparing you for how people search today, using tools like ChatGPT, Google AI Overviews, and voice search, not just classic Google results pages.",
         },
         {
           title: "Hands-On, Project-Based Classrooms",
@@ -6408,7 +6408,7 @@ const seo: CourseOverride = {
         },
         {
           title: "Small Batch Sizes for Personal Attention",
-          body: "Techcadd keeps batch sizes manageable so trainers can actually answer your questions, review your work, and guide you individually — something large online courses or oversized institutes simply can't offer.",
+          body: "techcadd keeps batch sizes manageable so trainers can actually answer your questions, review your work, and guide you individually — something large online courses or oversized institutes simply can't offer.",
         },
         {
           title: "Local Presence in Amritsar with Personal Mentorship",
@@ -6416,23 +6416,23 @@ const seo: CourseOverride = {
         },
         {
           title: "Certification Recognized by Local Employers",
-          body: "Techcadd's certification carries credibility with local businesses, agencies, and startups across Amritsar and Punjab, many of whom actively look to hire trained candidates from recognized institutes when filling SEO and digital marketing roles.",
+          body: "techcadd's certification carries credibility with local businesses, agencies, and startups across Amritsar and Punjab, many of whom actively look to hire trained candidates from recognized institutes when filling SEO and digital marketing roles.",
         },
         {
           title: "Placement Assistance and Career Guidance",
-          body: "Beyond training, Techcadd supports students with resume building, interview preparation, and placement assistance — helping bridge the gap between \"completing a course\" and \"landing a job.\"",
+          body: "Beyond training, techcadd supports students with resume building, interview preparation, and placement assistance — helping bridge the gap between \"completing a course\" and \"landing a job.\"",
         },
         {
           title: "Affordable Fees with Flexible Batches",
-          body: "Techcadd offers competitively priced training with flexible batch timings — weekday, weekend, and evening options — designed around the schedules of students, graduates, and working professionals alike.",
+          body: "techcadd offers competitively priced training with flexible batch timings — weekday, weekend, and evening options — designed around the schedules of students, graduates, and working professionals alike.",
         },
         {
           title: "A Trusted Name in Amritsar's Training Ecosystem",
-          body: "Word-of-mouth reputation matters in a city like Amritsar, and Techcadd has built its name through consistent results — students who complete the course and go on to secure real roles or successfully freelance.",
+          body: "Word-of-mouth reputation matters in a city like Amritsar, and techcadd has built its name through consistent results — students who complete the course and go on to secure real roles or successfully freelance.",
         },
         {
           title: "A Training Partner, Not Just a Certificate",
-          body: "Choosing Techcadd means choosing a training partner that combines practical skill-building, current industry knowledge, and genuine career support — not just a certificate at the end of a few weeks.",
+          body: "Choosing techcadd means choosing a training partner that combines practical skill-building, current industry knowledge, and genuine career support — not just a certificate at the end of a few weeks.",
         },
       ],
     },
@@ -6458,7 +6458,7 @@ const seo: CourseOverride = {
           rating: 5,
           meta: "SEO Training Course",
           quote:
-            "I joined Techcadd's SEO course right after graduating from Guru Nanak Dev University. I had zero technical background, but the trainers explained everything so simply. I now freelance for two clients doing on-page SEO. Best decision I made this year!",
+            "I joined techcadd's SEO course right after graduating from Guru Nanak Dev University. I had zero technical background, but the trainers explained everything so simply. I now freelance for two clients doing on-page SEO. Best decision I made this year!",
         },
         {
           name: "Harpreet Singh",
@@ -6467,7 +6467,7 @@ const seo: CourseOverride = {
           rating: 5,
           meta: "SEO Training Course",
           quote:
-            "Being from Amritsar, I didn't want to move to Chandigarh just for a good course. Techcadd gave me exactly what I needed — practical training, real projects, and a trainer who actually answered my doubts instead of rushing through slides.",
+            "Being from Amritsar, I didn't want to move to Chandigarh just for a good course. techcadd gave me exactly what I needed — practical training, real projects, and a trainer who actually answered my doubts instead of rushing through slides.",
         },
         {
           name: "Ramanpreet Kaur",
@@ -6476,7 +6476,7 @@ const seo: CourseOverride = {
           rating: 5,
           meta: "SEO Training Course",
           quote:
-            "I was working in a call center and wanted a career switch. The SEO course at Techcadd, Amritsar helped me understand keyword research and Google Search Console properly. I recently got hired as a junior SEO executive!",
+            "I was working in a call center and wanted a career switch. The SEO course at techcadd, Amritsar helped me understand keyword research and Google Search Console properly. I recently got hired as a junior SEO executive!",
         },
         {
           name: "Gurpreet Singh",
@@ -6494,7 +6494,7 @@ const seo: CourseOverride = {
           rating: 5,
           meta: "SEO Training Course",
           quote:
-            "As a content writer, adding SEO skills has completely changed how clients see my work. Techcadd's Amritsar batch was small, so I got proper one-on-one attention. Highly recommend for anyone from Amritsar looking to upskill.",
+            "As a content writer, adding SEO skills has completely changed how clients see my work. techcadd's Amritsar batch was small, so I got proper one-on-one attention. Highly recommend for anyone from Amritsar looking to upskill.",
         },
         {
           name: "Jaspreet Singh",
@@ -6530,7 +6530,7 @@ const seo: CourseOverride = {
           rating: 5,
           meta: "SEO Training Course",
           quote:
-            "After 12th, I wasn't sure what career to pick. My cousin suggested Techcadd's SEO course in Amritsar. Six months later, I'm doing an SEO internship and genuinely enjoying the work. Grateful for the guidance here.",
+            "After 12th, I wasn't sure what career to pick. My cousin suggested techcadd's SEO course in Amritsar. Six months later, I'm doing an SEO internship and genuinely enjoying the work. Grateful for the guidance here.",
         },
         {
           name: "Rajdeep Singh",
@@ -6539,7 +6539,7 @@ const seo: CourseOverride = {
           rating: 5,
           meta: "SEO Training Course",
           quote:
-            "I've done a few online SEO courses before but never understood things properly. Attending in-person classes at Techcadd, Amritsar made a huge difference — being able to ask questions directly and get real feedback on my work was invaluable.",
+            "I've done a few online SEO courses before but never understood things properly. Attending in-person classes at techcadd, Amritsar made a huge difference — being able to ask questions directly and get real feedback on my work was invaluable.",
         },
         {
           name: "Simarjit Kaur",
@@ -6557,7 +6557,7 @@ const seo: CourseOverride = {
        course route. */
     faqs: [
       {
-        q: "What is the SEO Training Course at Techcadd Amritsar about?",
+        q: "What is the SEO Training Course at techcadd Amritsar about?",
         a: "It's a practical, project-based course that teaches you how to rank websites on Google — covering on-page SEO, off-page SEO, technical SEO, local SEO, and modern AI-search skills like GEO and AEO.",
       },
       {
@@ -6569,7 +6569,7 @@ const seo: CourseOverride = {
         a: "No. SEO does not require coding skills. The course starts from the basics and gradually builds up to advanced technical concepts, making it accessible for complete beginners.",
       },
       {
-        q: "How long is the SEO training course at Techcadd?",
+        q: "How long is the SEO training course at techcadd?",
         a: "Course duration varies by batch and mode — typically ranging from a few weeks to a few months, with flexible weekday, weekend, and evening batches available in Amritsar.",
       },
       {
@@ -6582,11 +6582,11 @@ const seo: CourseOverride = {
       },
       {
         q: "Will I get a certificate after completing the course?",
-        a: "Yes, Techcadd provides a course completion certificate that is recognized by local employers and agencies across Amritsar and Punjab.",
+        a: "Yes, techcadd provides a course completion certificate that is recognized by local employers and agencies across Amritsar and Punjab.",
       },
       {
-        q: "Does Techcadd provide placement assistance after the SEO course?",
-        a: "Yes, Techcadd offers placement support, resume building, interview preparation, and portfolio guidance to help you secure a job or start freelancing.",
+        q: "Does techcadd provide placement assistance after the SEO course?",
+        a: "Yes, techcadd offers placement support, resume building, interview preparation, and portfolio guidance to help you secure a job or start freelancing.",
       },
       {
         q: "What career opportunities are available after this SEO course?",
@@ -6594,7 +6594,7 @@ const seo: CourseOverride = {
       },
       {
         q: "Does the course cover AI-based search optimization like GEO and AEO?",
-        a: "Yes. Unlike many traditional institutes, Techcadd's syllabus includes GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization) to prepare you for AI-driven search tools like ChatGPT and Google AI Overviews.",
+        a: "Yes. Unlike many traditional institutes, techcadd's syllabus includes GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization) to prepare you for AI-driven search tools like ChatGPT and Google AI Overviews.",
       },
       {
         q: "Can small business owners in Amritsar benefit from this course?",
@@ -6602,7 +6602,7 @@ const seo: CourseOverride = {
       },
       {
         q: "Is the SEO course conducted online or in-person in Amritsar?",
-        a: "Techcadd offers in-person, classroom-based training in Amritsar, allowing direct mentorship and real-time doubt resolution — something purely online courses often lack.",
+        a: "techcadd offers in-person, classroom-based training in Amritsar, allowing direct mentorship and real-time doubt resolution — something purely online courses often lack.",
       },
     ],
 
@@ -6613,14 +6613,14 @@ const seo: CourseOverride = {
     cta: {
       eyebrow: "Start your SEO career today",
       heading: "Start Your SEO Career Today —",
-      accent: "Enroll at Techcadd, Amritsar",
-      body: "Ready to master SEO and build a real career in digital growth? Join Techcadd's practical, industry-focused SEO Training Course in Amritsar and get hands-on with the same tools and strategies used by professionals.",
+      accent: "Enroll at techcadd, Amritsar",
+      body: "Ready to master SEO and build a real career in digital growth? Join techcadd's practical, industry-focused SEO Training Course in Amritsar and get hands-on with the same tools and strategies used by professionals.",
       /* The brief's "Course Details" table, row for row. */
       facts: [
         "Course Name: SEO Training Course",
         "Duration: Flexible (weeks to months, based on batch)",
         "Mode: In-Person (Classroom Training)",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Batch Options: Weekday / Weekend / Evening",
       ],
       /* The trust lines the brief closes its enquiry section with. */
@@ -6654,7 +6654,7 @@ const seo: CourseOverride = {
     },
 
     seo: {
-      title: "SEO Training Course in Amritsar | Techcadd",
+      title: "SEO Training Course in Amritsar | techcadd",
       description:
         "Practical SEO training in Amritsar — on-page, off-page, technical and local SEO plus GEO and AEO for AI search, on live projects with Search Console, Ahrefs and SEMrush.",
       keywords: [
@@ -6689,7 +6689,7 @@ const seo: CourseOverride = {
     },
 
     closing:
-      "Choosing Techcadd means choosing a training partner that combines practical skill-building, current industry knowledge, and genuine career support — not just a certificate at the end of a few weeks.",
+      "Choosing techcadd means choosing a training partner that combines practical skill-building, current industry knowledge, and genuine career support — not just a certificate at the end of a few weeks.",
   },
 };
 
@@ -6706,7 +6706,7 @@ const seo: CourseOverride = {
 const powerBi: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Power BI Training in
          Amritsar" — rather than the catalogue phrasing. */
       headline: "Power BI Training in",
@@ -6714,15 +6714,15 @@ const powerBi: CourseOverride = {
       tagline:
         "From data import and Power Query to advanced DAX, data modeling and interactive dashboards — hands-on training on real-world projects for students, graduates and working professionals.",
       chips: ["Regular / fast-track batches", "Classroom, online & hybrid", "No coding required"],
-      image: "/images/courses/power-bi.png",
+      image: "/images/courses/power-bi.webp",
     },
 
     overview: {
       heading: "Power BI Training Course in Amritsar – Short Overview",
       paragraphs: [
-        "Looking to build a career in data analytics? The Power BI Training in Amritsar at Techcadd is designed for students, graduates, and working professionals who want to master one of the most in-demand business intelligence tools in India today. As companies across Amritsar and Punjab increasingly rely on data-driven decisions, skilled Power BI professionals are seeing rising demand in finance, retail, IT, and marketing sectors.",
-        "This Power BI course in Amritsar takes you from the basics of data import and Power Query to advanced DAX formulas, data modeling, and interactive dashboard creation — all through hands-on, real-world projects. Whether you're a 12th pass student exploring analytics as a career, a graduate preparing for placements, or a professional upskilling for a promotion, Techcadd's structured curriculum and expert trainers help you build genuine, job-ready skills.",
-        "With flexible batch timings, practical training, and a local Amritsar-based learning environment, Techcadd makes it easy to start your journey toward becoming a certified Power BI Developer or Data Analyst — without leaving your city.",
+        "Looking to build a career in data analytics? The Power BI Training in Amritsar at techcadd is designed for students, graduates, and working professionals who want to master one of the most in-demand business intelligence tools in India today. As companies across Amritsar and Punjab increasingly rely on data-driven decisions, skilled Power BI professionals are seeing rising demand in finance, retail, IT, and marketing sectors.",
+        "This Power BI course in Amritsar takes you from the basics of data import and Power Query to advanced DAX formulas, data modeling, and interactive dashboard creation — all through hands-on, real-world projects. Whether you're a 12th pass student exploring analytics as a career, a graduate preparing for placements, or a professional upskilling for a promotion, techcadd's structured curriculum and expert trainers help you build genuine, job-ready skills.",
+        "With flexible batch timings, practical training, and a local Amritsar-based learning environment, techcadd makes it easy to start your journey toward becoming a certified Power BI Developer or Data Analyst — without leaving your city.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -6733,13 +6733,13 @@ const powerBi: CourseOverride = {
     },
 
     curriculumNote:
-      "The Power BI Training program at Techcadd is designed to take you from complete beginner to confident dashboard builder, covering every essential stage of the business intelligence workflow. Here's a detailed look at what the curriculum includes.",
+      "The Power BI Training program at techcadd is designed to take you from complete beginner to confident dashboard builder, covering every essential stage of the business intelligence workflow. Here's a detailed look at what the curriculum includes.",
 
     /* The six starting points the brief names, closing on its own summary. */
     eligibility: {
       heading: "Power BI Training in Amritsar – Who Can Enroll?",
       intro:
-        "One of the biggest advantages of the Power BI Training course at Techcadd, Amritsar, is that it's genuinely open to learners from almost any academic or professional background. You don't need a computer science degree or prior coding experience to get started — you just need curiosity about data and a willingness to learn. Here's a closer look at who this course is really designed for.",
+        "One of the biggest advantages of the Power BI Training course at techcadd, Amritsar, is that it's genuinely open to learners from almost any academic or professional background. You don't need a computer science degree or prior coding experience to get started — you just need curiosity about data and a willingness to learn. Here's a closer look at who this course is really designed for.",
       criteria: [
         {
           label: "12th Pass Students Exploring a Career in Data",
@@ -6783,8 +6783,8 @@ const powerBi: CourseOverride = {
        is the case for the programme… */
     whyChoose: {
       heading: "Why Choose the Power BI Training Program",
-      accent: "at Techcadd, Amritsar?",
-      body: "With dozens of institutes and online platforms offering Power BI courses today, it's fair to ask: why choose this specific program? Here's what makes Techcadd's Power BI Training in Amritsar a genuinely valuable investment of your time and money.",
+      accent: "at techcadd, Amritsar?",
+      body: "With dozens of institutes and online platforms offering Power BI courses today, it's fair to ask: why choose this specific program? Here's what makes techcadd's Power BI Training in Amritsar a genuinely valuable investment of your time and money.",
       reasons: [
         {
           title: "Industry-Relevant, Practical Curriculum",
@@ -6792,7 +6792,7 @@ const powerBi: CourseOverride = {
         },
         {
           title: "Hands-On, Project-Based Learning",
-          body: "Reading about dashboards and building one yourself are two very different experiences. Techcadd emphasizes real-world datasets and live projects, so by the end of the course, you don't just understand Power BI conceptually — you have actual dashboards and reports in your portfolio that you can show employers or clients.",
+          body: "Reading about dashboards and building one yourself are two very different experiences. techcadd emphasizes real-world datasets and live projects, so by the end of the course, you don't just understand Power BI conceptually — you have actual dashboards and reports in your portfolio that you can show employers or clients.",
         },
         {
           title: "Locally Accessible, Personally Guided Training",
@@ -6823,25 +6823,25 @@ const powerBi: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd is the Right Choice",
+      heading: "Why techcadd is the Right Choice",
       accent: "for Power BI Training in Amritsar",
-      body: "Choosing the right institute matters just as much as choosing the right course. Here's what sets Techcadd apart as a training partner for your Power BI learning journey in Amritsar.",
+      body: "Choosing the right institute matters just as much as choosing the right course. Here's what sets techcadd apart as a training partner for your Power BI learning journey in Amritsar.",
       reasons: [
         {
           title: "Experienced, Industry-Focused Trainers",
-          body: "At Techcadd, you learn from trainers who bring real hands-on experience with data analytics and business intelligence tools — not just academic knowledge. This means your questions get answered with practical, real-world context, and you learn the kind of best practices that actually get used in the workplace, not just what's written in a textbook.",
+          body: "At techcadd, you learn from trainers who bring real hands-on experience with data analytics and business intelligence tools — not just academic knowledge. This means your questions get answered with practical, real-world context, and you learn the kind of best practices that actually get used in the workplace, not just what's written in a textbook.",
         },
         {
           title: "Structured, Step-by-Step Curriculum",
-          body: "Techcadd's Power BI program is thoughtfully sequenced — starting with the fundamentals of data import and cleaning, moving through Power Query and data transformation, and building up to advanced DAX functions and interactive dashboard design. Each module builds on the last, so even complete beginners can follow along confidently without feeling lost or overwhelmed.",
+          body: "techcadd's Power BI program is thoughtfully sequenced — starting with the fundamentals of data import and cleaning, moving through Power Query and data transformation, and building up to advanced DAX functions and interactive dashboard design. Each module builds on the last, so even complete beginners can follow along confidently without feeling lost or overwhelmed.",
         },
         {
           title: "Real Projects, Not Just Theory",
-          body: "Techcadd places strong emphasis on live, hands-on projects using realistic business datasets. By the time you complete the course, you won't just have notes and slides — you'll have actual dashboards and reports you built yourself, ready to showcase in interviews or add to your portfolio.",
+          body: "techcadd places strong emphasis on live, hands-on projects using realistic business datasets. By the time you complete the course, you won't just have notes and slides — you'll have actual dashboards and reports you built yourself, ready to showcase in interviews or add to your portfolio.",
         },
         {
           title: "Small Batch Sizes for Personalized Attention",
-          body: "Unlike massive online courses where you're just another face in a video call, Techcadd keeps batches manageable so trainers can actually engage with each student, address individual doubts, and adjust pacing when needed. This personal touch makes a real difference, especially for students who are new to data tools.",
+          body: "Unlike massive online courses where you're just another face in a video call, techcadd keeps batches manageable so trainers can actually engage with each student, address individual doubts, and adjust pacing when needed. This personal touch makes a real difference, especially for students who are new to data tools.",
         },
         {
           title: "Local Presence in Amritsar",
@@ -6849,19 +6849,19 @@ const powerBi: CourseOverride = {
         },
         {
           title: "Career-Oriented Guidance",
-          body: "Techcadd's approach goes beyond just teaching software features — the training is framed around how these skills translate into real job roles, whether that's Data Analyst, Power BI Developer, MIS Executive, or a Business Intelligence-focused position. Trainers help connect the dots between what you're learning and how it applies to actual career paths.",
+          body: "techcadd's approach goes beyond just teaching software features — the training is framed around how these skills translate into real job roles, whether that's Data Analyst, Power BI Developer, MIS Executive, or a Business Intelligence-focused position. Trainers help connect the dots between what you're learning and how it applies to actual career paths.",
         },
         {
           title: "Flexible Scheduling for Students and Professionals Alike",
-          body: "Whether you're a student balancing college classes or a working professional trying to upskill around a job, Techcadd offers flexible batch timings designed to accommodate different schedules — so learning Power BI doesn't mean putting the rest of your life on hold.",
+          body: "Whether you're a student balancing college classes or a working professional trying to upskill around a job, techcadd offers flexible batch timings designed to accommodate different schedules — so learning Power BI doesn't mean putting the rest of your life on hold.",
         },
         {
           title: "A Trusted Name for IT and Skill-Based Training",
-          body: "Techcadd has built a reputation for practical, skill-focused training across multiple in-demand technology domains. That same commitment to quality, structure, and real-world relevance carries through into its Power BI program — giving you confidence that you're learning from an institute genuinely invested in your outcomes.",
+          body: "techcadd has built a reputation for practical, skill-focused training across multiple in-demand technology domains. That same commitment to quality, structure, and real-world relevance carries through into its Power BI program — giving you confidence that you're learning from an institute genuinely invested in your outcomes.",
         },
         {
           title: "Expert Instruction, Real Projects, Local Support",
-          body: "Choosing Techcadd means choosing a training partner that combines expert instruction, real project experience, and genuine local support — everything you need to turn Power BI skills into real career opportunities.",
+          body: "Choosing techcadd means choosing a training partner that combines expert instruction, real project experience, and genuine local support — everything you need to turn Power BI skills into real career opportunities.",
         },
       ],
     },
@@ -6887,7 +6887,7 @@ const powerBi: CourseOverride = {
           rating: 5,
           meta: "Power BI Training",
           quote:
-            "I joined Techcadd's Power BI course right after my B.Com, and honestly it was the best decision. The trainer explained DAX in such a simple way that even I, with zero technical background, could follow along. Now I'm confident enough to build my own dashboards.",
+            "I joined techcadd's Power BI course right after my B.Com, and honestly it was the best decision. The trainer explained DAX in such a simple way that even I, with zero technical background, could follow along. Now I'm confident enough to build my own dashboards.",
         },
         {
           name: "Gurjot Singh",
@@ -6896,7 +6896,7 @@ const powerBi: CourseOverride = {
           rating: 5,
           meta: "Power BI Training",
           quote:
-            "Being from Amritsar, I didn't want to do an online-only course from some random platform. Techcadd gave me the personal attention I needed — small batch, direct interaction with the trainer, and real project work. Highly recommend for anyone in the city.",
+            "Being from Amritsar, I didn't want to do an online-only course from some random platform. techcadd gave me the personal attention I needed — small batch, direct interaction with the trainer, and real project work. Highly recommend for anyone in the city.",
         },
         {
           name: "Simranjeet Kaur",
@@ -6914,7 +6914,7 @@ const powerBi: CourseOverride = {
           rating: 5,
           meta: "Power BI Training",
           quote:
-            "I was working in accounts and wanted to add a data skill to my resume. Power BI training at Techcadd Amritsar helped me build real dashboards using our own company-style data. Got a lot more confident presenting reports to management now.",
+            "I was working in accounts and wanted to add a data skill to my resume. Power BI training at techcadd Amritsar helped me build real dashboards using our own company-style data. Got a lot more confident presenting reports to management now.",
         },
         {
           name: "Amritpal Kaur",
@@ -6923,7 +6923,7 @@ const powerBi: CourseOverride = {
           rating: 5,
           meta: "Power BI Training",
           quote:
-            "The best part was the live project — building a sales dashboard from scratch. It felt like actual work experience, not just classroom learning. Trainers at Techcadd are very approachable and patient with beginners.",
+            "The best part was the live project — building a sales dashboard from scratch. It felt like actual work experience, not just classroom learning. Trainers at techcadd are very approachable and patient with beginners.",
         },
         {
           name: "Jaspreet Singh",
@@ -6941,7 +6941,7 @@ const powerBi: CourseOverride = {
           rating: 5,
           meta: "Power BI Training",
           quote:
-            "I'm a BCA graduate and wanted something more hands-on than what we studied in college. Techcadd's Power BI course in Amritsar gave me exactly that — proper hands-on dashboard building, not just theory.",
+            "I'm a BCA graduate and wanted something more hands-on than what we studied in college. techcadd's Power BI course in Amritsar gave me exactly that — proper hands-on dashboard building, not just theory.",
         },
         {
           name: "Ravneet Singh",
@@ -6968,7 +6968,7 @@ const powerBi: CourseOverride = {
           rating: 5,
           meta: "Power BI Training",
           quote:
-            "Switched from a sales job to data analytics after this course. Techcadd's local Amritsar center made it easy to attend classes regularly and get one-on-one doubt clearing. Worth every rupee.",
+            "Switched from a sales job to data analytics after this course. techcadd's local Amritsar center made it easy to attend classes regularly and get one-on-one doubt clearing. Worth every rupee.",
         },
         {
           name: "Simran Sethi",
@@ -6995,12 +6995,12 @@ const powerBi: CourseOverride = {
         a: "No, you don't need prior coding knowledge to start learning Power BI. The tool is largely visual and drag-and-drop friendly at the foundational level. As you progress to advanced topics like DAX formulas, some logical and formula-based thinking helps, but it's taught step-by-step from the basics.",
       },
       {
-        q: "Who can join the Power BI course at Techcadd, Amritsar?",
+        q: "Who can join the Power BI course at techcadd, Amritsar?",
         a: "The course is open to 12th pass students, graduates from any stream (BCA, B.Com, BBA, B.Sc, B.Tech), job seekers, working professionals, and business owners. No specific educational background is required to enroll.",
       },
       {
         q: "How long does the Power BI training course take to complete?",
-        a: "Course duration varies based on the batch schedule and format chosen (regular or fast-track). Contact Techcadd's Amritsar center directly for the current duration and batch options.",
+        a: "Course duration varies based on the batch schedule and format chosen (regular or fast-track). Contact techcadd's Amritsar center directly for the current duration and batch options.",
       },
       {
         q: "Will I get to work on real projects during the course?",
@@ -7015,8 +7015,8 @@ const powerBi: CourseOverride = {
         a: "Yes. Professionals from finance, sales, marketing, HR, and operations backgrounds often use Power BI to automate reporting and build dashboards, making it a valuable skill even outside traditional IT roles.",
       },
       {
-        q: "Does Techcadd offer placement assistance after the Power BI course?",
-        a: "For specific details on placement support and eligibility criteria, it's best to confirm directly with the Techcadd Amritsar team, as this can vary depending on the course track chosen.",
+        q: "Does techcadd offer placement assistance after the Power BI course?",
+        a: "For specific details on placement support and eligibility criteria, it's best to confirm directly with the techcadd Amritsar team, as this can vary depending on the course track chosen.",
       },
       {
         q: "What tools will I learn alongside Power BI?",
@@ -7024,11 +7024,11 @@ const powerBi: CourseOverride = {
       },
       {
         q: "Is classroom training available in Amritsar, or is it online only?",
-        a: "Techcadd offers Power BI training at its local Amritsar center, giving students the option of in-person, classroom-based learning with direct trainer interaction. Confirm current mode options (classroom/online/hybrid) with the center.",
+        a: "techcadd offers Power BI training at its local Amritsar center, giving students the option of in-person, classroom-based learning with direct trainer interaction. Confirm current mode options (classroom/online/hybrid) with the center.",
       },
       {
-        q: "How is Techcadd's Power BI course different from free YouTube tutorials?",
-        a: "Unlike scattered free tutorials, Techcadd offers a structured curriculum, hands-on real-project practice, direct trainer support for doubt-clearing, and a local learning environment — all of which help you learn faster and more thoroughly than self-paced, unguided videos.",
+        q: "How is techcadd's Power BI course different from free YouTube tutorials?",
+        a: "Unlike scattered free tutorials, techcadd offers a structured curriculum, hands-on real-project practice, direct trainer support for doubt-clearing, and a local learning environment — all of which help you learn faster and more thoroughly than self-paced, unguided videos.",
       },
     ],
 
@@ -7040,13 +7040,13 @@ const powerBi: CourseOverride = {
       eyebrow: "Start your Power BI career journey",
       heading: "Turn Data Into Decisions.",
       accent: "Turn Skills Into a Career.",
-      body: "Whether you're a student exploring analytics, a graduate preparing for placements, or a professional ready to upskill — Techcadd's Power BI Training in Amritsar gives you the hands-on skills employers are actively looking for. Seats fill up fast every batch — reserve yours today.",
+      body: "Whether you're a student exploring analytics, a graduate preparing for placements, or a professional ready to upskill — techcadd's Power BI Training in Amritsar gives you the hands-on skills employers are actively looking for. Seats fill up fast every batch — reserve yours today.",
       /* The brief's "Course Details" table, row for row. */
       facts: [
         "Course Name: Power BI Training Course",
         "Duration: Flexible (Regular / Fast-Track batches)",
         "Mode: Classroom, Online & Hybrid options available",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
       ],
       /* The three assurances the brief closes its enquiry section with. */
       assurances: [
@@ -7081,9 +7081,9 @@ const powerBi: CourseOverride = {
     /* Title, description and the keyword clusters from the brief's Stage 8
        keyword and GEO strategy report. */
     seo: {
-      title: "Power BI Training in Amritsar | Certified Course with Live Projects – Techcadd",
+      title: "Power BI Training in Amritsar | Certified Course with Live Projects – techcadd",
       description:
-        "Learn Power BI in Amritsar with hands-on projects, expert trainers & flexible batches at Techcadd. From basics to advanced DAX & dashboards. Book a free demo today.",
+        "Learn Power BI in Amritsar with hands-on projects, expert trainers & flexible batches at techcadd. From basics to advanced DAX & dashboards. Book a free demo today.",
       keywords: [
         "Power BI training in Amritsar",
         "Power BI course in Amritsar",
@@ -7136,7 +7136,7 @@ const powerBi: CourseOverride = {
 const tableau: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Tableau Training Course
          in Amritsar" — rather than the catalogue phrasing. */
       headline: "Tableau Training Course in",
@@ -7144,15 +7144,15 @@ const tableau: CourseOverride = {
       tagline:
         "Hands-on data visualization training on real business datasets — data connection and cleaning, interactive dashboards, calculated fields and storytelling with visuals.",
       chips: ["Regular / fast-track batches", "Classroom training", "No coding required"],
-      image: "/images/courses/tableau.png",
+      image: "/images/courses/data-analytics.webp", // no Tableau render yet; closest topic
     },
 
     overview: {
       heading: "Tableau Training in Amritsar – Short Overview",
       paragraphs: [
-        "Looking to turn raw data into powerful visual stories? The Tableau Training in Amritsar at Techcadd is designed for students, graduates, and working professionals who want to master one of the world's most in-demand data visualization tools. As businesses across Amritsar and Punjab increasingly rely on data-driven decisions, skilled Tableau professionals are landing roles as Data Analysts, BI Executives, and Reporting Specialists faster than ever.",
+        "Looking to turn raw data into powerful visual stories? The Tableau Training in Amritsar at techcadd is designed for students, graduates, and working professionals who want to master one of the world's most in-demand data visualization tools. As businesses across Amritsar and Punjab increasingly rely on data-driven decisions, skilled Tableau professionals are landing roles as Data Analysts, BI Executives, and Reporting Specialists faster than ever.",
         "This hands-on Tableau course in Amritsar covers everything from data connection and cleaning to building interactive dashboards, calculated fields, and storytelling with visuals — using real business datasets, not just theory. Whether you're a fresher, a commerce/IT graduate, or someone switching careers into analytics, this program builds job-ready skills step by step.",
-        "At Techcadd, learners get expert-led classroom training, practical projects, and placement support tailored to Amritsar's growing IT and analytics job market — making it one of the most trusted destinations for Tableau training in Amritsar.",
+        "At techcadd, learners get expert-led classroom training, practical projects, and placement support tailored to Amritsar's growing IT and analytics job market — making it one of the most trusted destinations for Tableau training in Amritsar.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -7167,9 +7167,9 @@ const tableau: CourseOverride = {
 
     /* The seven starting points the brief names, closing on its own summary. */
     eligibility: {
-      heading: "Who Can Enroll in Techcadd's Tableau Training Course in Amritsar?",
+      heading: "Who Can Enroll in techcadd's Tableau Training Course in Amritsar?",
       intro:
-        "One of the biggest advantages of Tableau as a career skill is its accessibility — you don't need a heavy coding background to get started. Techcadd's Tableau Training in Amritsar is built to welcome learners from a wide range of academic and professional backgrounds, making it one of the most flexible data analytics courses available in the city.",
+        "One of the biggest advantages of Tableau as a career skill is its accessibility — you don't need a heavy coding background to get started. techcadd's Tableau Training in Amritsar is built to welcome learners from a wide range of academic and professional backgrounds, making it one of the most flexible data analytics courses available in the city.",
       criteria: [
         {
           label: "12th Pass Students (Any Stream)",
@@ -7204,12 +7204,12 @@ const tableau: CourseOverride = {
         {
           label: "Career Switchers from Non-IT Backgrounds",
           detail:
-            "If you're currently in a completely different field — teaching, retail, customer service, or any non-technical role — and want to pivot into the growing data industry, Tableau is one of the most beginner-friendly entry points into analytics, and Techcadd's structured, mentor-led format makes that transition smoother.",
+            "If you're currently in a completely different field — teaching, retail, customer service, or any non-technical role — and want to pivot into the growing data industry, Tableau is one of the most beginner-friendly entry points into analytics, and techcadd's structured, mentor-led format makes that transition smoother.",
         },
         {
           label: "In Short",
           detail:
-            "Whether you're 18 or 38, from a technical or non-technical background, a student or a working professional — if you're motivated to build a career around data, Techcadd's Tableau Training in Amritsar is designed to meet you at your current skill level and take you further.",
+            "Whether you're 18 or 38, from a technical or non-technical background, a student or a working professional — if you're motivated to build a career around data, techcadd's Tableau Training in Amritsar is designed to meet you at your current skill level and take you further.",
         },
       ],
     },
@@ -7219,11 +7219,11 @@ const tableau: CourseOverride = {
     whyChoose: {
       heading: "Why Choose This",
       accent: "Tableau Training Program?",
-      body: "With dozens of institutes in Amritsar claiming to teach \"data analytics,\" it's fair to ask — why does Techcadd's Tableau program actually stand out? The answer lies in how the course is structured around real employability, not just tool familiarity.",
+      body: "With dozens of institutes in Amritsar claiming to teach \"data analytics,\" it's fair to ask — why does techcadd's Tableau program actually stand out? The answer lies in how the course is structured around real employability, not just tool familiarity.",
       reasons: [
         {
           title: "Industry-Relevant, Not Just Textbook Learning",
-          body: "Many training programs teach Tableau as a set of isolated features — connect data, drag a field, make a chart. Techcadd's approach is different: every module is tied back to real business scenarios like sales performance tracking, customer segmentation, marketing ROI, and operational reporting. This means you're not just learning \"how\" to use Tableau, but \"why\" and \"when\" to use each feature — the exact judgment recruiters test for in interviews.",
+          body: "Many training programs teach Tableau as a set of isolated features — connect data, drag a field, make a chart. techcadd's approach is different: every module is tied back to real business scenarios like sales performance tracking, customer segmentation, marketing ROI, and operational reporting. This means you're not just learning \"how\" to use Tableau, but \"why\" and \"when\" to use each feature — the exact judgment recruiters test for in interviews.",
         },
         {
           title: "Hands-On, Project-Based Structure",
@@ -7259,12 +7259,12 @@ const tableau: CourseOverride = {
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
       heading: "Why Learn Tableau",
-      accent: "at Techcadd, Amritsar?",
-      body: "Choosing the right institute matters as much as choosing the right course. Here is what Techcadd brings to your Tableau learning journey in Amritsar.",
+      accent: "at techcadd, Amritsar?",
+      body: "Choosing the right institute matters as much as choosing the right course. Here is what techcadd brings to your Tableau learning journey in Amritsar.",
       reasons: [
         {
           title: "Proven Training Expertise",
-          body: "Techcadd has built its reputation on delivering practical, industry-aligned IT and analytics training across Punjab. The same structured teaching methodology that has helped students succeed in other technical programs is applied here — combining conceptual clarity with hands-on execution.",
+          body: "techcadd has built its reputation on delivering practical, industry-aligned IT and analytics training across Punjab. The same structured teaching methodology that has helped students succeed in other technical programs is applied here — combining conceptual clarity with hands-on execution.",
         },
         {
           title: "Real Business Datasets, Not Sample Files",
@@ -7272,15 +7272,15 @@ const tableau: CourseOverride = {
         },
         {
           title: "Small Batch, Personalized Attention",
-          body: "Techcadd keeps batch sizes manageable so mentors can actually engage with each learner's dashboards, doubts, and progress — instead of a one-size-fits-all lecture format where individual questions get lost.",
+          body: "techcadd keeps batch sizes manageable so mentors can actually engage with each learner's dashboards, doubts, and progress — instead of a one-size-fits-all lecture format where individual questions get lost.",
         },
         {
           title: "Placement & Career Support",
-          body: "Beyond teaching the tool, Techcadd supports learners with resume building, interview preparation, and placement assistance geared toward Data Analyst and BI-focused roles — helping convert classroom learning into real job opportunities in and around Amritsar.",
+          body: "Beyond teaching the tool, techcadd supports learners with resume building, interview preparation, and placement assistance geared toward Data Analyst and BI-focused roles — helping convert classroom learning into real job opportunities in and around Amritsar.",
         },
         {
           title: "Flexible Learning for Every Schedule",
-          body: "Whether you're a student with college hours to work around or a working professional with a job to manage, Techcadd offers flexible batch timings so the course fits into your life — not the other way around.",
+          body: "Whether you're a student with college hours to work around or a working professional with a job to manage, techcadd offers flexible batch timings so the course fits into your life — not the other way around.",
         },
         {
           title: "Certification That Adds Real Value",
@@ -7288,15 +7288,15 @@ const tableau: CourseOverride = {
         },
         {
           title: "Local Presence, Local Understanding",
-          body: "Being based in Amritsar means Techcadd understands the local job market, regional industry needs, and what recruiters in the area are actually looking for — making the training more relevant than a generic online course.",
+          body: "Being based in Amritsar means techcadd understands the local job market, regional industry needs, and what recruiters in the area are actually looking for — making the training more relevant than a generic online course.",
         },
         {
           title: "Continuous Doubt-Clearing Support",
-          body: "Learning a visual tool like Tableau often means hitting small roadblocks — a chart not rendering right, a calculated field not working. Techcadd ensures learners aren't left stuck, with mentors available to clear doubts throughout the course, not just during class hours.",
+          body: "Learning a visual tool like Tableau often means hitting small roadblocks — a chart not rendering right, a calculated field not working. techcadd ensures learners aren't left stuck, with mentors available to clear doubts throughout the course, not just during class hours.",
         },
         {
           title: "From Learning Tableau to Job-Ready in Tableau",
-          body: "In short, Techcadd combines structured curriculum, real project work, and career support into one program — built to take you from \"just learning Tableau\" to \"job-ready in Tableau.\"",
+          body: "In short, techcadd combines structured curriculum, real project work, and career support into one program — built to take you from \"just learning Tableau\" to \"job-ready in Tableau.\"",
         },
       ],
     },
@@ -7322,7 +7322,7 @@ const tableau: CourseOverride = {
           rating: 5,
           meta: "Tableau Training",
           quote:
-            "I joined Techcadd right after my B.Com from a college near Ranjit Avenue with zero technical background. Honestly, Excel was the only tool I knew. The way they taught Tableau step by step made such a difference — now I've built my own dashboards and even added them to my resume.",
+            "I joined techcadd right after my B.Com from a college near Ranjit Avenue with zero technical background. Honestly, Excel was the only tool I knew. The way they taught Tableau step by step made such a difference — now I've built my own dashboards and even added them to my resume.",
         },
         {
           name: "Harpreet Singh",
@@ -7331,7 +7331,7 @@ const tableau: CourseOverride = {
           rating: 5,
           meta: "Tableau Training",
           quote:
-            "Was working in a small trading firm near Hall Bazaar doing manual reports every week. Learned Tableau at Techcadd on weekends, and now I've automated most of my reporting work. My manager was genuinely impressed.",
+            "Was working in a small trading firm near Hall Bazaar doing manual reports every week. Learned Tableau at techcadd on weekends, and now I've automated most of my reporting work. My manager was genuinely impressed.",
         },
         {
           name: "Manpreet Kaur",
@@ -7349,7 +7349,7 @@ const tableau: CourseOverride = {
           rating: 5,
           meta: "Tableau Training",
           quote:
-            "I'm from Amritsar Cantt area, did BCA but wasn't confident about job prospects. This Tableau course at Techcadd gave me a proper portfolio to show in interviews — got shortlisted for a Data Analyst trainee role within a month of finishing.",
+            "I'm from Amritsar Cantt area, did BCA but wasn't confident about job prospects. This Tableau course at techcadd gave me a proper portfolio to show in interviews — got shortlisted for a Data Analyst trainee role within a month of finishing.",
         },
         {
           name: "Rajwinder Kaur",
@@ -7358,7 +7358,7 @@ const tableau: CourseOverride = {
           rating: 5,
           meta: "Tableau Training",
           quote:
-            "As a mother managing home and job search, flexible batch timing at Techcadd really helped me commit to finishing the course without stress. The dashboard projects gave me real confidence.",
+            "As a mother managing home and job search, flexible batch timing at techcadd really helped me commit to finishing the course without stress. The dashboard projects gave me real confidence.",
         },
         {
           name: "Karan Sharma",
@@ -7367,7 +7367,7 @@ const tableau: CourseOverride = {
           rating: 4,
           meta: "Tableau Training",
           quote:
-            "Coming from a science background, I was worried Tableau would be too technical. Turned out to be very visual and logical once explained properly. Trainers at Techcadd broke it down really well.",
+            "Coming from a science background, I was worried Tableau would be too technical. Turned out to be very visual and logical once explained properly. Trainers at techcadd broke it down really well.",
         },
         {
           name: "Jasleen Bhatia",
@@ -7376,7 +7376,7 @@ const tableau: CourseOverride = {
           rating: 5,
           meta: "Tableau Training",
           quote:
-            "Living near Golden Temple area, I wanted something close by that was actually worth the money. Techcadd's Tableau training was practical, not just theory — I now help my father's business track sales data properly.",
+            "Living near Golden Temple area, I wanted something close by that was actually worth the money. techcadd's Tableau training was practical, not just theory — I now help my father's business track sales data properly.",
         },
         {
           name: "Gurpreet Singh",
@@ -7403,7 +7403,7 @@ const tableau: CourseOverride = {
           rating: 5,
           meta: "Tableau Training",
           quote:
-            "After 12th, I wasn't sure which direction to take. A friend suggested this Tableau course at Techcadd instead of a typical degree-first approach, and it's been one of the best decisions — already doing freelance dashboard work.",
+            "After 12th, I wasn't sure which direction to take. A friend suggested this Tableau course at techcadd instead of a typical degree-first approach, and it's been one of the best decisions — already doing freelance dashboard work.",
         },
         {
           name: "Navjot Kaur",
@@ -7412,7 +7412,7 @@ const tableau: CourseOverride = {
           rating: 5,
           meta: "Tableau Training",
           quote:
-            "Techcadd's trainers actually understand Amritsar's job market — they kept connecting lessons to what local companies are hiring for. That practical local angle made the course feel much more relevant.",
+            "techcadd's trainers actually understand Amritsar's job market — they kept connecting lessons to what local companies are hiring for. That practical local angle made the course feel much more relevant.",
         },
       ],
     },
@@ -7430,12 +7430,12 @@ const tableau: CourseOverride = {
         a: "No. Tableau is largely a drag-and-drop, visual tool, so you don't need prior programming knowledge to get started. Basic familiarity with Excel is helpful but not mandatory.",
       },
       {
-        q: "Who can join the Tableau Training course at Techcadd, Amritsar?",
+        q: "Who can join the Tableau Training course at techcadd, Amritsar?",
         a: "12th pass students, graduates from any stream, working professionals, job seekers, and even business owners can join. The course is designed to accommodate both technical and non-technical backgrounds.",
       },
       {
-        q: "How long is the Tableau course at Techcadd?",
-        a: "The course duration varies based on the batch type (regular or fast-track). Please contact Techcadd's Amritsar center directly for current batch schedules and exact duration.",
+        q: "How long is the Tableau course at techcadd?",
+        a: "The course duration varies based on the batch type (regular or fast-track). Please contact techcadd's Amritsar center directly for current batch schedules and exact duration.",
       },
       {
         q: "Is this course beginner-friendly?",
@@ -7446,16 +7446,16 @@ const tableau: CourseOverride = {
         a: "Common roles include Data Analyst, Business Intelligence (BI) Executive, Reporting Analyst, MIS Executive, and Data Visualization Specialist.",
       },
       {
-        q: "Does Techcadd provide placement assistance after the Tableau course?",
-        a: "Yes, Techcadd offers placement support including resume building, interview preparation, and job assistance for learners completing the course.",
+        q: "Does techcadd provide placement assistance after the Tableau course?",
+        a: "Yes, techcadd offers placement support including resume building, interview preparation, and job assistance for learners completing the course.",
       },
       {
         q: "Will I get a certificate after completing the course?",
-        a: "Yes, learners receive a course completion certificate from Techcadd that validates their practical Tableau skills.",
+        a: "Yes, learners receive a course completion certificate from techcadd that validates their practical Tableau skills.",
       },
       {
         q: "Is Tableau training available for working professionals with flexible timings?",
-        a: "Yes, Techcadd offers flexible batch timings, including options suitable for working professionals and students with college schedules.",
+        a: "Yes, techcadd offers flexible batch timings, including options suitable for working professionals and students with college schedules.",
       },
       {
         q: "What tools are covered apart from Tableau Desktop?",
@@ -7466,8 +7466,8 @@ const tableau: CourseOverride = {
         a: "Yes. Since Tableau is highly visual and doesn't require heavy coding, professionals from marketing, finance, operations, or even non-technical fields can learn it effectively and apply it directly to their work.",
       },
       {
-        q: "Where is Techcadd's Tableau training center located in Amritsar?",
-        a: "Techcadd's Tableau Training course is offered at their Amritsar training center. Contact Techcadd directly for the exact address and directions.",
+        q: "Where is techcadd's Tableau training center located in Amritsar?",
+        a: "techcadd's Tableau Training course is offered at their Amritsar training center. Contact techcadd directly for the exact address and directions.",
       },
     ],
 
@@ -7478,9 +7478,9 @@ const tableau: CourseOverride = {
     /* Title, description and the keyword clusters from the brief's Stage 8
        keyword and GEO strategy report. */
     seo: {
-      title: "Tableau Training in Amritsar | Techcadd – Learn Data Visualization",
+      title: "Tableau Training in Amritsar | techcadd – Learn Data Visualization",
       description:
-        "Join Techcadd's hands-on Tableau Training in Amritsar. Beginner-friendly, project-based, with placement support. Enroll now.",
+        "Join techcadd's hands-on Tableau Training in Amritsar. Beginner-friendly, project-based, with placement support. Enroll now.",
       keywords: [
         "Tableau training in Amritsar",
         "Tableau course in Amritsar",
@@ -7536,7 +7536,7 @@ const tableau: CourseOverride = {
 const dataScience: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Data Science Course in
          Amritsar" — rather than the catalogue phrasing. */
       headline: "Data Science Course in",
@@ -7544,15 +7544,15 @@ const dataScience: CourseOverride = {
       tagline:
         "Practical, job-ready training in Python, statistics, data analysis, SQL, visualization and machine learning — built around live projects, assignments and case studies.",
       chips: ["Classroom / online", "Python · SQL · ML", "Beginner-friendly"],
-      image: "/images/courses/data-science.png",
+      image: "/images/courses/data-science.webp",
     },
 
     overview: {
       heading: "Data Science Training in Amritsar",
       paragraphs: [
-        "Techcadd's Data Science Training in Amritsar is designed for students, graduates, job seekers, and working professionals who want to build practical, job-ready skills in one of the fastest-growing technology domains. This training program focuses on real-world learning and introduces learners to core concepts such as Python programming, statistics, data analysis, machine learning, data visualization, and AI fundamentals, with a strong emphasis on hands-on practice.",
+        "techcadd's Data Science Training in Amritsar is designed for students, graduates, job seekers, and working professionals who want to build practical, job-ready skills in one of the fastest-growing technology domains. This training program focuses on real-world learning and introduces learners to core concepts such as Python programming, statistics, data analysis, machine learning, data visualization, and AI fundamentals, with a strong emphasis on hands-on practice.",
         "For students in Amritsar, choosing a locally accessible data science training program helps in gaining structured learning without relocation challenges. The training is designed in a step-by-step format so beginners can easily understand how data is collected, processed, analyzed, and used to make business decisions.",
-        "Techcadd ensures a practical learning environment with live projects, assignments, case studies, and industry-based exercises, helping students build confidence along with technical expertise. The focus is not just on theory but on developing real skills that are required in today's data-driven job market.",
+        "techcadd ensures a practical learning environment with live projects, assignments, case studies, and industry-based exercises, helping students build confidence along with technical expertise. The focus is not just on theory but on developing real skills that are required in today's data-driven job market.",
         "Whether you are a 12th-pass student, graduate, fresher, or working professional, this data science training in Amritsar provides a strong foundation to start a career in data analytics, machine learning, and AI-related roles. It is structured to help learners become industry-ready with the right mix of knowledge, tools, and practical exposure.",
       ],
       checks: [
@@ -7564,7 +7564,7 @@ const dataScience: CourseOverride = {
     },
 
     curriculumNote:
-      "A good Data Science Course in Amritsar should help students move from basic concepts to practical problem-solving. The Techcadd program is designed to introduce learners to the key technologies, techniques, and workflows used in data science. The focus is on understanding concepts and applying them through practical exercises and projects.",
+      "A good Data Science Course in Amritsar should help students move from basic concepts to practical problem-solving. The techcadd program is designed to introduce learners to the key technologies, techniques, and workflows used in data science. The focus is on understanding concepts and applying them through practical exercises and projects.",
 
     /* The ten starting points the brief names, closing on its own note about
        what to check before enrolling. */
@@ -7636,7 +7636,7 @@ const dataScience: CourseOverride = {
     whyChoose: {
       heading: "Why This Data Science Program",
       accent: "in Amritsar?",
-      body: "Choosing the right Data Science Course in Amritsar is an important decision for students who want to turn an interest in technology and data into practical career skills. With many courses available online and offline, students should look beyond the course name and evaluate what they will actually learn, how they will practice, and whether the training matches their career goals. Techcadd's data science program is designed with a practical, student-focused approach that helps learners progress from fundamentals toward more advanced concepts. The objective is not simply to introduce tools but to help students understand how and when those tools are used to solve real-world problems.",
+      body: "Choosing the right Data Science Course in Amritsar is an important decision for students who want to turn an interest in technology and data into practical career skills. With many courses available online and offline, students should look beyond the course name and evaluate what they will actually learn, how they will practice, and whether the training matches their career goals. techcadd's data science program is designed with a practical, student-focused approach that helps learners progress from fundamentals toward more advanced concepts. The objective is not simply to introduce tools but to help students understand how and when those tools are used to solve real-world problems.",
       reasons: [
         {
           title: "Practical Learning Instead of Only Theory",
@@ -7672,24 +7672,24 @@ const dataScience: CourseOverride = {
         },
         {
           title: "A Structured Pathway for Data-Focused Careers",
-          body: "For students, graduates, job seekers, and professionals in Amritsar, Techcadd's Data Science Course can provide a structured pathway for developing practical knowledge across data analysis, Python, statistics, visualization, and machine learning. The combination of foundational learning, hands-on practice, and project-oriented training can help learners build a stronger base for pursuing data-focused career opportunities.",
+          body: "For students, graduates, job seekers, and professionals in Amritsar, techcadd's Data Science Course can provide a structured pathway for developing practical knowledge across data analysis, Python, statistics, visualization, and machine learning. The combination of foundational learning, hands-on practice, and project-oriented training can help learners build a stronger base for pursuing data-focused career opportunities.",
         },
       ],
     },
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for a Data Science Course in Amritsar?",
-      body: "Choosing a training institute is an important step when starting a career in data science. Students should look for more than a certificate — they need practical learning, relevant tools, guidance, projects, and an environment that helps them develop confidence. Techcadd focuses on these aspects to create a career-oriented learning experience for students looking for a Data Science Course in Amritsar.",
+      body: "Choosing a training institute is an important step when starting a career in data science. Students should look for more than a certificate — they need practical learning, relevant tools, guidance, projects, and an environment that helps them develop confidence. techcadd focuses on these aspects to create a career-oriented learning experience for students looking for a Data Science Course in Amritsar.",
       reasons: [
         {
           title: "Practical and Career-Focused Training",
-          body: "Data science is learned best through practice. Reading about Python, statistics, machine learning, or data visualization is only the beginning. Students need to work with datasets, write code, analyze information, identify patterns, and understand how analytical methods are applied to real problems. At Techcadd, the learning approach is designed around practical application. Students can progressively develop their skills, starting with fundamental concepts and moving toward data analysis, visualization, machine learning, and project work. This helps learners understand not only what a technology does but also why and when it should be used.",
+          body: "Data science is learned best through practice. Reading about Python, statistics, machine learning, or data visualization is only the beginning. Students need to work with datasets, write code, analyze information, identify patterns, and understand how analytical methods are applied to real problems. At techcadd, the learning approach is designed around practical application. Students can progressively develop their skills, starting with fundamental concepts and moving toward data analysis, visualization, machine learning, and project work. This helps learners understand not only what a technology does but also why and when it should be used.",
         },
         {
           title: "Suitable for Beginners",
-          body: "Students often hesitate to enter data science because they assume they need extensive programming experience before joining a course. A structured learning path can make the subject much easier to approach. Techcadd's training is designed to help learners build their foundation before moving into more complex concepts. Beginners can gradually become familiar with programming logic, Python syntax, data structures, data manipulation, statistics, and analytical workflows. This makes the course relevant for students and graduates who are beginning their technology journey as well as learners who already have some technical knowledge.",
+          body: "Students often hesitate to enter data science because they assume they need extensive programming experience before joining a course. A structured learning path can make the subject much easier to approach. techcadd's training is designed to help learners build their foundation before moving into more complex concepts. Beginners can gradually become familiar with programming logic, Python syntax, data structures, data manipulation, statistics, and analytical workflows. This makes the course relevant for students and graduates who are beginning their technology journey as well as learners who already have some technical knowledge.",
         },
         {
           title: "Hands-On Learning",
@@ -7697,7 +7697,7 @@ const dataScience: CourseOverride = {
         },
         {
           title: "Industry-Relevant Tools and Technologies",
-          body: "The data science ecosystem includes numerous programming languages, libraries, platforms, and analytical tools. Students need exposure to technologies that help them understand modern data workflows. The course covers key areas such as Python, SQL, NumPy, Pandas, data visualization, statistics, and machine learning, along with practical applications of these concepts. Learning these technologies together can give students a clearer understanding of how data moves from raw information to actionable insights. Tool knowledge is valuable, but Techcadd also emphasizes understanding the underlying concepts so students can adapt as technologies evolve.",
+          body: "The data science ecosystem includes numerous programming languages, libraries, platforms, and analytical tools. Students need exposure to technologies that help them understand modern data workflows. The course covers key areas such as Python, SQL, NumPy, Pandas, data visualization, statistics, and machine learning, along with practical applications of these concepts. Learning these technologies together can give students a clearer understanding of how data moves from raw information to actionable insights. Tool knowledge is valuable, but techcadd also emphasizes understanding the underlying concepts so students can adapt as technologies evolve.",
         },
         {
           title: "Project-Based Development",
@@ -7713,21 +7713,21 @@ const dataScience: CourseOverride = {
         },
         {
           title: "Career Awareness",
-          body: "Data science is a broad field, and students may initially be unsure which career direction to pursue. Training can help them understand the difference between areas such as data analytics, business intelligence, machine learning, and broader data science roles. Techcadd's career-oriented approach encourages students to think about their goals while developing technical skills. Learners can use their interests and strengths to determine which areas they want to explore further.",
+          body: "Data science is a broad field, and students may initially be unsure which career direction to pursue. Training can help them understand the difference between areas such as data analytics, business intelligence, machine learning, and broader data science roles. techcadd's career-oriented approach encourages students to think about their goals while developing technical skills. Learners can use their interests and strengths to determine which areas they want to explore further.",
         },
         {
           title: "Learning Beyond the Certificate",
-          body: "A certificate can document course completion, but long-term career development depends on skills and continuous learning. Data technologies evolve quickly, making it important for students to develop the habit of learning new tools and methods. Techcadd aims to help students build a foundation that they can continue expanding through independent practice, advanced learning, personal projects, and professional experience.",
+          body: "A certificate can document course completion, but long-term career development depends on skills and continuous learning. Data technologies evolve quickly, making it important for students to develop the habit of learning new tools and methods. techcadd aims to help students build a foundation that they can continue expanding through independent practice, advanced learning, personal projects, and professional experience.",
         },
         {
           title: "A Structured Path for Your Data Science Journey",
-          body: "For students, graduates, freshers, and professionals in Amritsar, selecting the right training environment can make the learning process more structured and focused. Techcadd combines foundational concepts with practical exercises, industry-relevant tools, project-oriented learning, and career-focused guidance. If your goal is to build practical skills in Python, data analytics, visualization, statistics, SQL, and machine learning, Techcadd can provide a structured starting point for your data science learning journey in Amritsar.",
+          body: "For students, graduates, freshers, and professionals in Amritsar, selecting the right training environment can make the learning process more structured and focused. techcadd combines foundational concepts with practical exercises, industry-relevant tools, project-oriented learning, and career-focused guidance. If your goal is to build practical skills in Python, data analytics, visualization, statistics, SQL, and machine learning, techcadd can provide a structured starting point for your data science learning journey in Amritsar.",
         },
       ],
     },
 
     /* The brief's ten review templates. Its own instruction stands: replace
-       these with genuine feedback from verified Techcadd students — real name
+       these with genuine feedback from verified techcadd students — real name
        or approved identifier, course, date and location, with permission —
        before presenting them as testimonials. No names are invented here. */
     reviews: {
@@ -7950,9 +7950,9 @@ const dataScience: CourseOverride = {
     /* Built from the brief's Stage 8 keyword and GEO strategy report: the
        primary, secondary and long-tail clusters. */
     seo: {
-      title: "Data Science Course in Amritsar | Techcadd",
+      title: "Data Science Course in Amritsar | techcadd",
       description:
-        "Data Science Course in Amritsar with practical training in Python, statistics, SQL, data analysis, visualization and machine learning — project-based learning at Techcadd.",
+        "Data Science Course in Amritsar with practical training in Python, statistics, SQL, data analysis, visualization and machine learning — project-based learning at techcadd.",
       keywords: [
         "Data Science Course in Amritsar",
         "Data Science Course Amritsar",
@@ -8005,7 +8005,7 @@ const dataScience: CourseOverride = {
 const machineLearning: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Machine Learning course
          Amritsar" — rather than the catalogue phrasing. */
       headline: "Machine Learning Training Course in",
@@ -8013,15 +8013,15 @@ const machineLearning: CourseOverride = {
       tagline:
         "From foundational concepts to industry-ready skills — Python for ML, statistics, supervised and unsupervised learning, deep learning basics, model deployment and hands-on projects on real datasets.",
       chips: ["Flexible batch timings", "Classroom training (offline)", "No coding background needed"],
-      image: "/images/courses/machine-learning.png",
+      image: "/images/courses/machine-learning.webp",
     },
 
     overview: {
       heading: "Machine Learning Training in Amritsar – Short Overview",
       paragraphs: [
-        "Looking to build a career in Artificial Intelligence and Machine Learning? Techcadd's Machine Learning Training Course in Amritsar is designed to take you from foundational concepts to real-world, industry-ready skills. Whether you're a student, a fresh graduate, or a working professional looking to upskill, this course covers Python for ML, statistics, supervised and unsupervised learning, deep learning basics, model deployment, and hands-on projects using real datasets.",
-        "At Techcadd, Amritsar's trusted training institute, you learn directly from experienced trainers, work on live projects, and get guided support for interviews and placements. The course is built around practical learning — not just theory — so you walk away with a portfolio you can actually show employers.",
-        "With machine learning skills in high demand across IT, finance, healthcare, retail, and e-commerce sectors, this is one of the most future-proof career paths a student in Amritsar can choose today. Techcadd's Machine Learning Training Course gives you the structured path, mentorship, and local support to make that transition with confidence.",
+        "Looking to build a career in Artificial Intelligence and Machine Learning? techcadd's Machine Learning Training Course in Amritsar is designed to take you from foundational concepts to real-world, industry-ready skills. Whether you're a student, a fresh graduate, or a working professional looking to upskill, this course covers Python for ML, statistics, supervised and unsupervised learning, deep learning basics, model deployment, and hands-on projects using real datasets.",
+        "At techcadd, Amritsar's trusted training institute, you learn directly from experienced trainers, work on live projects, and get guided support for interviews and placements. The course is built around practical learning — not just theory — so you walk away with a portfolio you can actually show employers.",
+        "With machine learning skills in high demand across IT, finance, healthcare, retail, and e-commerce sectors, this is one of the most future-proof career paths a student in Amritsar can choose today. techcadd's Machine Learning Training Course gives you the structured path, mentorship, and local support to make that transition with confidence.",
       ],
       checks: [
         "Every concept is implemented before it is examined",
@@ -8032,13 +8032,13 @@ const machineLearning: CourseOverride = {
     },
 
     curriculumNote:
-      "Techcadd's Machine Learning Training Course in Amritsar is built to take you from the fundamentals all the way to real, deployable skills. Here's a breakdown of what the curriculum covers.",
+      "techcadd's Machine Learning Training Course in Amritsar is built to take you from the fundamentals all the way to real, deployable skills. Here's a breakdown of what the curriculum covers.",
 
     /* The seven starting points the brief names, in its order. */
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "Techcadd's Machine Learning Training Course in Amritsar is designed to welcome learners from a wide range of academic and professional backgrounds. You don't need to be a coding genius or a math prodigy to start — you just need curiosity, consistency, and a willingness to learn. Here's a closer look at who this course is genuinely built for.",
+        "techcadd's Machine Learning Training Course in Amritsar is designed to welcome learners from a wide range of academic and professional backgrounds. You don't need to be a coding genius or a math prodigy to start — you just need curiosity, consistency, and a willingness to learn. Here's a closer look at who this course is genuinely built for.",
       criteria: [
         {
           label: "12th Pass Students (Science / Commerce Background)",
@@ -8063,7 +8063,7 @@ const machineLearning: CourseOverride = {
         {
           label: "Job Seekers and Freshers Struggling to Get Placed",
           detail:
-            "If you've been applying for jobs without much success, adding a specialized, in-demand skill like Machine Learning to your resume can significantly change your prospects. Techcadd's course includes resume-building support, interview preparation, and placement assistance to help you convert your new skillset into real job offers.",
+            "If you've been applying for jobs without much success, adding a specialized, in-demand skill like Machine Learning to your resume can significantly change your prospects. techcadd's course includes resume-building support, interview preparation, and placement assistance to help you convert your new skillset into real job offers.",
         },
         {
           label: "Entrepreneurs and Freelancers",
@@ -8083,7 +8083,7 @@ const machineLearning: CourseOverride = {
     whyChoose: {
       heading: "Why This Program",
       accent: "for Machine Learning Training?",
-      body: "With hundreds of online tutorials and free resources available, you might wonder why a structured, in-person program still matters. Here's why Techcadd's Machine Learning Training Course in Amritsar stands apart as a genuinely valuable investment in your career.",
+      body: "With hundreds of online tutorials and free resources available, you might wonder why a structured, in-person program still matters. Here's why techcadd's Machine Learning Training Course in Amritsar stands apart as a genuinely valuable investment in your career.",
       reasons: [
         {
           title: "Structured Learning Path, Not Random Videos",
@@ -8091,7 +8091,7 @@ const machineLearning: CourseOverride = {
         },
         {
           title: "Hands-On, Project-Based Learning",
-          body: "Machine Learning is a practical skill, and Techcadd's program is built around that reality. Instead of just watching lectures, you'll work directly on real datasets, build predictive models, and complete projects that mirror what you'd actually be asked to do in a job. By the end, you'll have a portfolio of work you can confidently showcase to employers.",
+          body: "Machine Learning is a practical skill, and techcadd's program is built around that reality. Instead of just watching lectures, you'll work directly on real datasets, build predictive models, and complete projects that mirror what you'd actually be asked to do in a job. By the end, you'll have a portfolio of work you can confidently showcase to employers.",
         },
         {
           title: "Learn Directly From Experienced Trainers",
@@ -8115,32 +8115,32 @@ const machineLearning: CourseOverride = {
         },
         {
           title: "A Locally Trusted Name in Amritsar",
-          body: "Techcadd has built a reputation in Amritsar as a training institute students and parents trust — not a faceless online platform, but a physical center where you can walk in, ask questions, meet trainers, and get a genuine feel for the quality of training before enrolling.",
+          body: "techcadd has built a reputation in Amritsar as a training institute students and parents trust — not a faceless online platform, but a physical center where you can walk in, ask questions, meet trainers, and get a genuine feel for the quality of training before enrolling.",
         },
       ],
     },
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for Machine Learning Training in Amritsar?",
-      body: "Choosing the right training institute is just as important as choosing the right course. Here's why Techcadd has become a trusted name for Machine Learning training in Amritsar.",
+      body: "Choosing the right training institute is just as important as choosing the right course. Here's why techcadd has become a trusted name for Machine Learning training in Amritsar.",
       reasons: [
         {
           title: "Proven Track Record in Tech Training",
-          body: "Techcadd has spent years training students across multiple in-demand domains — from web development and programming languages to data-driven fields like Machine Learning. This depth of experience means the institute understands not just how to teach a syllabus, but how to prepare students for real hiring processes and workplace expectations.",
+          body: "techcadd has spent years training students across multiple in-demand domains — from web development and programming languages to data-driven fields like Machine Learning. This depth of experience means the institute understands not just how to teach a syllabus, but how to prepare students for real hiring processes and workplace expectations.",
         },
         {
           title: "Curriculum Designed Around Industry Needs",
-          body: "Rather than following a generic, outdated syllabus, Techcadd continuously updates its Machine Learning curriculum to reflect what companies are actually looking for — covering practical tools, current libraries, and real-world problem-solving, not just theoretical definitions.",
+          body: "Rather than following a generic, outdated syllabus, techcadd continuously updates its Machine Learning curriculum to reflect what companies are actually looking for — covering practical tools, current libraries, and real-world problem-solving, not just theoretical definitions.",
         },
         {
           title: "Experienced, Approachable Trainers",
-          body: "Trainers at Techcadd don't just deliver lectures — they mentor. Many students struggle with ML concepts like algorithms or model tuning when learning alone, but having a trainer who breaks things down patiently, answers doubts in real time, and reviews your project work makes a measurable difference in how confidently you learn.",
+          body: "Trainers at techcadd don't just deliver lectures — they mentor. Many students struggle with ML concepts like algorithms or model tuning when learning alone, but having a trainer who breaks things down patiently, answers doubts in real time, and reviews your project work makes a measurable difference in how confidently you learn.",
         },
         {
           title: "Small Batch Sizes for Personal Attention",
-          body: "Large, overcrowded classrooms often mean students get lost in the crowd. Techcadd focuses on manageable batch sizes so trainers can actually track individual progress, address specific weak points, and ensure no student is left behind.",
+          body: "Large, overcrowded classrooms often mean students get lost in the crowd. techcadd focuses on manageable batch sizes so trainers can actually track individual progress, address specific weak points, and ensure no student is left behind.",
         },
         {
           title: "Practical, Project-Heavy Approach",
@@ -8148,23 +8148,23 @@ const machineLearning: CourseOverride = {
         },
         {
           title: "Placement Assistance and Career Guidance",
-          body: "Techcadd goes beyond just teaching the technical skill. Students receive support with resume building, mock interviews, and placement guidance, helping bridge the gap between \"I learned Machine Learning\" and \"I got hired as a Machine Learning professional.\"",
+          body: "techcadd goes beyond just teaching the technical skill. Students receive support with resume building, mock interviews, and placement guidance, helping bridge the gap between \"I learned Machine Learning\" and \"I got hired as a Machine Learning professional.\"",
         },
         {
           title: "A Physical, Local Presence in Amritsar",
-          body: "Unlike anonymous online platforms, Techcadd has a real training center in Amritsar where you can visit, speak to trainers and counselors in person, see the learning environment, and make an informed decision before enrolling — something that builds genuine trust, especially for students who are investing their time and money seriously.",
+          body: "Unlike anonymous online platforms, techcadd has a real training center in Amritsar where you can visit, speak to trainers and counselors in person, see the learning environment, and make an informed decision before enrolling — something that builds genuine trust, especially for students who are investing their time and money seriously.",
         },
         {
           title: "Flexible Batch Timings",
-          body: "Understanding that students and working professionals have different schedules, Techcadd offers flexible batch options — including options that accommodate school/college timings or working hours — so learning ML doesn't mean disrupting your current commitments.",
+          body: "Understanding that students and working professionals have different schedules, techcadd offers flexible batch options — including options that accommodate school/college timings or working hours — so learning ML doesn't mean disrupting your current commitments.",
         },
         {
           title: "Strong Local Reputation and Word-of-Mouth Trust",
-          body: "Many students join Techcadd based on recommendations from friends, seniors, or family who've already trained there. This kind of local trust, built over years in Amritsar, isn't something a new or purely online institute can replicate overnight.",
+          body: "Many students join techcadd based on recommendations from friends, seniors, or family who've already trained there. This kind of local trust, built over years in Amritsar, isn't something a new or purely online institute can replicate overnight.",
         },
         {
           title: "Genuine Support System, Not Just a Transaction",
-          body: "At Techcadd, the relationship doesn't end once you enroll. From doubt-clearing sessions to career counseling, the goal is to see you succeed — not just complete a course.",
+          body: "At techcadd, the relationship doesn't end once you enroll. From doubt-clearing sessions to career counseling, the goal is to see you succeed — not just complete a course.",
         },
       ],
     },
@@ -8190,7 +8190,7 @@ const machineLearning: CourseOverride = {
           rating: 5,
           meta: "Machine Learning Training",
           quote:
-            "I joined Techcadd's Machine Learning course in Amritsar with almost zero coding background. The trainers explained everything step by step, and now I actually understand how models work instead of just copying code from tutorials.",
+            "I joined techcadd's Machine Learning course in Amritsar with almost zero coding background. The trainers explained everything step by step, and now I actually understand how models work instead of just copying code from tutorials.",
         },
         {
           name: "Harpreet Singh",
@@ -8199,7 +8199,7 @@ const machineLearning: CourseOverride = {
           rating: 5,
           meta: "Machine Learning Training",
           quote:
-            "Best decision I made after graduation. The projects we built during the course are now part of my portfolio, and I used them directly in my job interviews. Highly recommend Techcadd for anyone in Amritsar serious about ML.",
+            "Best decision I made after graduation. The projects we built during the course are now part of my portfolio, and I used them directly in my job interviews. Highly recommend techcadd for anyone in Amritsar serious about ML.",
         },
         {
           name: "Anmol Sharma",
@@ -8217,7 +8217,7 @@ const machineLearning: CourseOverride = {
           rating: 5,
           meta: "Machine Learning Training",
           quote:
-            "As a working professional, I needed flexible timings, and Techcadd made that possible. I could attend evening batches without affecting my job, and the trainers were always available for doubt-clearing even after class.",
+            "As a working professional, I needed flexible timings, and techcadd made that possible. I could attend evening batches without affecting my job, and the trainers were always available for doubt-clearing even after class.",
         },
         {
           name: "Rohit Mahajan",
@@ -8226,7 +8226,7 @@ const machineLearning: CourseOverride = {
           rating: 5,
           meta: "Machine Learning Training",
           quote:
-            "I compared a few institutes in Amritsar before joining, and Techcadd stood out because of their practical approach. The trainers actually sit with you and help debug your code — that personal attention made a huge difference.",
+            "I compared a few institutes in Amritsar before joining, and techcadd stood out because of their practical approach. The trainers actually sit with you and help debug your code — that personal attention made a huge difference.",
         },
         {
           name: "Navjot Kaur",
@@ -8253,7 +8253,7 @@ const machineLearning: CourseOverride = {
           rating: 5,
           meta: "Machine Learning Training",
           quote:
-            "Techcadd's trainers don't just teach — they mentor you. Whenever I got stuck on a project, they took the time to explain the logic instead of just giving the answer. That really helped me understand ML concepts deeply.",
+            "techcadd's trainers don't just teach — they mentor you. Whenever I got stuck on a project, they took the time to explain the logic instead of just giving the answer. That really helped me understand ML concepts deeply.",
         },
         {
           name: "Manpreet Singh",
@@ -8289,7 +8289,7 @@ const machineLearning: CourseOverride = {
        extraction, and emitted as FAQPage JSON-LD from the course route. */
     faqs: [
       {
-        q: "What is the Machine Learning Training Course at Techcadd Amritsar?",
+        q: "What is the Machine Learning Training Course at techcadd Amritsar?",
         a: "It's a structured, hands-on training program that teaches you the core concepts of Machine Learning — including Python, statistics, algorithms, and model building — designed for students, graduates, and working professionals in Amritsar.",
       },
       {
@@ -8301,12 +8301,12 @@ const machineLearning: CourseOverride = {
         a: "12th pass students, graduates from any stream, engineering/IT students, working professionals, and job seekers looking to switch careers can all enroll.",
       },
       {
-        q: "How long is the Machine Learning Training Course at Techcadd?",
-        a: "Course duration varies based on the track chosen (foundation, advanced, or specialized), and detailed duration and batch options are available on request from the Techcadd Amritsar center.",
+        q: "How long is the Machine Learning Training Course at techcadd?",
+        a: "Course duration varies based on the track chosen (foundation, advanced, or specialized), and detailed duration and batch options are available on request from the techcadd Amritsar center.",
       },
       {
         q: "Is this course available in offline mode in Amritsar?",
-        a: "Yes, Techcadd offers classroom-based training at its Amritsar center, along with flexible batch timings for students and working professionals.",
+        a: "Yes, techcadd offers classroom-based training at its Amritsar center, along with flexible batch timings for students and working professionals.",
       },
       {
         q: "What tools and technologies will I learn?",
@@ -8317,8 +8317,8 @@ const machineLearning: CourseOverride = {
         a: "Yes. The course is project-based, and you'll build real-world projects like prediction models, classification systems, and customer segmentation using actual datasets.",
       },
       {
-        q: "Does Techcadd provide placement assistance after the course?",
-        a: "Yes, Techcadd offers placement support including resume building, interview preparation, and career guidance to help you land ML-related job roles.",
+        q: "Does techcadd provide placement assistance after the course?",
+        a: "Yes, techcadd offers placement support including resume building, interview preparation, and career guidance to help you land ML-related job roles.",
       },
       {
         q: "Is Machine Learning a good career option in 2026?",
@@ -8326,7 +8326,7 @@ const machineLearning: CourseOverride = {
       },
       {
         q: "Can working professionals join this course alongside their job?",
-        a: "Yes, Techcadd offers flexible batch timings, including evening or weekend options, so working professionals can upskill without disrupting their current job.",
+        a: "Yes, techcadd offers flexible batch timings, including evening or weekend options, so working professionals can upskill without disrupting their current job.",
       },
       {
         q: "What is the difference between Machine Learning and Data Science?",
@@ -8334,7 +8334,7 @@ const machineLearning: CourseOverride = {
       },
       {
         q: "Do I get a certificate after completing the course?",
-        a: "Yes, students receive a course completion certificate from Techcadd after successfully finishing the Machine Learning Training program.",
+        a: "Yes, students receive a course completion certificate from techcadd after successfully finishing the Machine Learning Training program.",
       },
     ],
 
@@ -8343,18 +8343,18 @@ const machineLearning: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Enroll in Techcadd's machine learning training — Amritsar",
+      eyebrow: "Enroll in techcadd's machine learning training — Amritsar",
       heading: "Start Your Journey Into",
       accent: "AI & Machine Learning Today",
-      body: "Turn your interest in technology into a real, in-demand career skill. Techcadd's Machine Learning Training Course in Amritsar gives you hands-on, project-based learning guided by experienced trainers — with the local support and mentorship you won't get from an online-only course. Seats fill up quickly each batch — reserve yours today and take the first step toward a future-proof career in AI & ML.",
+      body: "Turn your interest in technology into a real, in-demand career skill. techcadd's Machine Learning Training Course in Amritsar gives you hands-on, project-based learning guided by experienced trainers — with the local support and mentorship you won't get from an online-only course. Seats fill up quickly each batch — reserve yours today and take the first step toward a future-proof career in AI & ML.",
       /* The brief's "Course Details" table. Its duration row is a placeholder
          to be filled in, so the course's own FAQ answer stands in until the
          centre confirms the figure. */
       facts: [
         "Course Name: Machine Learning Training Course",
         "Duration: Varies by track (foundation, advanced or specialized) — ask the Amritsar centre for current batch options",
-        "Mode: Classroom Training (Offline) at Techcadd Amritsar Center",
-        "Location: Techcadd, Amritsar",
+        "Mode: Classroom Training (Offline) at techcadd Amritsar Center",
+        "Location: techcadd, Amritsar",
         "Eligibility: 12th Pass / Graduates / Working Professionals",
         "Certification: Course Completion Certificate provided",
       ],
@@ -8391,9 +8391,9 @@ const machineLearning: CourseOverride = {
     /* Built from the brief's Stage 8 keyword and GEO strategy report: the
        primary, high-intent local, hyperlocal, audience and AEO clusters. */
     seo: {
-      title: "Machine Learning Course in Amritsar | Techcadd",
+      title: "Machine Learning Course in Amritsar | techcadd",
       description:
-        "Machine Learning Training Course in Amritsar at Techcadd — Python for ML, statistics, supervised and unsupervised learning, deep learning basics, deployment and live projects.",
+        "Machine Learning Training Course in Amritsar at techcadd — Python for ML, statistics, supervised and unsupervised learning, deep learning basics, deployment and live projects.",
       keywords: [
         "Machine Learning course Amritsar",
         "Machine Learning training Amritsar",
@@ -8407,7 +8407,7 @@ const machineLearning: CourseOverride = {
         "Machine Learning course near GNDU Amritsar",
         "Machine Learning training near Mall Road Amritsar",
         "Machine Learning institute near Lawrence Road Amritsar",
-        "Techcadd Machine Learning course Amritsar",
+        "techcadd Machine Learning course Amritsar",
         "Machine Learning course for beginners Amritsar",
         "Machine Learning course after 12th Amritsar",
         "Machine Learning course for B.Tech students Amritsar",
@@ -8444,7 +8444,7 @@ const machineLearning: CourseOverride = {
 const deepLearning: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Deep Learning Training in
          Amritsar" — rather than the catalogue phrasing. */
       headline: "Deep Learning Training in",
@@ -8452,14 +8452,14 @@ const deepLearning: CourseOverride = {
       tagline:
         "Hands-on expertise in neural networks, computer vision, NLP and real-world AI model deployment — built on Python, TensorFlow, PyTorch and Keras.",
       chips: ["Weekday & weekend batches", "Classroom / hybrid", "No prior coding needed"],
-      image: "/images/courses/deep-learning.png",
+      image: "/images/courses/deep-learning.webp",
     },
 
     overview: {
       heading: "Deep Learning Training in Amritsar – Overview",
       paragraphs: [
-        "Looking to build a career in Artificial Intelligence? The Deep Learning Training in Amritsar at Techcadd is designed for students, graduates, and working professionals who want hands-on expertise in neural networks, computer vision, NLP, and real-world AI model deployment. As one of the most sought-after deep learning courses in Amritsar, this program blends strong theoretical foundations with practical, project-based learning using Python, TensorFlow, PyTorch, and Keras.",
-        "Whether you're a fresher exploring AI training in Amritsar or a professional upskilling into machine learning and deep learning roles, Techcadd's curriculum is built to match current industry demand. Students learn to build and train neural networks, work with real datasets, and create deployable AI models — skills directly relevant to roles like AI Engineer, Deep Learning Engineer, and Data Scientist.",
+        "Looking to build a career in Artificial Intelligence? The Deep Learning Training in Amritsar at techcadd is designed for students, graduates, and working professionals who want hands-on expertise in neural networks, computer vision, NLP, and real-world AI model deployment. As one of the most sought-after deep learning courses in Amritsar, this program blends strong theoretical foundations with practical, project-based learning using Python, TensorFlow, PyTorch, and Keras.",
+        "Whether you're a fresher exploring AI training in Amritsar or a professional upskilling into machine learning and deep learning roles, techcadd's curriculum is built to match current industry demand. Students learn to build and train neural networks, work with real datasets, and create deployable AI models — skills directly relevant to roles like AI Engineer, Deep Learning Engineer, and Data Scientist.",
         "Backed by expert trainers, live projects, and placement assistance, this deep learning institute in Amritsar helps learners go from fundamentals to job-readiness with confidence and clarity.",
       ],
       /* The facts the brief's GEO note asks to keep specific and extractable. */
@@ -8472,13 +8472,13 @@ const deepLearning: CourseOverride = {
     },
 
     curriculumNote:
-      "The Deep Learning Training in Amritsar at Techcadd is structured to take learners from foundational concepts to advanced, job-ready AI skills. Here's a detailed breakdown of what the curriculum covers and the tools students will master along the way.",
+      "The Deep Learning Training in Amritsar at techcadd is structured to take learners from foundational concepts to advanced, job-ready AI skills. Here's a detailed breakdown of what the curriculum covers and the tools students will master along the way.",
 
     /* The seven starting points the brief names, closing on its own summary. */
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "Deep Learning is no longer a niche skill reserved for research scientists — it's now one of the most in-demand capabilities across IT, product, and analytics roles. Techcadd's Deep Learning Training in Amritsar is designed to be accessible to a wide range of learners, as long as they bring curiosity, basic logical thinking, and a willingness to work with code and data.",
+        "Deep Learning is no longer a niche skill reserved for research scientists — it's now one of the most in-demand capabilities across IT, product, and analytics roles. techcadd's Deep Learning Training in Amritsar is designed to be accessible to a wide range of learners, as long as they bring curiosity, basic logical thinking, and a willingness to work with code and data.",
       criteria: [
         {
           label: "12th Pass Students (Science/Commerce Background)",
@@ -8513,7 +8513,7 @@ const deepLearning: CourseOverride = {
         {
           label: "Anyone Transitioning Careers into Tech",
           detail:
-            "Career changers from non-tech backgrounds — teachers, commerce professionals, even non-CS engineers — are increasingly entering AI through structured, beginner-friendly programs like this one. Techcadd's step-by-step approach ensures that a lack of prior coding experience isn't a barrier to entry.",
+            "Career changers from non-tech backgrounds — teachers, commerce professionals, even non-CS engineers — are increasingly entering AI through structured, beginner-friendly programs like this one. techcadd's step-by-step approach ensures that a lack of prior coding experience isn't a barrier to entry.",
         },
         {
           label: "In Short",
@@ -8532,7 +8532,7 @@ const deepLearning: CourseOverride = {
       reasons: [
         {
           title: "Industry-Aligned, Practical Curriculum",
-          body: "This isn't a theory-heavy course that stops at PowerPoint slides. The Deep Learning Training in Amritsar at Techcadd is built around real industry workflows — from data preprocessing and model building to evaluation and deployment. Learners work with actual frameworks like TensorFlow, PyTorch, and Keras, the same tools used by AI teams in the industry today, so what's learned in class translates directly into job-ready skills.",
+          body: "This isn't a theory-heavy course that stops at PowerPoint slides. The Deep Learning Training in Amritsar at techcadd is built around real industry workflows — from data preprocessing and model building to evaluation and deployment. Learners work with actual frameworks like TensorFlow, PyTorch, and Keras, the same tools used by AI teams in the industry today, so what's learned in class translates directly into job-ready skills.",
         },
         {
           title: "Strong Foundation Before Advanced Concepts",
@@ -8567,41 +8567,41 @@ const deepLearning: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for Deep Learning Training in Amritsar?",
-      body: "When it comes to choosing where to learn Deep Learning in Amritsar, the training institute matters just as much as the curriculum. Here's why Techcadd stands out as a trusted choice for AI education in the region.",
+      body: "When it comes to choosing where to learn Deep Learning in Amritsar, the training institute matters just as much as the curriculum. Here's why techcadd stands out as a trusted choice for AI education in the region.",
       reasons: [
         {
           title: "Proven Track Record in Tech Training",
-          body: "Techcadd has built a strong reputation across Punjab for delivering practical, job-oriented training in high-demand tech domains — from web development and programming to data science and now deep learning. This experience in running structured, outcome-driven tech courses translates directly into how the Deep Learning program is designed and delivered.",
+          body: "techcadd has built a strong reputation across Punjab for delivering practical, job-oriented training in high-demand tech domains — from web development and programming to data science and now deep learning. This experience in running structured, outcome-driven tech courses translates directly into how the Deep Learning program is designed and delivered.",
         },
         {
           title: "Experienced, Industry-Aware Trainers",
-          body: "Learning deep learning isn't just about following a syllabus — it requires trainers who understand how concepts like neural networks, backpropagation, and model optimization apply in real-world scenarios. Techcadd's trainers bring hands-on project experience to the classroom, helping students connect theory with practical application rather than just memorizing formulas.",
+          body: "Learning deep learning isn't just about following a syllabus — it requires trainers who understand how concepts like neural networks, backpropagation, and model optimization apply in real-world scenarios. techcadd's trainers bring hands-on project experience to the classroom, helping students connect theory with practical application rather than just memorizing formulas.",
         },
         {
           title: "Real Projects, Real Portfolio",
-          body: "Techcadd emphasizes project-based learning over passive lectures. Students in the deep learning course in Amritsar build actual models — image classifiers, NLP-based applications, recommendation systems — that become portfolio pieces. This project-first approach is what helps learners stand out when applying for AI Engineer, ML Engineer, or Data Scientist roles.",
+          body: "techcadd emphasizes project-based learning over passive lectures. Students in the deep learning course in Amritsar build actual models — image classifiers, NLP-based applications, recommendation systems — that become portfolio pieces. This project-first approach is what helps learners stand out when applying for AI Engineer, ML Engineer, or Data Scientist roles.",
         },
         {
           title: "Structured Learning Path for All Levels",
-          body: "Whether a student is starting from zero or already has some Python or ML background, Techcadd's curriculum is designed with a clear progression — from foundational Python and statistics, through core machine learning, into advanced deep learning architectures like CNNs, RNNs, and Transformers. This structured path avoids the common problem of learners feeling lost or overwhelmed.",
+          body: "Whether a student is starting from zero or already has some Python or ML background, techcadd's curriculum is designed with a clear progression — from foundational Python and statistics, through core machine learning, into advanced deep learning architectures like CNNs, RNNs, and Transformers. This structured path avoids the common problem of learners feeling lost or overwhelmed.",
         },
         {
           title: "Career Support Beyond the Classroom",
-          body: "Techcadd doesn't stop at teaching technical skills. The program includes resume building, interview preparation, and guidance on how to present AI/ML projects effectively to recruiters — support that's especially valuable for students and job seekers targeting competitive AI roles in today's market.",
+          body: "techcadd doesn't stop at teaching technical skills. The program includes resume building, interview preparation, and guidance on how to present AI/ML projects effectively to recruiters — support that's especially valuable for students and job seekers targeting competitive AI roles in today's market.",
         },
         {
           title: "Flexible, Student-Friendly Batches",
-          body: "Understanding that learners come from different schedules — full-time students, working professionals, and entrepreneurs — Techcadd offers flexible weekday and weekend batch options for its AI training in Amritsar, making it easier for a wider range of people to commit to the program without disrupting their existing routine.",
+          body: "Understanding that learners come from different schedules — full-time students, working professionals, and entrepreneurs — techcadd offers flexible weekday and weekend batch options for its AI training in Amritsar, making it easier for a wider range of people to commit to the program without disrupting their existing routine.",
         },
         {
           title: "Local Presence with Personal Attention",
-          body: "Being based in Amritsar means Techcadd offers something online-only platforms can't: face-to-face doubt resolution, a local peer learning environment, and a training center that understands the specific career landscape and opportunities available to students in the region.",
+          body: "Being based in Amritsar means techcadd offers something online-only platforms can't: face-to-face doubt resolution, a local peer learning environment, and a training center that understands the specific career landscape and opportunities available to students in the region.",
         },
         {
           title: "Continuously Updated Curriculum",
-          body: "AI and deep learning move fast — new frameworks, techniques, and best practices emerge constantly. Techcadd stays aligned with these shifts, updating course content to reflect current industry tools and practices like TensorFlow, PyTorch, and Keras, so learners aren't studying outdated methods.",
+          body: "AI and deep learning move fast — new frameworks, techniques, and best practices emerge constantly. techcadd stays aligned with these shifts, updating course content to reflect current industry tools and practices like TensorFlow, PyTorch, and Keras, so learners aren't studying outdated methods.",
         },
         {
           title: "Community and Peer Learning",
@@ -8609,11 +8609,11 @@ const deepLearning: CourseOverride = {
         },
         {
           title: "Trust Built Over Years of Student Success",
-          body: "Ultimately, Techcadd's reputation is built on the success stories of the students who've gone through its programs — a track record that gives new learners confidence they're choosing an institute genuinely invested in their outcomes, not just enrollment numbers.",
+          body: "Ultimately, techcadd's reputation is built on the success stories of the students who've gone through its programs — a track record that gives new learners confidence they're choosing an institute genuinely invested in their outcomes, not just enrollment numbers.",
         },
         {
           title: "A Training Partner, Not Just a Syllabus",
-          body: "Choosing Techcadd for deep learning training in Amritsar means choosing a training partner focused on turning technical curiosity into a real, career-ready skill set.",
+          body: "Choosing techcadd for deep learning training in Amritsar means choosing a training partner focused on turning technical curiosity into a real, career-ready skill set.",
         },
       ],
     },
@@ -8639,7 +8639,7 @@ const deepLearning: CourseOverride = {
           rating: 5,
           meta: "Deep Learning Training",
           quote:
-            "I joined Techcadd's deep learning course in Amritsar right after finishing my B.Tech, and honestly it cleared so many concepts I struggled with online. The trainers actually explain the math behind neural networks instead of just showing code. Built my first CNN project here!",
+            "I joined techcadd's deep learning course in Amritsar right after finishing my B.Tech, and honestly it cleared so many concepts I struggled with online. The trainers actually explain the math behind neural networks instead of just showing code. Built my first CNN project here!",
         },
         {
           name: "Simran Kaur",
@@ -8666,7 +8666,7 @@ const deepLearning: CourseOverride = {
           rating: 5,
           meta: "Deep Learning Training",
           quote:
-            "I was working as a data analyst and wanted to move into deep learning. The weekend batches at Techcadd made it possible to learn without leaving my job. Trainers were patient with all my doubts.",
+            "I was working as a data analyst and wanted to move into deep learning. The weekend batches at techcadd made it possible to learn without leaving my job. Trainers were patient with all my doubts.",
         },
         {
           name: "Rohit Sharma",
@@ -8702,7 +8702,7 @@ const deepLearning: CourseOverride = {
           rating: 5,
           meta: "Deep Learning Training",
           quote:
-            "I came from a BBA background with no coding experience, and honestly I was scared I wouldn't keep up. But Techcadd's trainers made Python and deep learning approachable. Built an image classifier as my final project — never thought I'd do that!",
+            "I came from a BBA background with no coding experience, and honestly I was scared I wouldn't keep up. But techcadd's trainers made Python and deep learning approachable. Built an image classifier as my final project — never thought I'd do that!",
         },
         {
           name: "Karan Chadha",
@@ -8729,7 +8729,7 @@ const deepLearning: CourseOverride = {
           rating: 5,
           meta: "Deep Learning Training",
           quote:
-            "Techcadd's deep learning institute in Amritsar gave me exactly what I needed — practical project experience. My chatbot project from class is now part of my portfolio, and it's helped a lot in interviews.",
+            "techcadd's deep learning institute in Amritsar gave me exactly what I needed — practical project experience. My chatbot project from class is now part of my portfolio, and it's helped a lot in interviews.",
         },
       ],
     },
@@ -8739,10 +8739,10 @@ const deepLearning: CourseOverride = {
     faqs: [
       {
         q: "What is the best deep learning course in Amritsar?",
-        a: "Techcadd's Deep Learning Training in Amritsar is a project-based, industry-aligned program covering Python, neural networks, CNNs, RNNs, NLP, and Transformer models — designed to take learners from fundamentals to job-ready skills through hands-on projects and expert mentorship.",
+        a: "techcadd's Deep Learning Training in Amritsar is a project-based, industry-aligned program covering Python, neural networks, CNNs, RNNs, NLP, and Transformer models — designed to take learners from fundamentals to job-ready skills through hands-on projects and expert mentorship.",
       },
       {
-        q: "Who can join the deep learning course at Techcadd?",
+        q: "Who can join the deep learning course at techcadd?",
         a: "The course is open to 12th pass students, graduates (technical or non-technical), working IT professionals, data science enthusiasts, job seekers, and entrepreneurs. No prior AI experience is required — the curriculum starts with Python and math foundations before progressing to advanced topics.",
       },
       {
@@ -8751,7 +8751,7 @@ const deepLearning: CourseOverride = {
       },
       {
         q: "What is the duration of the deep learning training in Amritsar?",
-        a: "Course duration varies based on the track chosen (foundation, advanced, or specialization level). Techcadd offers flexible weekday and weekend batch options to fit different schedules — contact the institute directly for exact duration and batch details.",
+        a: "Course duration varies based on the track chosen (foundation, advanced, or specialization level). techcadd offers flexible weekday and weekend batch options to fit different schedules — contact the institute directly for exact duration and batch details.",
       },
       {
         q: "What tools and frameworks will I learn in this course?",
@@ -8763,27 +8763,27 @@ const deepLearning: CourseOverride = {
       },
       {
         q: "Is this course suitable for working professionals?",
-        a: "Yes. Techcadd offers flexible weekend and evening batch timings specifically designed for working professionals who want to upskill into AI and deep learning roles without leaving their current job.",
+        a: "Yes. techcadd offers flexible weekend and evening batch timings specifically designed for working professionals who want to upskill into AI and deep learning roles without leaving their current job.",
       },
       {
         q: "What career opportunities are available after this course?",
         a: "Graduates of this program can pursue roles like AI Engineer, Machine Learning Engineer, Deep Learning Engineer, Data Scientist, and NLP Engineer — roles that are in growing demand across IT, healthcare, finance, and e-commerce sectors.",
       },
       {
-        q: "Does Techcadd provide placement assistance after the deep learning course?",
-        a: "Yes. Along with technical training, Techcadd supports students with resume building, interview preparation, and guidance on presenting AI/ML projects effectively to recruiters.",
+        q: "Does techcadd provide placement assistance after the deep learning course?",
+        a: "Yes. Along with technical training, techcadd supports students with resume building, interview preparation, and guidance on presenting AI/ML projects effectively to recruiters.",
       },
       {
         q: "How is this deep learning course different from free online courses?",
-        a: "Unlike self-paced online courses, Techcadd offers structured, in-person mentorship, real-time doubt resolution, hands-on project guidance, and a curriculum specifically built around current industry hiring requirements — something free YouTube tutorials typically can't replicate.",
+        a: "Unlike self-paced online courses, techcadd offers structured, in-person mentorship, real-time doubt resolution, hands-on project guidance, and a curriculum specifically built around current industry hiring requirements — something free YouTube tutorials typically can't replicate.",
       },
       {
         q: "Is math knowledge required before starting this course?",
         a: "Basic math awareness helps, but it's not mandatory beforehand. The course includes a dedicated module covering the linear algebra, statistics, and calculus concepts needed to understand how deep learning models work.",
       },
       {
-        q: "Where is Techcadd's deep learning training center located in Amritsar?",
-        a: "Techcadd's Amritsar training center offers in-person, hands-on deep learning classes. Contact the institute directly through the enquiry form or call for the exact address and directions.",
+        q: "Where is techcadd's deep learning training center located in Amritsar?",
+        a: "techcadd's Amritsar training center offers in-person, hands-on deep learning classes. Contact the institute directly through the enquiry form or call for the exact address and directions.",
       },
     ],
 
@@ -8792,7 +8792,7 @@ const deepLearning: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Start your AI career with Techcadd's deep learning training in Amritsar",
+      eyebrow: "Start your AI career with techcadd's deep learning training in Amritsar",
       heading: "Turn Your Curiosity for AI Into a",
       accent: "Career-Ready Skill Set",
       body: "Join Amritsar's hands-on Deep Learning program and build real neural network projects — guided by expert trainers, designed for job-readiness from day one.",
@@ -8801,7 +8801,7 @@ const deepLearning: CourseOverride = {
         "Course Name: Deep Learning Training",
         "Duration: Flexible (Foundation to Advanced tracks) — ask us for exact timelines",
         "Mode: Classroom / Hybrid",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Batch Options: Weekday & Weekend",
       ],
       /* The three assurances the brief closes its enquiry section with, plus its
@@ -8833,15 +8833,15 @@ const deepLearning: CourseOverride = {
       heading: "Our Counsellor Will Call You Within 24 Hours",
       body: "Not ready to fill a form? No problem — just leave your number, and our counsellor will call you within 24 hours to answer all your questions about the course, fees, and career outcomes.",
       action: "Request a Callback",
-      note: "Techcadd Training Centre, Amritsar — walk-ins welcome for a free demo session.",
+      note: "techcadd Training Centre, Amritsar — walk-ins welcome for a free demo session.",
     },
 
     /* Title, description and the keyword clusters from the brief's keyword and
        GEO strategy report. */
     seo: {
-      title: "Deep Learning Training in Amritsar | Techcadd – Learn AI & Neural Networks",
+      title: "Deep Learning Training in Amritsar | techcadd – Learn AI & Neural Networks",
       description:
-        "Deep Learning Training in Amritsar at Techcadd — neural networks, CNNs, RNNs, NLP and Transformers with TensorFlow, PyTorch and Keras. Hands-on projects. Enquire now.",
+        "Deep Learning Training in Amritsar at techcadd — neural networks, CNNs, RNNs, NLP and Transformers with TensorFlow, PyTorch and Keras. Hands-on projects. Enquire now.",
       keywords: [
         "deep learning course in Amritsar",
         "deep learning training in Amritsar",
@@ -8856,8 +8856,8 @@ const deepLearning: CourseOverride = {
         "deep learning course with certificate Amritsar",
         "deep learning course for beginners Amritsar",
         "deep learning training institute near me Amritsar",
-        "Techcadd deep learning course",
-        "Techcadd Amritsar AI training",
+        "techcadd deep learning course",
+        "techcadd Amritsar AI training",
         "best institute to learn deep learning in Amritsar",
         "how to become an AI engineer in Amritsar",
         "deep learning course for job in Amritsar",
@@ -8889,22 +8889,22 @@ const deepLearning: CourseOverride = {
 const artificialIntelligence: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for. */
       headline: "Artificial Intelligence Training Course in",
       accent: "Amritsar",
       tagline:
         "AI fundamentals, machine learning concepts, generative AI, intelligent automation, data-driven decision-making and real-world AI applications — taught practically.",
       chips: ["Regular / fast-track batches", "Classroom & online", "No prior AI experience needed"],
-      image: "/images/courses/artificial-intelligence.png",
+      image: "/images/courses/artificial-intelligence.webp",
     },
 
     overview: {
       heading: "Artificial Intelligence Training in Amritsar – Overview",
       paragraphs: [
-        "Looking for the best Artificial Intelligence Training Course in Amritsar? Techcadd offers a career-focused Artificial Intelligence course designed for students, graduates, professionals, and aspiring AI enthusiasts across Amritsar — including learners from GNDU, Khalsa College, DAV College, and other nearby institutes.",
+        "Looking for the best Artificial Intelligence Training Course in Amritsar? techcadd offers a career-focused Artificial Intelligence course designed for students, graduates, professionals, and aspiring AI enthusiasts across Amritsar — including learners from GNDU, Khalsa College, DAV College, and other nearby institutes.",
         "This Artificial Intelligence course in Amritsar introduces students to the fundamentals of AI, machine learning concepts, generative AI, intelligent automation, data-driven decision-making, and real-world AI applications. Whether you're a complete beginner or someone who wants to build modern technology skills, this course is structured to develop practical and industry-relevant AI knowledge.",
-        "At Techcadd, training goes beyond theory. Students work on practical activities, AI-based projects, real-world use cases, doubt-clearing sessions, and career guidance to help them understand how Artificial Intelligence is being used across modern industries.",
+        "At techcadd, training goes beyond theory. Students work on practical activities, AI-based projects, real-world use cases, doubt-clearing sessions, and career guidance to help them understand how Artificial Intelligence is being used across modern industries.",
         "If you're searching for a trusted Artificial Intelligence training institute in Amritsar that combines practical learning with career support, this course is designed for you.",
       ],
       /* The citable facts the brief's GEO note asks to state plainly. */
@@ -8967,7 +8967,7 @@ const artificialIntelligence: CourseOverride = {
     whyChoose: {
       heading: "Why Choose This",
       accent: "Artificial Intelligence Training Program?",
-      body: "With so many institutes offering AI-related courses in Amritsar, it's important to understand what makes a program genuinely useful. Techcadd's Artificial Intelligence Training program focuses on practical understanding, real-world applications, and career-oriented learning rather than theory alone.",
+      body: "With so many institutes offering AI-related courses in Amritsar, it's important to understand what makes a program genuinely useful. techcadd's Artificial Intelligence Training program focuses on practical understanding, real-world applications, and career-oriented learning rather than theory alone.",
       reasons: [
         {
           title: "Practical, Project-Based Learning",
@@ -9002,16 +9002,16 @@ const artificialIntelligence: CourseOverride = {
 
     whyChooseAlt: {
       heading: "Why Learn Artificial Intelligence",
-      accent: "at Techcadd, Amritsar?",
+      accent: "at techcadd, Amritsar?",
       body: "Choosing the right training institute matters when learning a rapidly developing field such as Artificial Intelligence.",
       reasons: [
         {
           title: "Experienced, Industry-Aware Trainers",
-          body: "Techcadd's trainers focus on explaining Artificial Intelligence concepts through practical examples and real-world applications, helping students understand not only what AI is but also how it can be used.",
+          body: "techcadd's trainers focus on explaining Artificial Intelligence concepts through practical examples and real-world applications, helping students understand not only what AI is but also how it can be used.",
         },
         {
           title: "Training for Students in Amritsar",
-          body: "Techcadd provides technology-focused training for students, graduates, and professionals from different educational backgrounds across Amritsar.",
+          body: "techcadd provides technology-focused training for students, graduates, and professionals from different educational backgrounds across Amritsar.",
         },
         {
           title: "Hands-On, Project-Driven Teaching",
@@ -9035,7 +9035,7 @@ const artificialIntelligence: CourseOverride = {
         },
         {
           title: "Local, Accessible, and Student-Focused",
-          body: "Being located in Amritsar gives Techcadd a practical connection with the local student community and learners from nearby areas who want to develop modern technology skills.",
+          body: "Being located in Amritsar gives techcadd a practical connection with the local student community and learners from nearby areas who want to develop modern technology skills.",
         },
       ],
     },
@@ -9160,7 +9160,7 @@ const artificialIntelligence: CourseOverride = {
        AEO note asks. */
     faqs: [
       {
-        q: "Is prior Artificial Intelligence experience required to join the course at Techcadd, Amritsar?",
+        q: "Is prior Artificial Intelligence experience required to join the course at techcadd, Amritsar?",
         a: "No. The Artificial Intelligence course is designed to introduce beginners to AI fundamentals and gradually move toward practical applications. Students can start with basic concepts before exploring areas such as Generative AI, machine learning concepts, automation, and real-world AI use cases.",
       },
       {
@@ -9169,10 +9169,10 @@ const artificialIntelligence: CourseOverride = {
       },
       {
         q: "What is the duration of the Artificial Intelligence Training course in Amritsar?",
-        a: "The exact duration can depend on the selected batch and course structure. Regular and fast-track learning options may be available. Students should confirm the current duration with the Techcadd Amritsar centre before enrollment.",
+        a: "The exact duration can depend on the selected batch and course structure. Regular and fast-track learning options may be available. Students should confirm the current duration with the techcadd Amritsar centre before enrollment.",
       },
       {
-        q: "Does Techcadd offer online and offline Artificial Intelligence classes in Amritsar?",
+        q: "Does techcadd offer online and offline Artificial Intelligence classes in Amritsar?",
         a: "Flexible learning options are available, including classroom training at the Amritsar centre and online sessions. Students should confirm the currently available AI batches directly with the centre.",
       },
       {
@@ -9193,7 +9193,7 @@ const artificialIntelligence: CourseOverride = {
       },
       {
         q: "Do I need a laptop for Artificial Intelligence classes?",
-        a: "Having access to a laptop is recommended for practicing AI tools and completing practical activities. Students should confirm laboratory or device availability with the Techcadd Amritsar centre.",
+        a: "Having access to a laptop is recommended for practicing AI tools and completing practical activities. Students should confirm laboratory or device availability with the techcadd Amritsar centre.",
       },
       {
         q: "How is this course different from free online AI tutorials?",
@@ -9204,8 +9204,8 @@ const artificialIntelligence: CourseOverride = {
         a: "Yes. Artificial Intelligence is used across many industries, so professionals from different backgrounds can explore AI to develop modern technology skills and identify suitable areas for further specialization.",
       },
       {
-        q: "Where is Techcadd's Artificial Intelligence training centre located in Amritsar?",
-        a: "Techcadd's Artificial Intelligence training is positioned for learners in Amritsar and nearby areas such as Tarn Taran, Batala, and Ajnala. The exact centre address and directions should be confirmed directly with Techcadd.",
+        q: "Where is techcadd's Artificial Intelligence training centre located in Amritsar?",
+        a: "techcadd's Artificial Intelligence training is positioned for learners in Amritsar and nearby areas such as Tarn Taran, Batala, and Ajnala. The exact centre address and directions should be confirmed directly with techcadd.",
       },
     ],
 
@@ -9215,12 +9215,12 @@ const artificialIntelligence: CourseOverride = {
       eyebrow: "Start your Artificial Intelligence career journey — right here in Amritsar",
       heading: "Stop Relying Only on Scattered Free Tutorials.",
       accent: "Learn AI Properly.",
-      body: "Learn Artificial Intelligence through a structured approach with practical activities, mentor guidance, projects, and career-focused learning at Techcadd, Amritsar.",
+      body: "Learn Artificial Intelligence through a structured approach with practical activities, mentor guidance, projects, and career-focused learning at techcadd, Amritsar.",
       facts: [
         "Course: Artificial Intelligence Training Course",
         "Duration: Flexible — Regular / Fast-Track options",
         "Mode: Classroom — Amritsar Centre & Online",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
       ],
       assurances: [
         "No spam calls",
@@ -9229,7 +9229,7 @@ const artificialIntelligence: CourseOverride = {
       ],
       formTitle: "Enquire Now",
       formNote:
-        "Not ready to fill a form yet? No problem — leave your number and a Techcadd counsellor can contact you to answer your questions.",
+        "Not ready to fill a form yet? No problem — leave your number and a techcadd counsellor can contact you to answer your questions.",
       submitLabel: "Book My Free Counselling Call",
       placeholders: {
         name: "Enter your name",
@@ -9246,13 +9246,13 @@ const artificialIntelligence: CourseOverride = {
     demo: {
       eyebrow: "Prefer to talk first?",
       heading: "Request a Callback",
-      body: "Not ready to fill a form yet? No problem — leave your number and a Techcadd counsellor can contact you to answer your questions.",
+      body: "Not ready to fill a form yet? No problem — leave your number and a techcadd counsellor can contact you to answer your questions.",
       action: "Request a Callback",
       note: "No spam calls · Your details stay private · Talk to a real trainer, not a bot.",
     },
 
     seo: {
-      title: "Artificial Intelligence Training Course in Amritsar | Techcadd",
+      title: "Artificial Intelligence Training Course in Amritsar | techcadd",
       description:
         "Learn Artificial Intelligence in Amritsar with practical training, Generative AI, real-world projects, flexible batches, and career-focused guidance.",
       keywords: [
@@ -9305,27 +9305,27 @@ const artificialIntelligence: CourseOverride = {
 const cybersecurity: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Cyber & Cloud · TechCadd Amritsar",
+      eyebrow: "Cyber & Cloud · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Cyber Security Training
-         in Amritsar — Techcadd". */
+         in Amritsar — techcadd". */
       headline: "Cyber Security Training in",
       accent: "Amritsar",
       tagline:
         "Practical, industry-relevant skills in ethical hacking, network security, penetration testing and digital forensics — taught in live labs and simulated attack-defense scenarios.",
       chips: ["Foundation & advanced tracks", "Offline, instructor-led labs", "No coding background needed"],
-      image: "/images/courses/cybersecurity.png",
+      image: "/images/courses/cybersecurity.webp",
     },
 
     overview: {
-      heading: "Cyber Security Training in Amritsar — Techcadd",
+      heading: "Cyber Security Training in Amritsar — techcadd",
       paragraphs: [
-        "Looking to build a future-proof career in one of the fastest-growing tech fields? Techcadd's Cyber Security Training in Amritsar is designed for students, graduates, and IT professionals who want practical, industry-relevant skills in ethical hacking, network security, penetration testing, and digital forensics.",
-        "As businesses across Amritsar and Punjab move online, the demand for skilled cyber security professionals is rising sharply — from banks and IT firms to government agencies and startups. Techcadd's course bridges the gap between college theory and real-world security operations, giving you hands-on exposure to tools and techniques used by working security analysts.",
-        "At Techcadd's Amritsar centre, you'll learn under experienced trainers who bring real industry case studies into the classroom, work on live labs and simulated attack-defense scenarios, and build a portfolio that stands out to recruiters. Whether you're a fresher exploring IT careers or a professional upskilling into security, this program is structured to take you from fundamentals to job-ready expertise.",
+        "Looking to build a future-proof career in one of the fastest-growing tech fields? techcadd's Cyber Security Training in Amritsar is designed for students, graduates, and IT professionals who want practical, industry-relevant skills in ethical hacking, network security, penetration testing, and digital forensics.",
+        "As businesses across Amritsar and Punjab move online, the demand for skilled cyber security professionals is rising sharply — from banks and IT firms to government agencies and startups. techcadd's course bridges the gap between college theory and real-world security operations, giving you hands-on exposure to tools and techniques used by working security analysts.",
+        "At techcadd's Amritsar centre, you'll learn under experienced trainers who bring real industry case studies into the classroom, work on live labs and simulated attack-defense scenarios, and build a portfolio that stands out to recruiters. Whether you're a fresher exploring IT careers or a professional upskilling into security, this program is structured to take you from fundamentals to job-ready expertise.",
       ],
       /* The specific, extractable facts the brief's GEO note asks for. */
       checks: [
-        "Offline, instructor-led training at the Techcadd Amritsar centre",
+        "Offline, instructor-led training at the techcadd Amritsar centre",
         "Foundation and advanced tracks with flexible batch timings",
         "Open to 12th pass, graduates, IT professionals and career switchers",
         "Hands-on labs in legal, controlled environments — plus a course certificate",
@@ -9333,23 +9333,23 @@ const cybersecurity: CourseOverride = {
     },
 
     curriculumNote:
-      "Techcadd's Cyber Security Training is built around a progressive curriculum that takes you from foundational networking concepts to advanced offensive and defensive security skills. Here's a detailed breakdown of what the program covers.",
+      "techcadd's Cyber Security Training is built around a progressive curriculum that takes you from foundational networking concepts to advanced offensive and defensive security skills. Here's a detailed breakdown of what the program covers.",
 
     /* The seven starting points the brief names, in its order. */
     eligibility: {
       heading: "Who Can Do This Cyber Security Course?",
       intro:
-        "Cyber Security is no longer a niche specialization — it's one of the most in-demand skill sets across every industry that touches the internet, which is now virtually every industry. Techcadd's Cyber Security Training in Amritsar is built to be accessible to a wide range of learners, whether you're just starting out or looking to pivot your career into tech's fastest-growing domain.",
+        "Cyber Security is no longer a niche specialization — it's one of the most in-demand skill sets across every industry that touches the internet, which is now virtually every industry. techcadd's Cyber Security Training in Amritsar is built to be accessible to a wide range of learners, whether you're just starting out or looking to pivot your career into tech's fastest-growing domain.",
       criteria: [
         {
           label: "12th Pass Students (Science / Commerce / Arts)",
           detail:
-            "You don't need a technical background to begin. If you've completed your 12th grade and have a genuine interest in computers, the internet, and how systems work, this course gives you a structured path into cyber security. Basic computer literacy is enough to get started — Techcadd's trainers build your fundamentals from the ground up before moving into advanced concepts like network security and ethical hacking.",
+            "You don't need a technical background to begin. If you've completed your 12th grade and have a genuine interest in computers, the internet, and how systems work, this course gives you a structured path into cyber security. Basic computer literacy is enough to get started — techcadd's trainers build your fundamentals from the ground up before moving into advanced concepts like network security and ethical hacking.",
         },
         {
           label: "BCA / B.Tech / B.Sc (IT/CS) Graduates",
           detail:
-            "If you've studied computer applications, computer science, or information technology, you already have a head start. This course helps you translate your academic knowledge into practical, job-ready skills. Most college curriculums cover cyber security only theoretically — Techcadd fills that gap with hands-on labs, real vulnerability assessments, and tools used in actual security operations centers (SOCs).",
+            "If you've studied computer applications, computer science, or information technology, you already have a head start. This course helps you translate your academic knowledge into practical, job-ready skills. Most college curriculums cover cyber security only theoretically — techcadd fills that gap with hands-on labs, real vulnerability assessments, and tools used in actual security operations centers (SOCs).",
         },
         {
           label: "MCA and Other Postgraduate Students",
@@ -9384,11 +9384,11 @@ const cybersecurity: CourseOverride = {
     whyChoose: {
       heading: "Why This Program",
       accent: "for Cyber Security Training?",
-      body: "Choosing the right cyber security program isn't just about learning concepts — it's about building skills that translate directly into employability. Here's why Techcadd's Cyber Security Training stands out for students and professionals in Amritsar.",
+      body: "Choosing the right cyber security program isn't just about learning concepts — it's about building skills that translate directly into employability. Here's why techcadd's Cyber Security Training stands out for students and professionals in Amritsar.",
       reasons: [
         {
           title: "Practical, Lab-Based Learning — Not Just Theory",
-          body: "Cyber security can't be mastered by reading slides. Techcadd's curriculum is built around hands-on labs where you actively perform vulnerability scans, simulate network attacks in controlled environments, and practice defense techniques used by real SOC teams. You'll work with industry-standard tools rather than only studying them on paper, so what you learn maps directly to what employers expect you to already know.",
+          body: "Cyber security can't be mastered by reading slides. techcadd's curriculum is built around hands-on labs where you actively perform vulnerability scans, simulate network attacks in controlled environments, and practice defense techniques used by real SOC teams. You'll work with industry-standard tools rather than only studying them on paper, so what you learn maps directly to what employers expect you to already know.",
         },
         {
           title: "Structured Path from Fundamentals to Advanced Topics",
@@ -9396,7 +9396,7 @@ const cybersecurity: CourseOverride = {
         },
         {
           title: "Trainers with Real Industry Exposure",
-          body: "Learning from someone who has worked on actual security incidents is very different from learning from someone who has only studied the theory. Techcadd's trainers bring real-world case studies, current threat trends, and practical war stories into the classroom — helping you understand not just \"how\" a technique works, but \"why\" and \"when\" it's used in the field.",
+          body: "Learning from someone who has worked on actual security incidents is very different from learning from someone who has only studied the theory. techcadd's trainers bring real-world case studies, current threat trends, and practical war stories into the classroom — helping you understand not just \"how\" a technique works, but \"why\" and \"when\" it's used in the field.",
         },
         {
           title: "Amritsar-Based, Locally Accessible Training",
@@ -9404,7 +9404,7 @@ const cybersecurity: CourseOverride = {
         },
         {
           title: "Career Support and Placement Guidance",
-          body: "Technical skill alone doesn't guarantee a job — positioning matters too. Techcadd supports learners with resume building, interview preparation, and placement guidance tailored to cyber security roles, helping bridge the gap between \"trained\" and \"hired.\"",
+          body: "Technical skill alone doesn't guarantee a job — positioning matters too. techcadd supports learners with resume building, interview preparation, and placement guidance tailored to cyber security roles, helping bridge the gap between \"trained\" and \"hired.\"",
         },
         {
           title: "Future-Proof, High-Growth Career Field",
@@ -9416,52 +9416,52 @@ const cybersecurity: CourseOverride = {
         },
         {
           title: "A Real Career, Not Just Certificates",
-          body: "Together, these factors make Techcadd's Cyber Security Training a strong choice for anyone serious about building a real, sustainable career in security — not just collecting certificates.",
+          body: "Together, these factors make techcadd's Cyber Security Training a strong choice for anyone serious about building a real, sustainable career in security — not just collecting certificates.",
         },
       ],
     },
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for Cyber Security Training in Amritsar?",
-      body: "With so many institutes offering \"cyber security courses\" today, choosing where to train can feel overwhelming. Here's what genuinely sets Techcadd apart for students and professionals in Amritsar.",
+      body: "With so many institutes offering \"cyber security courses\" today, choosing where to train can feel overwhelming. Here's what genuinely sets techcadd apart for students and professionals in Amritsar.",
       reasons: [
         {
           title: "Industry-Aligned Curriculum, Updated Regularly",
-          body: "Cyber threats evolve constantly — a curriculum designed five years ago is already outdated. Techcadd's Cyber Security Training is regularly refreshed to reflect current attack techniques, tools, and industry practices, so you're learning what's relevant to today's threat landscape, not yesterday's.",
+          body: "Cyber threats evolve constantly — a curriculum designed five years ago is already outdated. techcadd's Cyber Security Training is regularly refreshed to reflect current attack techniques, tools, and industry practices, so you're learning what's relevant to today's threat landscape, not yesterday's.",
         },
         {
           title: "Hands-On Labs Over Passive Learning",
-          body: "Techcadd's approach centers on doing, not just watching. You'll get direct access to lab environments where you can practice reconnaissance, vulnerability scanning, exploitation techniques (in safe, controlled setups), and defensive countermeasures. This experiential approach builds muscle memory and confidence that theory alone cannot.",
+          body: "techcadd's approach centers on doing, not just watching. You'll get direct access to lab environments where you can practice reconnaissance, vulnerability scanning, exploitation techniques (in safe, controlled setups), and defensive countermeasures. This experiential approach builds muscle memory and confidence that theory alone cannot.",
         },
         {
           title: "Experienced, Industry-Connected Trainers",
-          body: "Learning security concepts from someone who has only studied them academically is fundamentally different from learning from a trainer who has handled real security assessments and incidents. Techcadd's trainers bring practical, field-tested knowledge into every session — helping you understand real-world context, not just textbook definitions.",
+          body: "Learning security concepts from someone who has only studied them academically is fundamentally different from learning from a trainer who has handled real security assessments and incidents. techcadd's trainers bring practical, field-tested knowledge into every session — helping you understand real-world context, not just textbook definitions.",
         },
         {
           title: "Small Batch Sizes for Personalized Attention",
-          body: "Cyber security is a hands-on, detail-heavy field where individual doubts need individual attention. Techcadd keeps batch sizes manageable so trainers can actually engage with each student's progress, rather than lecturing to a large, anonymous room.",
+          body: "Cyber security is a hands-on, detail-heavy field where individual doubts need individual attention. techcadd keeps batch sizes manageable so trainers can actually engage with each student's progress, rather than lecturing to a large, anonymous room.",
         },
         {
           title: "Local Presence, Trusted Reputation",
-          body: "Techcadd has built a long-standing presence across Punjab, training students across multiple in-demand tech domains over the years. For students in Amritsar, this means enrolling with an institute that has an established local track record — not an unfamiliar, fly-by-night training provider.",
+          body: "techcadd has built a long-standing presence across Punjab, training students across multiple in-demand tech domains over the years. For students in Amritsar, this means enrolling with an institute that has an established local track record — not an unfamiliar, fly-by-night training provider.",
         },
         {
           title: "Career-Focused Support Beyond the Classroom",
-          body: "Techcadd doesn't stop at teaching technical skills — the program includes guidance on resume building, interview preparation, and understanding how to position yourself for cyber security roles, whether you're targeting an entry-level SOC Analyst position or aiming for penetration testing work.",
+          body: "techcadd doesn't stop at teaching technical skills — the program includes guidance on resume building, interview preparation, and understanding how to position yourself for cyber security roles, whether you're targeting an entry-level SOC Analyst position or aiming for penetration testing work.",
         },
         {
           title: "Flexible Learning for Students and Working Professionals",
-          body: "Whether you're a full-time student or a working professional trying to upskill, Techcadd structures its schedule to accommodate different commitments, so you don't have to choose between your current responsibilities and building a new career.",
+          body: "Whether you're a full-time student or a working professional trying to upskill, techcadd structures its schedule to accommodate different commitments, so you don't have to choose between your current responsibilities and building a new career.",
         },
         {
           title: "A Genuine Learning Environment, Not Just a Certificate Mill",
-          body: "The goal at Techcadd isn't to hand out certificates — it's to ensure you actually understand the material well enough to apply it on the job. That focus on real competency is what makes graduates of the program stand out to employers.",
+          body: "The goal at techcadd isn't to hand out certificates — it's to ensure you actually understand the material well enough to apply it on the job. That focus on real competency is what makes graduates of the program stand out to employers.",
         },
         {
           title: "A Serious Career Investment",
-          body: "Choosing Techcadd means choosing an institute that treats cyber security training as a serious career investment — not a quick weekend workshop.",
+          body: "Choosing techcadd means choosing an institute that treats cyber security training as a serious career investment — not a quick weekend workshop.",
         },
       ],
     },
@@ -9487,7 +9487,7 @@ const cybersecurity: CourseOverride = {
           rating: 5,
           meta: "Cyber Security Training",
           quote:
-            "I joined Techcadd's cyber security course after finishing my BCA from a college near Amritsar. The hands-on labs made all the difference — we actually used Kali Linux and Burp Suite instead of just reading about them. Got placed as a Junior Security Analyst within 2 months of completing the course.",
+            "I joined techcadd's cyber security course after finishing my BCA from a college near Amritsar. The hands-on labs made all the difference — we actually used Kali Linux and Burp Suite instead of just reading about them. Got placed as a Junior Security Analyst within 2 months of completing the course.",
         },
         {
           name: "Simran Kaur",
@@ -9496,7 +9496,7 @@ const cybersecurity: CourseOverride = {
           rating: 5,
           meta: "Cyber Security Training",
           quote:
-            "Being from a non-technical background (I did my graduation in commerce), I was nervous about joining a cyber security course. The trainers at Techcadd Amritsar started from the basics and built up gradually. Six months later, I actually understand how ethical hacking works — something I never thought I'd say.",
+            "Being from a non-technical background (I did my graduation in commerce), I was nervous about joining a cyber security course. The trainers at techcadd Amritsar started from the basics and built up gradually. Six months later, I actually understand how ethical hacking works — something I never thought I'd say.",
         },
         {
           name: "Harpreet Singh",
@@ -9523,7 +9523,7 @@ const cybersecurity: CourseOverride = {
           rating: 5,
           meta: "Cyber Security Training",
           quote:
-            "I was working as a network admin and wanted to move into a security role. Techcadd's course gave me exactly the practical exposure I needed — especially the digital forensics module. Cleared an interview for a SOC Analyst role right after finishing.",
+            "I was working as a network admin and wanted to move into a security role. techcadd's course gave me exactly the practical exposure I needed — especially the digital forensics module. Cleared an interview for a SOC Analyst role right after finishing.",
         },
         {
           name: "Jaspreet Kaur",
@@ -9541,7 +9541,7 @@ const cybersecurity: CourseOverride = {
           rating: 5,
           meta: "Cyber Security Training",
           quote:
-            "As a 12th pass student, I had zero background in IT. Techcadd took me from not knowing what a firewall was to confidently performing vulnerability scans. The step-by-step approach really works for beginners.",
+            "As a 12th pass student, I had zero background in IT. techcadd took me from not knowing what a firewall was to confidently performing vulnerability scans. The step-by-step approach really works for beginners.",
         },
         {
           name: "Rajwinder Kaur",
@@ -9550,7 +9550,7 @@ const cybersecurity: CourseOverride = {
           rating: 5,
           meta: "Cyber Security Training",
           quote:
-            "Techcadd's placement support was genuinely helpful — resume review, mock interviews, the works. Combined with the practical labs, I felt properly prepared when I started applying for security analyst roles in Amritsar and Chandigarh.",
+            "techcadd's placement support was genuinely helpful — resume review, mock interviews, the works. Combined with the practical labs, I felt properly prepared when I started applying for security analyst roles in Amritsar and Chandigarh.",
         },
         {
           name: "Karanveer Singh",
@@ -9568,7 +9568,7 @@ const cybersecurity: CourseOverride = {
           rating: 5,
           meta: "Cyber Security Training",
           quote:
-            "I researched multiple institutes in Amritsar before choosing Techcadd, and I'm glad I did. The course is genuinely practical — not just PowerPoint slides. The digital forensics and web application security sections were my favorites.",
+            "I researched multiple institutes in Amritsar before choosing techcadd, and I'm glad I did. The course is genuinely practical — not just PowerPoint slides. The digital forensics and web application security sections were my favorites.",
         },
         {
           name: "Sukhwinder Singh",
@@ -9587,43 +9587,43 @@ const cybersecurity: CourseOverride = {
     faqs: [
       {
         q: "What is the best cyber security course in Amritsar?",
-        a: "Techcadd's Cyber Security Training in Amritsar is designed for students and professionals seeking practical, hands-on skills in ethical hacking, network security, and penetration testing, backed by industry-experienced trainers and real lab exposure.",
+        a: "techcadd's Cyber Security Training in Amritsar is designed for students and professionals seeking practical, hands-on skills in ethical hacking, network security, and penetration testing, backed by industry-experienced trainers and real lab exposure.",
       },
       {
-        q: "Who can join the cyber security course at Techcadd Amritsar?",
+        q: "Who can join the cyber security course at techcadd Amritsar?",
         a: "Anyone with basic computer knowledge can join — including 12th pass students, BCA/B.Tech/B.Sc graduates, MCA students, working IT professionals, and career switchers from non-technical backgrounds.",
       },
       {
         q: "Do I need a coding background to learn cyber security?",
-        a: "No prior coding background is required to start. Techcadd's course builds your fundamentals from the ground up, though basic familiarity with computers and networking concepts helps you progress faster.",
+        a: "No prior coding background is required to start. techcadd's course builds your fundamentals from the ground up, though basic familiarity with computers and networking concepts helps you progress faster.",
       },
       {
         q: "What tools will I learn in this course?",
         a: "You'll get hands-on experience with industry-standard tools including Kali Linux, Nmap, Wireshark, Burp Suite, Metasploit Framework, Nessus, and forensic analysis tools like Autopsy.",
       },
       {
-        q: "What is the duration of the cyber security course at Techcadd?",
-        a: "Course duration varies based on the track chosen (foundation, advanced, or specialized certification tracks). Contact Techcadd's Amritsar centre directly for current batch schedules and duration details.",
+        q: "What is the duration of the cyber security course at techcadd?",
+        a: "Course duration varies based on the track chosen (foundation, advanced, or specialized certification tracks). Contact techcadd's Amritsar centre directly for current batch schedules and duration details.",
       },
       {
         q: "Is this course available in offline mode at Amritsar?",
-        a: "Yes, Techcadd offers cyber security training at its Amritsar centre with in-person, instructor-led classes and hands-on lab sessions.",
+        a: "Yes, techcadd offers cyber security training at its Amritsar centre with in-person, instructor-led classes and hands-on lab sessions.",
       },
       {
         q: "What career opportunities are available after this course?",
         a: "Graduates can pursue roles such as Security Analyst, SOC Analyst, Penetration Tester, Network Security Engineer, and Vulnerability Assessment Analyst across IT firms, banks, and government organizations.",
       },
       {
-        q: "Does Techcadd provide placement assistance for cyber security students?",
-        a: "Yes, Techcadd offers career support including resume building, interview preparation, and placement guidance to help students transition into cyber security roles after course completion.",
+        q: "Does techcadd provide placement assistance for cyber security students?",
+        a: "Yes, techcadd offers career support including resume building, interview preparation, and placement guidance to help students transition into cyber security roles after course completion.",
       },
       {
         q: "Is ethical hacking legal to learn and practice?",
-        a: "Yes, ethical hacking is fully legal when performed in controlled, authorized environments — which is exactly how Techcadd structures its lab-based training, using isolated systems and permitted testing scenarios.",
+        a: "Yes, ethical hacking is fully legal when performed in controlled, authorized environments — which is exactly how techcadd structures its lab-based training, using isolated systems and permitted testing scenarios.",
       },
       {
         q: "Can working professionals join this course alongside their job?",
-        a: "Yes, Techcadd offers flexible batch timings designed to accommodate working professionals and students who need to balance the course with existing commitments.",
+        a: "Yes, techcadd offers flexible batch timings designed to accommodate working professionals and students who need to balance the course with existing commitments.",
       },
       {
         q: "What is the difference between cyber security and ethical hacking?",
@@ -9631,7 +9631,7 @@ const cybersecurity: CourseOverride = {
       },
       {
         q: "Will I get a certificate after completing the course?",
-        a: "Yes, students receive a course completion certificate from Techcadd upon successfully finishing the program, which can be added to your resume and professional profiles.",
+        a: "Yes, students receive a course completion certificate from techcadd upon successfully finishing the program, which can be added to your resume and professional profiles.",
       },
     ],
 
@@ -9640,7 +9640,7 @@ const cybersecurity: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Enquire now — cyber security training at Techcadd, Amritsar",
+      eyebrow: "Enquire now — cyber security training at techcadd, Amritsar",
       heading: "Start Your Career in Cyber Security —",
       accent: "Learn Skills That Are Actually in Demand",
       body: "Get hands-on training in ethical hacking, network security, and penetration testing from industry-experienced trainers. Limited seats per batch to ensure personal attention.",
@@ -9649,7 +9649,7 @@ const cybersecurity: CourseOverride = {
         "Course Name: Cyber Security Training",
         "Duration: Flexible tracks (Foundation / Advanced) — ask our counsellor for current schedule",
         "Mode: Offline, Instructor-Led (Hands-on Labs)",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Eligibility: 12th Pass, Graduates, IT Professionals, Career Switchers",
       ],
       /* The three assurances the brief closes its enquiry section with. */
@@ -9685,9 +9685,9 @@ const cybersecurity: CourseOverride = {
     /* Title, description and the keyword clusters from the brief's Stage 8
        keyword and GEO strategy report. */
     seo: {
-      title: "Cyber Security Course in Amritsar | Techcadd",
+      title: "Cyber Security Course in Amritsar | techcadd",
       description:
-        "Learn ethical hacking, network security & penetration testing at Techcadd's Cyber Security Training in Amritsar. Hands-on labs, expert trainers, placement support.",
+        "Learn ethical hacking, network security & penetration testing at techcadd's Cyber Security Training in Amritsar. Hands-on labs, expert trainers, placement support.",
       keywords: [
         "cyber security course Amritsar",
         "cyber security training in Amritsar",
@@ -9698,7 +9698,7 @@ const cybersecurity: CourseOverride = {
         "network security training Amritsar",
         "cyber security certification Amritsar",
         "ethical hacking training centre Amritsar",
-        "Techcadd cyber security course",
+        "techcadd cyber security course",
         "cyber security course for beginners Amritsar",
         "best cyber security course in Amritsar for beginners",
         "cyber security course fees in Amritsar",
@@ -9715,7 +9715,7 @@ const cybersecurity: CourseOverride = {
     },
 
     closing:
-      "Choosing Techcadd means choosing an institute that treats cyber security training as a serious career investment — not a quick weekend workshop. The goal is that you understand the material well enough to apply it on the job.",
+      "Choosing techcadd means choosing an institute that treats cyber security training as a serious career investment — not a quick weekend workshop. The goal is that you understand the material well enough to apply it on the job.",
   },
 };
 
@@ -9738,7 +9738,7 @@ const cybersecurity: CourseOverride = {
 const cloudComputing: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Cyber & Cloud · TechCadd Amritsar",
+      eyebrow: "Cyber & Cloud · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Cloud Computing Training
          in Amritsar" — rather than the catalogue phrasing. */
       headline: "Cloud Computing Training in",
@@ -9746,16 +9746,16 @@ const cloudComputing: CourseOverride = {
       tagline:
         "Practical, career-oriented training in cloud fundamentals, AWS and Azure, Linux, networking, security and DevOps — for students, graduates, freshers and working professionals.",
       chips: ["Classroom / online", "AWS · Azure · DevOps", "Beginner-friendly"],
-      image: "/images/courses/cloud-computing.png",
+      image: "/images/courses/cloud-computing.webp",
     },
 
     overview: {
       heading: "Cloud Computing Training in Amritsar",
       paragraphs: [
-        "Cloud computing has become a core technology for modern businesses, making skilled professionals increasingly valuable across IT infrastructure, software development, DevOps, cybersecurity, and cloud administration. Techcadd's Cloud Computing Training in Amritsar is designed for students, graduates, freshers, and working professionals who want to build practical knowledge of cloud technologies and develop job-ready technical skills.",
+        "Cloud computing has become a core technology for modern businesses, making skilled professionals increasingly valuable across IT infrastructure, software development, DevOps, cybersecurity, and cloud administration. techcadd's Cloud Computing Training in Amritsar is designed for students, graduates, freshers, and working professionals who want to build practical knowledge of cloud technologies and develop job-ready technical skills.",
         "The program can introduce learners to essential cloud concepts such as virtualization, cloud infrastructure, storage, networking, security, deployment, and major cloud platforms such as AWS and Microsoft Azure, with practical learning focused on real-world applications. Hands-on exposure is particularly important because cloud training providers in Amritsar commonly emphasize AWS, Azure, DevOps, cloud administration, and practical labs.",
         "Students searching for cloud computing training in Amritsar, cloud computing courses in Amritsar, AWS training in Amritsar, or job-oriented cloud computing courses in Amritsar can use this program as a pathway to strengthen their technical foundation and prepare for cloud-focused career opportunities.",
-        "With a practical, career-oriented approach, Techcadd aims to help learners understand how modern cloud environments work and build the confidence required to progress toward professional cloud roles.",
+        "With a practical, career-oriented approach, techcadd aims to help learners understand how modern cloud environments work and build the confidence required to progress toward professional cloud roles.",
       ],
       /* The factual, extractable details the brief's AIO note asks for. */
       checks: [
@@ -9803,7 +9803,7 @@ const cloudComputing: CourseOverride = {
         {
           label: "Students Interested in AWS and Cloud Careers",
           detail:
-            "Learners specifically searching for AWS training in Amritsar, AWS course in Amritsar, Azure training in Amritsar, or cloud certification training in Amritsar can use a broader cloud computing program to understand the ecosystem before choosing a specialization. Techcadd's focus on practical, industry-oriented technical education aligns with the growing demand for hands-on technology learning and career-focused skills.",
+            "Learners specifically searching for AWS training in Amritsar, AWS course in Amritsar, Azure training in Amritsar, or cloud certification training in Amritsar can use a broader cloud computing program to understand the ecosystem before choosing a specialization. techcadd's focus on practical, industry-oriented technical education aligns with the growing demand for hands-on technology learning and career-focused skills.",
         },
         {
           label: "A Starting Point for Any Level",
@@ -9846,20 +9846,20 @@ const cloudComputing: CourseOverride = {
         },
         {
           title: "A Structured Environment to Begin In",
-          body: "For learners searching for Cloud Computing Training in Amritsar, Cloud Computing Course in Amritsar, AWS Training in Amritsar, or job-oriented cloud courses in Amritsar, Techcadd provides a structured environment to begin developing relevant cloud and IT skills. Ultimately, the value of this program comes from combining fundamentals, practical exposure, industry-relevant technologies, and career-focused learning — giving students a stronger foundation for continuing their journey into cloud computing and the wider IT industry.",
+          body: "For learners searching for Cloud Computing Training in Amritsar, Cloud Computing Course in Amritsar, AWS Training in Amritsar, or job-oriented cloud courses in Amritsar, techcadd provides a structured environment to begin developing relevant cloud and IT skills. Ultimately, the value of this program comes from combining fundamentals, practical exposure, industry-relevant technologies, and career-focused learning — giving students a stronger foundation for continuing their journey into cloud computing and the wider IT industry.",
         },
       ],
     },
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Choose Techcadd",
+      heading: "Why Choose techcadd",
       accent: "for Cloud Computing Training in Amritsar?",
-      body: "Choosing an institute for Cloud Computing Training in Amritsar is an important decision, especially if your goal is to develop practical IT skills and prepare for a technology-focused career. Students often compare course syllabus, practical exposure, trainer support, learning environment, projects, certification guidance, and career assistance before selecting a training institute. Techcadd focuses on career-oriented technical education, making the learning journey more structured for students, freshers, graduates, and professionals who want to understand modern cloud technologies.",
+      body: "Choosing an institute for Cloud Computing Training in Amritsar is an important decision, especially if your goal is to develop practical IT skills and prepare for a technology-focused career. Students often compare course syllabus, practical exposure, trainer support, learning environment, projects, certification guidance, and career assistance before selecting a training institute. techcadd focuses on career-oriented technical education, making the learning journey more structured for students, freshers, graduates, and professionals who want to understand modern cloud technologies.",
       reasons: [
         {
           title: "Career-Focused Cloud Learning",
-          body: "Cloud computing is a broad field. Simply learning definitions of AWS, Azure, servers, or cloud storage is not enough to build meaningful technical knowledge. Students need to understand how different technologies work together. Techcadd's approach is designed to help learners progress from cloud computing fundamentals to practical concepts, allowing them to develop a stronger understanding of cloud infrastructure and its business applications.",
+          body: "Cloud computing is a broad field. Simply learning definitions of AWS, Azure, servers, or cloud storage is not enough to build meaningful technical knowledge. Students need to understand how different technologies work together. techcadd's approach is designed to help learners progress from cloud computing fundamentals to practical concepts, allowing them to develop a stronger understanding of cloud infrastructure and its business applications.",
         },
         {
           title: "Beginner-Friendly Learning Approach",
@@ -9879,7 +9879,7 @@ const cloudComputing: CourseOverride = {
         },
         {
           title: "Useful for Career Upskilling",
-          body: "Techcadd's cloud training can also be considered by working IT professionals who want to add cloud skills to their existing technical profile. For example, networking professionals can explore cloud networking, system administrators can move toward cloud infrastructure, and developers can learn about cloud-based application deployment. Cloud skills can therefore complement existing IT knowledge rather than requiring every learner to start completely from zero.",
+          body: "techcadd's cloud training can also be considered by working IT professionals who want to add cloud skills to their existing technical profile. For example, networking professionals can explore cloud networking, system administrators can move toward cloud infrastructure, and developers can learn about cloud-based application deployment. Cloud skills can therefore complement existing IT knowledge rather than requiring every learner to start completely from zero.",
         },
         {
           title: "Local Learning Advantage",
@@ -9887,11 +9887,11 @@ const cloudComputing: CourseOverride = {
         },
         {
           title: "Learning with a Long-Term Career Perspective",
-          body: "The objective of professional training should extend beyond completing a syllabus. Students should develop the ability to continue learning as cloud platforms and technologies change. Techcadd encourages a career-oriented approach where learners can build foundational knowledge first and then continue toward advanced cloud technologies, certifications, DevOps, automation, cybersecurity, or cloud architecture according to their career goals.",
+          body: "The objective of professional training should extend beyond completing a syllabus. Students should develop the ability to continue learning as cloud platforms and technologies change. techcadd encourages a career-oriented approach where learners can build foundational knowledge first and then continue toward advanced cloud technologies, certifications, DevOps, automation, cybersecurity, or cloud architecture according to their career goals.",
         },
         {
           title: "What Training Can and Cannot Promise",
-          body: "For students comparing Cloud Computing Courses in Amritsar, Techcadd can be considered by learners who want a combination of structured learning, practical technical exposure, and career-focused guidance. The right institute cannot guarantee a particular job or salary, but quality training can provide an important foundation. Your results will ultimately depend on your consistency, practical practice, projects, technical understanding, interview preparation, and continued skill development.",
+          body: "For students comparing Cloud Computing Courses in Amritsar, techcadd can be considered by learners who want a combination of structured learning, practical technical exposure, and career-focused guidance. The right institute cannot guarantee a particular job or salary, but quality training can provide an important foundation. Your results will ultimately depend on your consistency, practical practice, projects, technical understanding, interview preparation, and continued skill development.",
         },
       ],
     },
@@ -10024,8 +10024,8 @@ const cloudComputing: CourseOverride = {
         a: "Many cloud programs introduce major platforms such as Amazon Web Services (AWS) and Microsoft Azure. The exact platforms and services covered depend on the institute's current syllabus.",
       },
       {
-        q: "Does Techcadd provide AWS Training in Amritsar?",
-        a: "Techcadd offers cloud-focused technical training, with AWS-related concepts potentially forming part of the curriculum. Students should confirm the latest AWS modules, practical labs, certification preparation, and course structure directly with the centre before enrolling.",
+        q: "Does techcadd provide AWS Training in Amritsar?",
+        a: "techcadd offers cloud-focused technical training, with AWS-related concepts potentially forming part of the curriculum. Students should confirm the latest AWS modules, practical labs, certification preparation, and course structure directly with the centre before enrolling.",
       },
       {
         q: "Can I learn Cloud Computing after 12th?",
@@ -10049,7 +10049,7 @@ const cloudComputing: CourseOverride = {
       },
       {
         q: "How long does a Cloud Computing Course in Amritsar take?",
-        a: "Course duration varies according to the syllabus, learning level, practical components, and training format. Students should check Techcadd's current course duration and schedule before registration.",
+        a: "Course duration varies according to the syllabus, learning level, practical components, and training format. Students should check techcadd's current course duration and schedule before registration.",
       },
       {
         q: "Can working professionals join Cloud Computing Training?",
@@ -10070,20 +10070,20 @@ const cloudComputing: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Start your cloud computing journey with Techcadd",
+      eyebrow: "Start your cloud computing journey with techcadd",
       heading: "Join Cloud Computing Training in",
       accent: "Amritsar",
-      body: "Want to build practical cloud skills and move towards an IT career? Techcadd's Cloud Computing Training in Amritsar is designed for students, graduates, freshers, job seekers, and working professionals who want to develop knowledge of cloud technologies through structured, career-focused learning. Learn cloud fundamentals, explore industry-relevant technologies, and build practical knowledge that can support your next step in cloud computing, AWS, Azure, DevOps, or IT infrastructure.",
+      body: "Want to build practical cloud skills and move towards an IT career? techcadd's Cloud Computing Training in Amritsar is designed for students, graduates, freshers, job seekers, and working professionals who want to develop knowledge of cloud technologies through structured, career-focused learning. Learn cloud fundamentals, explore industry-relevant technologies, and build practical knowledge that can support your next step in cloud computing, AWS, Azure, DevOps, or IT infrastructure.",
       /* The brief's "Course Details" table, row for row. */
       facts: [
         "Course Name: Cloud Computing Training",
         "Location: Amritsar, Punjab",
-        "Duration: Confirm current batch duration with Techcadd",
+        "Duration: Confirm current batch duration with techcadd",
         "Mode: Classroom / Online — subject to current batch availability",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Suitable For: Students, Graduates, Freshers, Job Seekers & Working Professionals",
       ],
-      /* What the brief says the Techcadd team can help an enquiry with. */
+      /* What the brief says the techcadd team can help an enquiry with. */
       assurances: [
         "Current batch schedule and course syllabus",
         "Duration, fees and learning mode",
@@ -10092,7 +10092,7 @@ const cloudComputing: CourseOverride = {
       ],
       formTitle: "Enquire About the Course",
       formNote:
-        "Submit your details and the Techcadd team can help you understand the current batch schedule, course syllabus, duration, fees, learning mode, and admission process — get the details you need before making your decision.",
+        "Submit your details and the techcadd team can help you understand the current batch schedule, course syllabus, duration, fees, learning mode, and admission process — get the details you need before making your decision.",
       submitLabel: "Enquire Now",
       placeholders: {
         name: "Name",
@@ -10109,7 +10109,7 @@ const cloudComputing: CourseOverride = {
     demo: {
       eyebrow: "Want a callback?",
       heading: "Looking for Cloud Computing Training in Amritsar?",
-      body: "Submit your details and the Techcadd team can help you understand the current batch schedule, course syllabus, duration, fees, learning mode, and admission process.",
+      body: "Submit your details and the techcadd team can help you understand the current batch schedule, course syllabus, duration, fees, learning mode, and admission process.",
       action: "Start Your Enquiry",
       note: "Your enquiry is for course information only — get the details you need before making your decision.",
     },
@@ -10117,9 +10117,9 @@ const cloudComputing: CourseOverride = {
     /* Title, description and the keyword clusters from the brief's keyword and
        GEO strategy report. */
     seo: {
-      title: "Cloud Computing Training in Amritsar | Cloud Computing Course – Techcadd",
+      title: "Cloud Computing Training in Amritsar | Cloud Computing Course – techcadd",
       description:
-        "Join Cloud Computing Training in Amritsar with Techcadd. Learn cloud fundamentals, AWS, Azure, Linux, networking, DevOps and practical cloud technologies.",
+        "Join Cloud Computing Training in Amritsar with techcadd. Learn cloud fundamentals, AWS, Azure, Linux, networking, DevOps and practical cloud technologies.",
       keywords: [
         "cloud computing training in Amritsar",
         "cloud computing course in Amritsar",
@@ -10179,22 +10179,22 @@ const cloudComputing: CourseOverride = {
 const linux: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Cyber & Cloud · TechCadd Amritsar",
+      eyebrow: "Cyber & Cloud · techcadd Amritsar",
       /* The H1 the brief is written around — "Linux Training in Amritsar". */
       headline: "Linux Training in",
       accent: "Amritsar",
       tagline:
         "Career-focused, practical Linux skills — command line, file and user administration, permissions, processes, networking, scripting and troubleshooting.",
       chips: ["Classroom / practical training", "Beginner-friendly", "Foundation for cloud, DevOps & security"],
-      image: "/images/courses/linux.png",
+      image: "/images/courses/linux.webp",
     },
 
     overview: {
       heading: "Linux Training in Amritsar",
       paragraphs: [
-        "Techcadd offers career-focused Linux Training in Amritsar for students, graduates, IT learners, job seekers, and working professionals who want to develop practical Linux skills. The training is designed to help beginners understand Linux fundamentals while gradually building the technical knowledge required for system administration and IT infrastructure roles.",
+        "techcadd offers career-focused Linux Training in Amritsar for students, graduates, IT learners, job seekers, and working professionals who want to develop practical Linux skills. The training is designed to help beginners understand Linux fundamentals while gradually building the technical knowledge required for system administration and IT infrastructure roles.",
         "Through practical learning, students can explore essential Linux concepts such as command-line operations, file and directory management, user and group administration, permissions, package management, process management, networking basics, shell commands, and system configuration. The course can help learners gain confidence in working with Linux-based environments used across servers, cloud platforms, cybersecurity, DevOps, and enterprise IT.",
-        "For students searching for a Linux course in Amritsar, Linux classes in Amritsar, or job-oriented Linux training, Techcadd focuses on skills that can be applied beyond classroom theory. Learners can strengthen their technical foundation through hands-on practice and structured guidance.",
+        "For students searching for a Linux course in Amritsar, Linux classes in Amritsar, or job-oriented Linux training, techcadd focuses on skills that can be applied beyond classroom theory. Learners can strengthen their technical foundation through hands-on practice and structured guidance.",
         "The program is suitable for beginners as well as IT professionals looking to upgrade their Linux knowledge and build a stronger foundation for careers in Linux administration, system administration, DevOps, cloud computing, and related technology domains.",
       ],
       /* The brief's own emphases: practice over memorisation, and understanding
@@ -10208,14 +10208,14 @@ const linux: CourseOverride = {
     },
 
     curriculumNote:
-      "Techcadd's Linux Training in Amritsar can help learners build practical knowledge of Linux operating systems and the core skills required to work with Linux-based environments. The learning journey should progress from basic command-line concepts to system administration, networking, security, troubleshooting, and automation.",
+      "techcadd's Linux Training in Amritsar can help learners build practical knowledge of Linux operating systems and the core skills required to work with Linux-based environments. The learning journey should progress from basic command-line concepts to system administration, networking, security, troubleshooting, and automation.",
 
     /* The twelve starting points the brief names, closing on its own note about
        whether Linux training suits beginners. */
     eligibility: {
       heading: "Who Can Do Linux Training in Amritsar?",
       intro:
-        "Linux is one of the most widely used operating systems in servers, cloud infrastructure, cybersecurity, DevOps, software development, networking, and enterprise IT environments. Because of this, learning Linux can be a valuable step for students and professionals who want to build a career in the IT industry. Techcadd's Linux Training in Amritsar is designed for learners from different educational and professional backgrounds.",
+        "Linux is one of the most widely used operating systems in servers, cloud infrastructure, cybersecurity, DevOps, software development, networking, and enterprise IT environments. Because of this, learning Linux can be a valuable step for students and professionals who want to build a career in the IT industry. techcadd's Linux Training in Amritsar is designed for learners from different educational and professional backgrounds.",
       criteria: [
         {
           label: "12th Pass Students",
@@ -10280,17 +10280,17 @@ const linux: CourseOverride = {
         {
           label: "Is Linux Training Suitable for Beginners?",
           detail:
-            "Yes. Beginners can start Linux training if the course begins with fundamentals and progresses toward administration and troubleshooting. Learners should not focus only on memorizing commands. The goal should be to understand why a command is used, what it does, and how Linux systems behave. Techcadd's approach can be positioned around practical learning so students can move from basic commands to more advanced system-management concepts progressively.",
+            "Yes. Beginners can start Linux training if the course begins with fundamentals and progresses toward administration and troubleshooting. Learners should not focus only on memorizing commands. The goal should be to understand why a command is used, what it does, and how Linux systems behave. techcadd's approach can be positioned around practical learning so students can move from basic commands to more advanced system-management concepts progressively.",
         },
       ],
     },
 
-    /* The brief makes one case, for the programme at Techcadd, closing on its
+    /* The brief makes one case, for the programme at techcadd, closing on its
        own note about what to compare between institutes. */
     whyChoose: {
       heading: "Why Choose the Linux Training Program",
-      accent: "at Techcadd?",
-      body: "Linux is not simply another operating system to study from a textbook. It is an important technology used across servers, cloud infrastructure, DevOps, networking, cybersecurity, software development, and enterprise environments. For this reason, students should look for training that combines fundamental concepts with practical exposure. Techcadd's Linux Training in Amritsar is designed for learners who want to understand Linux from the ground up and progressively develop system-management skills.",
+      accent: "at techcadd?",
+      body: "Linux is not simply another operating system to study from a textbook. It is an important technology used across servers, cloud infrastructure, DevOps, networking, cybersecurity, software development, and enterprise environments. For this reason, students should look for training that combines fundamental concepts with practical exposure. techcadd's Linux Training in Amritsar is designed for learners who want to understand Linux from the ground up and progressively develop system-management skills.",
       reasons: [
         {
           title: "Practical Learning Instead of Only Theory",
@@ -10298,7 +10298,7 @@ const linux: CourseOverride = {
         },
         {
           title: "Strong Linux Fundamentals",
-          body: "A good Linux course should begin with the basics before moving toward advanced administration. Techcadd's program can help learners establish a foundation in Linux architecture, command-line usage, filesystem concepts, permissions, users, groups, processes, services, packages, and networking fundamentals. Strong fundamentals are particularly important for beginners because they make advanced topics easier to understand later.",
+          body: "A good Linux course should begin with the basics before moving toward advanced administration. techcadd's program can help learners establish a foundation in Linux architecture, command-line usage, filesystem concepts, permissions, users, groups, processes, services, packages, and networking fundamentals. Strong fundamentals are particularly important for beginners because they make advanced topics easier to understand later.",
         },
         {
           title: "Suitable for Students and Beginners",
@@ -10318,7 +10318,7 @@ const linux: CourseOverride = {
         },
         {
           title: "Local Training in Amritsar",
-          body: "For learners who prefer classroom-based guidance, choosing a Linux training institute in Amritsar can provide a more structured learning environment. Local students can benefit from direct interaction with instructors, guided practice, doubt-solving, and a consistent learning schedule. Techcadd is positioned to serve learners in Amritsar who want to develop Linux skills without depending entirely on self-learning.",
+          body: "For learners who prefer classroom-based guidance, choosing a Linux training institute in Amritsar can provide a more structured learning environment. Local students can benefit from direct interaction with instructors, guided practice, doubt-solving, and a consistent learning schedule. techcadd is positioned to serve learners in Amritsar who want to develop Linux skills without depending entirely on self-learning.",
         },
         {
           title: "Build Confidence Through Consistent Practice",
@@ -10336,7 +10336,7 @@ const linux: CourseOverride = {
     },
 
     /* The brief's ten sample testimonials. Its own note stands: replace these
-       with verified feedback from actual Techcadd students before publishing
+       with verified feedback from actual techcadd students before publishing
        them as genuine reviews. No names are invented here — each is attributed
        to an unnamed Amritsar student with the sample's own heading as its meta
        line. */
@@ -10481,7 +10481,7 @@ const linux: CourseOverride = {
       },
       {
         q: "Does Linux training include practical classes?",
-        a: "The practical component depends on the specific training program and syllabus. Students should confirm the current curriculum with Techcadd and ask about lab practice, assignments, projects, troubleshooting exercises, and the Linux environments available during training.",
+        a: "The practical component depends on the specific training program and syllabus. Students should confirm the current curriculum with techcadd and ask about lab practice, assignments, projects, troubleshooting exercises, and the Linux environments available during training.",
       },
       {
         q: "Can Linux training help me learn DevOps?",
@@ -10497,15 +10497,15 @@ const linux: CourseOverride = {
       },
       {
         q: "How long does Linux training take?",
-        a: "The duration depends on the specific Techcadd course structure, syllabus, learning mode, and level. Students should contact Techcadd for the current course duration and batch schedule rather than relying on a general duration.",
+        a: "The duration depends on the specific techcadd course structure, syllabus, learning mode, and level. Students should contact techcadd for the current course duration and batch schedule rather than relying on a general duration.",
       },
       {
         q: "How do I choose the right Linux training institute in Amritsar?",
         a: "Compare the syllabus, practical lab exposure, instructor experience, course level, learning mode, doubt support, assignments, projects, and career guidance. It is also useful to ask whether the training provides hands-on access to Linux environments.",
       },
       {
-        q: "Why choose Techcadd for Linux Training in Amritsar?",
-        a: "Techcadd can be considered by learners looking for structured, career-oriented Linux education in Amritsar. Before enrolling, students should review the current syllabus, practical training methodology, course duration, fees, batch schedule, and available support to determine whether the program matches their career goals.",
+        q: "Why choose techcadd for Linux Training in Amritsar?",
+        a: "techcadd can be considered by learners looking for structured, career-oriented Linux education in Amritsar. Before enrolling, students should review the current syllabus, practical training methodology, course duration, fees, batch schedule, and available support to determine whether the program matches their career goals.",
       },
     ],
 
@@ -10514,17 +10514,17 @@ const linux: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Start your Linux learning journey with Techcadd",
+      eyebrow: "Start your Linux learning journey with techcadd",
       heading: "Build Your Linux Foundation.",
       accent: "Strengthen Your IT Skills.",
-      body: "Ready to build practical Linux skills and take the next step toward an IT career? Techcadd's Linux Training in Amritsar is designed for students, graduates, job seekers, and working professionals who want structured learning and hands-on exposure to Linux environments.",
+      body: "Ready to build practical Linux skills and take the next step toward an IT career? techcadd's Linux Training in Amritsar is designed for students, graduates, job seekers, and working professionals who want structured learning and hands-on exposure to Linux environments.",
       /* The brief's "Course Details" block, row for row. */
       facts: [
         "Course Name: Linux Training",
         "Location: Amritsar, Punjab",
         "Mode: Classroom / Practical Training",
         "Suitable For: Beginners, students, graduates, job seekers & IT professionals",
-        "Duration: Contact Techcadd for the current batch duration",
+        "Duration: Contact techcadd for the current batch duration",
         "Focus Areas: Linux fundamentals, commands, system administration, users & permissions, networking, troubleshooting, shell scripting and more",
       ],
       /* What the brief's callback section invites learners to ask about. */
@@ -10550,15 +10550,15 @@ const linux: CourseOverride = {
     demo: {
       eyebrow: "Get a callback",
       heading: "Submit Your Enquiry & Speak With Our Team",
-      body: "Have questions about the syllabus, duration, batch timings, practical training, eligibility, or learning process? Submit your enquiry and connect with the Techcadd team for the latest course details.",
+      body: "Have questions about the syllabus, duration, batch timings, practical training, eligibility, or learning process? Submit your enquiry and connect with the techcadd team for the latest course details.",
       action: "Submit Your Enquiry",
-      note: "Course duration, fees, batch schedules, mode, and availability may change. Please confirm the latest details directly with Techcadd before enrolment.",
+      note: "Course duration, fees, batch schedules, mode, and availability may change. Please confirm the latest details directly with techcadd before enrolment.",
     },
 
     seo: {
-      title: "Linux Training in Amritsar | Linux Course – Techcadd",
+      title: "Linux Training in Amritsar | Linux Course – techcadd",
       description:
-        "Career-focused Linux Training in Amritsar with Techcadd. Learn Linux commands, file and user administration, permissions, networking, shell scripting and troubleshooting.",
+        "Career-focused Linux Training in Amritsar with techcadd. Learn Linux commands, file and user administration, permissions, networking, shell scripting and troubleshooting.",
       keywords: [
         "Linux training in Amritsar",
         "Linux course in Amritsar",
@@ -10608,7 +10608,7 @@ const linux: CourseOverride = {
 const ethicalHacking: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "Cyber & Cloud · TechCadd Amritsar",
+      eyebrow: "Cyber & Cloud · techcadd Amritsar",
       /* The H1 the brief's keyword report asks for — "Ethical Hacking Training
          in Amritsar". */
       headline: "Ethical Hacking Training in",
@@ -10616,16 +10616,16 @@ const ethicalHacking: CourseOverride = {
       tagline:
         "Cybersecurity fundamentals, networking, Linux, vulnerability assessment, web security and ethical hacking concepts — practised responsibly in authorized environments.",
       chips: ["Classroom / practical training", "Beginner to intermediate", "Authorized labs only"],
-      image: "/images/courses/ethical-hacking.png",
+      image: "/images/courses/ethical-hacking.webp",
     },
 
     overview: {
       heading: "Ethical Hacking Training in Amritsar",
       paragraphs: [
-        "Cybersecurity is becoming an important career field as businesses, websites, applications, networks, and digital systems increasingly need protection from cyber threats. Techcadd's Ethical Hacking Training in Amritsar is designed for students and beginners who want to understand how cybersecurity works and develop practical skills for identifying and securing vulnerabilities.",
+        "Cybersecurity is becoming an important career field as businesses, websites, applications, networks, and digital systems increasingly need protection from cyber threats. techcadd's Ethical Hacking Training in Amritsar is designed for students and beginners who want to understand how cybersecurity works and develop practical skills for identifying and securing vulnerabilities.",
         "The training introduces learners to important ethical hacking concepts, networking fundamentals, system security, web security, vulnerability assessment, penetration testing, and commonly used cybersecurity tools. The focus is on learning security techniques responsibly and applying them only in authorized and controlled environments.",
         "Whether you are a 12th-pass student, graduate, IT learner, fresher, or working professional, ethical hacking training can help you build a foundation for careers in cybersecurity and information security. Practical learning, guided exercises, security tools, and project-based exposure can help students move beyond theoretical knowledge and understand how cybersecurity is applied in real-world situations.",
-        "If you are searching for an ethical hacking course in Amritsar with a career-focused learning approach, Techcadd can be a starting point for developing relevant cybersecurity skills and exploring future opportunities in ethical hacking, penetration testing, security operations, and related IT roles.",
+        "If you are searching for an ethical hacking course in Amritsar with a career-focused learning approach, techcadd can be a starting point for developing relevant cybersecurity skills and exploring future opportunities in ethical hacking, penetration testing, security operations, and related IT roles.",
       ],
       /* The citable facts the brief's GEO note asks to state plainly. */
       checks: [
@@ -10637,7 +10637,7 @@ const ethicalHacking: CourseOverride = {
     },
 
     curriculumNote:
-      "Techcadd's Ethical Hacking Training in Amritsar is designed to help students develop cybersecurity knowledge progressively, starting with technical fundamentals and moving toward security assessment and ethical hacking concepts. The focus is on practical understanding, responsible security testing and familiarity with commonly used cybersecurity tools.",
+      "techcadd's Ethical Hacking Training in Amritsar is designed to help students develop cybersecurity knowledge progressively, starting with technical fundamentals and moving toward security assessment and ethical hacking concepts. The focus is on practical understanding, responsible security testing and familiarity with commonly used cybersecurity tools.",
 
     /* The ten starting points the brief names, closing on its own note about
        whether ethical hacking suits you. */
@@ -10709,7 +10709,7 @@ const ethicalHacking: CourseOverride = {
     whyChoose: {
       heading: "Why Choose This",
       accent: "Ethical Hacking Training Program?",
-      body: "Ethical hacking is not simply about learning commands or using security tools. A strong learning program should help students understand how networks, systems and applications work, where vulnerabilities can occur, how security testing is performed responsibly, and how organizations can reduce cyber risks. Techcadd's Ethical Hacking Training is designed around this career-focused approach, helping learners gradually move from foundational concepts toward practical cybersecurity skills.",
+      body: "Ethical hacking is not simply about learning commands or using security tools. A strong learning program should help students understand how networks, systems and applications work, where vulnerabilities can occur, how security testing is performed responsibly, and how organizations can reduce cyber risks. techcadd's Ethical Hacking Training is designed around this career-focused approach, helping learners gradually move from foundational concepts toward practical cybersecurity skills.",
       reasons: [
         {
           title: "Build a Strong Cybersecurity Foundation",
@@ -10764,13 +10764,13 @@ const ethicalHacking: CourseOverride = {
 
     /* …and this one is the case for the institute. */
     whyChooseAlt: {
-      heading: "Why Techcadd",
+      heading: "Why techcadd",
       accent: "for Ethical Hacking Training in Amritsar?",
-      body: "Choosing the right institute can make a major difference when you are starting your cybersecurity journey. Techcadd focuses on helping students build practical, career-oriented IT skills through structured training. For learners searching for ethical hacking training in Amritsar, the program can provide a pathway from fundamental concepts to practical security knowledge.",
+      body: "Choosing the right institute can make a major difference when you are starting your cybersecurity journey. techcadd focuses on helping students build practical, career-oriented IT skills through structured training. For learners searching for ethical hacking training in Amritsar, the program can provide a pathway from fundamental concepts to practical security knowledge.",
       reasons: [
         {
           title: "Practical, Student-Focused Learning",
-          body: "Ethical hacking is a technical subject, and students can find it difficult if they only study theory. Techcadd's learning approach is designed to make complex cybersecurity concepts easier to understand through structured explanations, demonstrations and practical activities. Students can progressively learn about networking, Linux, security fundamentals, vulnerability assessment, web security and ethical hacking concepts instead of attempting advanced topics without understanding the basics.",
+          body: "Ethical hacking is a technical subject, and students can find it difficult if they only study theory. techcadd's learning approach is designed to make complex cybersecurity concepts easier to understand through structured explanations, demonstrations and practical activities. Students can progressively learn about networking, Linux, security fundamentals, vulnerability assessment, web security and ethical hacking concepts instead of attempting advanced topics without understanding the basics.",
         },
         {
           title: "Suitable for Beginners",
@@ -10782,7 +10782,7 @@ const ethicalHacking: CourseOverride = {
         },
         {
           title: "Learn With a Career in Mind",
-          body: "Techcadd's ethical hacking training is positioned as a career-development program rather than simply a collection of technical lessons. Students can explore different cybersecurity career directions, including security analysis, vulnerability assessment, penetration testing, SOC-related roles and information security. The exact requirements for each job vary, so learners should continue developing their technical skills, communication abilities, practical portfolio and relevant certifications after completing their training.",
+          body: "techcadd's ethical hacking training is positioned as a career-development program rather than simply a collection of technical lessons. Students can explore different cybersecurity career directions, including security analysis, vulnerability assessment, penetration testing, SOC-related roles and information security. The exact requirements for each job vary, so learners should continue developing their technical skills, communication abilities, practical portfolio and relevant certifications after completing their training.",
         },
         {
           title: "Local Learning Advantage",
@@ -10790,15 +10790,15 @@ const ethicalHacking: CourseOverride = {
         },
         {
           title: "Responsible Ethical Hacking",
-          body: "One of the most important principles of cybersecurity training is responsible use. Techcadd can help learners understand that ethical hacking is performed only with appropriate authorization. Security testing should take place in controlled labs, practice environments or systems where explicit permission has been provided. This professional mindset is essential because cybersecurity is not simply about finding vulnerabilities. It is also about protecting systems, documenting findings and helping organizations improve their security posture.",
+          body: "One of the most important principles of cybersecurity training is responsible use. techcadd can help learners understand that ethical hacking is performed only with appropriate authorization. Security testing should take place in controlled labs, practice environments or systems where explicit permission has been provided. This professional mindset is essential because cybersecurity is not simply about finding vulnerabilities. It is also about protecting systems, documenting findings and helping organizations improve their security posture.",
         },
         {
           title: "Build Skills Step by Step",
-          body: "Students should not expect to become cybersecurity experts after completing one course. Ethical hacking is a continuously evolving field that requires regular practice and learning. Techcadd's structured training can serve as a foundation on which students can continue building their cybersecurity knowledge through projects, labs, certifications, internships and further specialization.",
+          body: "Students should not expect to become cybersecurity experts after completing one course. Ethical hacking is a continuously evolving field that requires regular practice and learning. techcadd's structured training can serve as a foundation on which students can continue building their cybersecurity knowledge through projects, labs, certifications, internships and further specialization.",
         },
         {
           title: "A Starting Point, Clearly Stated",
-          body: "If you are looking for an ethical hacking course in Amritsar, ethical hacking classes in Amritsar, or practical cybersecurity training, Techcadd can be considered as a starting point for developing technical skills and exploring a future in information security. The focus should remain on one clear objective: building practical cybersecurity knowledge responsibly and preparing students for continued professional growth in the IT security field.",
+          body: "If you are looking for an ethical hacking course in Amritsar, ethical hacking classes in Amritsar, or practical cybersecurity training, techcadd can be considered as a starting point for developing technical skills and exploring a future in information security. The focus should remain on one clear objective: building practical cybersecurity knowledge responsibly and preparing students for continued professional growth in the IT security field.",
         },
       ],
     },
@@ -10960,11 +10960,11 @@ const ethicalHacking: CourseOverride = {
       },
       {
         q: "Is certification included with ethical hacking training?",
-        a: "Certification arrangements vary by institute and program. Students should ask Techcadd whether a particular certificate is included, whether an external examination is required and whether examination fees are separate. Students should also distinguish between a course-completion certificate issued by a training institute and an independent industry certification.",
+        a: "Certification arrangements vary by institute and program. Students should ask techcadd whether a particular certificate is included, whether an external examination is required and whether examination fees are separate. Students should also distinguish between a course-completion certificate issued by a training institute and an independent industry certification.",
       },
       {
         q: "How long does ethical hacking training take?",
-        a: "The duration depends on the specific Techcadd program, syllabus, class schedule and learning mode. Students should confirm the current course duration directly with the Amritsar centre before enrolling.",
+        a: "The duration depends on the specific techcadd program, syllabus, class schedule and learning mode. Students should confirm the current course duration directly with the Amritsar centre before enrolling.",
       },
       {
         q: "Can ethical hacking help after graduation?",
@@ -10983,8 +10983,8 @@ const ethicalHacking: CourseOverride = {
         a: "No. Ethical hacking is one area within the broader cybersecurity field. Cybersecurity also includes areas such as security operations, incident response, governance, risk management, digital forensics, cloud security and defensive security.",
       },
       {
-        q: "Why choose Techcadd for ethical hacking training in Amritsar?",
-        a: "Techcadd's ethical hacking program can provide students with structured learning covering cybersecurity fundamentals, security concepts, practical tools and authorized laboratory exercises. Students should review the latest curriculum, trainer details, practical facilities and course terms before enrolment.",
+        q: "Why choose techcadd for ethical hacking training in Amritsar?",
+        a: "techcadd's ethical hacking program can provide students with structured learning covering cybersecurity fundamentals, security concepts, practical tools and authorized laboratory exercises. Students should review the latest curriculum, trainer details, practical facilities and course terms before enrolment.",
       },
       {
         q: "Can a 12th-pass student learn ethical hacking?",
@@ -11001,16 +11001,16 @@ const ethicalHacking: CourseOverride = {
     tracks: false,
 
     cta: {
-      eyebrow: "Start your ethical hacking journey with Techcadd",
+      eyebrow: "Start your ethical hacking journey with techcadd",
       heading: "Build Practical Cybersecurity Skills",
       accent: "for Your Future",
-      body: "Interested in ethical hacking and cybersecurity? Take the next step with Techcadd's career-focused Ethical Hacking Training in Amritsar. Learn cybersecurity fundamentals, networking, Linux, vulnerability assessment, web security, ethical hacking concepts and industry-relevant security tools through structured learning and practical exposure. Whether you are a 12th-pass student, graduate, fresher, IT learner or working professional, you can explore the program and understand how ethical hacking skills can fit into your long-term IT career.",
+      body: "Interested in ethical hacking and cybersecurity? Take the next step with techcadd's career-focused Ethical Hacking Training in Amritsar. Learn cybersecurity fundamentals, networking, Linux, vulnerability assessment, web security, ethical hacking concepts and industry-relevant security tools through structured learning and practical exposure. Whether you are a 12th-pass student, graduate, fresher, IT learner or working professional, you can explore the program and understand how ethical hacking skills can fit into your long-term IT career.",
       /* The brief's "Course Details" block, row for row. */
       facts: [
         "Course: Ethical Hacking Training",
-        "Duration: Contact Techcadd for the current batch duration",
+        "Duration: Contact techcadd for the current batch duration",
         "Mode: Classroom / Practical Training",
-        "Centre: Techcadd, Amritsar",
+        "Centre: techcadd, Amritsar",
         "Level: Beginner to Intermediate",
         "Suitable For: Students, Graduates, Freshers & IT Professionals",
       ],
@@ -11023,7 +11023,7 @@ const ethicalHacking: CourseOverride = {
       ],
       formTitle: "Request Course Information",
       formNote:
-        "Fill in your details and the Techcadd team can contact you with the latest information about the course, upcoming batches and enrolment process.",
+        "Fill in your details and the techcadd team can contact you with the latest information about the course, upcoming batches and enrolment process.",
       submitLabel: "Speak With a Course Counsellor",
       placeholders: {
         name: "Name",
@@ -11040,7 +11040,7 @@ const ethicalHacking: CourseOverride = {
     demo: {
       eyebrow: "Get a callback",
       heading: "Want to Know More About the Training?",
-      body: "Submit your enquiry and speak with the Techcadd team about the curriculum, practical training, course duration, batch availability and admission process.",
+      body: "Submit your enquiry and speak with the techcadd team about the curriculum, practical training, course duration, batch availability and admission process.",
       action: "Speak With a Course Counsellor",
       note: "No pressure to enrol. Get the course information you need, understand whether ethical hacking is suitable for your career goals, and then make an informed decision.",
     },
@@ -11048,7 +11048,7 @@ const ethicalHacking: CourseOverride = {
     /* Title, description and the keyword clusters from the brief's keyword and
        GEO strategy report. */
     seo: {
-      title: "Ethical Hacking Course in Amritsar | Techcadd",
+      title: "Ethical Hacking Course in Amritsar | techcadd",
       description:
         "Learn ethical hacking in Amritsar with practical cybersecurity training covering networking, Linux, vulnerability assessment, web security and ethical hacking tools.",
       keywords: [
@@ -11111,21 +11111,21 @@ const ethicalHacking: CourseOverride = {
 const generativeAi: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       headline: "Generative AI Training Course in",
       accent: "Amritsar",
       tagline:
         "A job-oriented, practical Generative AI course — AI tools, prompt engineering, AI-powered content creation, image generation, productivity applications and automation.",
       chips: ["Classroom & online", "Beginner-friendly", "Project-based"],
-      image: "/images/courses/generative-ai.png",
+      image: "/images/courses/generative-ai.webp",
     },
 
     overview: {
       heading: "Generative AI Training in Amritsar",
       paragraphs: [
-        "Looking for the best Generative AI Training Course in Amritsar? Techcadd offers a job-oriented and practical Generative AI course designed for students, graduates, working professionals, entrepreneurs, content creators, and AI enthusiasts across Amritsar — including learners from GNDU, Khalsa College, DAV College, and other nearby institutes.",
+        "Looking for the best Generative AI Training Course in Amritsar? techcadd offers a job-oriented and practical Generative AI course designed for students, graduates, working professionals, entrepreneurs, content creators, and AI enthusiasts across Amritsar — including learners from GNDU, Khalsa College, DAV College, and other nearby institutes.",
         "This Generative AI course in Amritsar covers the fundamentals of Generative AI, AI tools, prompt engineering, AI-powered content creation, image generation, productivity applications, automation, and real-world AI use cases. Whether you're a complete beginner or someone who already has experience with AI tools, this course is structured to help you develop practical, industry-relevant skills.",
-        "At Techcadd, training goes beyond theory. Students work on practical assignments and real-world projects, receive doubt-clearing support, and get career guidance to help them apply Generative AI skills in technology, digital marketing, content creation, business, and other professional fields.",
+        "At techcadd, training goes beyond theory. Students work on practical assignments and real-world projects, receive doubt-clearing support, and get career guidance to help them apply Generative AI skills in technology, digital marketing, content creation, business, and other professional fields.",
         "If you're searching for a trusted Generative AI training institute in Amritsar that combines practical learning, mentor support, and career-oriented training, this course is designed for you.",
       ],
       checks: [
@@ -11144,7 +11144,7 @@ const generativeAi: CourseOverride = {
     eligibility: {
       heading: "Who Can Do This Course",
       intro:
-        "One of the most common questions students ask before enrolling is simple: \"Am I eligible for this Generative AI course?\" The honest answer — if you're curious about Artificial Intelligence and willing to practice, this Generative AI Training Course in Amritsar can be a suitable starting point. Techcadd's program is designed to be accessible to beginners while also providing practical applications for learners who already have some experience with AI tools.",
+        "One of the most common questions students ask before enrolling is simple: \"Am I eligible for this Generative AI course?\" The honest answer — if you're curious about Artificial Intelligence and willing to practice, this Generative AI Training Course in Amritsar can be a suitable starting point. techcadd's program is designed to be accessible to beginners while also providing practical applications for learners who already have some experience with AI tools.",
       criteria: [
         {
           label: "12th Pass Students",
@@ -11194,7 +11194,7 @@ const generativeAi: CourseOverride = {
     whyChoose: {
       heading: "Why Choose This",
       accent: "Generative AI Training Program?",
-      body: "With so many institutes and online platforms offering AI courses, it's fair to ask what makes a program worth your time and investment. Techcadd's Generative AI Training course in Amritsar focuses on practical skills and real-world applications rather than theory alone.",
+      body: "With so many institutes and online platforms offering AI courses, it's fair to ask what makes a program worth your time and investment. techcadd's Generative AI Training course in Amritsar focuses on practical skills and real-world applications rather than theory alone.",
       reasons: [
         {
           title: "Practical, Project-Based Learning",
@@ -11214,7 +11214,7 @@ const generativeAi: CourseOverride = {
         },
         {
           title: "Doubt-Clearing & Mentor Support",
-          body: "Learning new AI technologies can involve confusion and experimentation. Techcadd's trainers provide support to help students understand concepts, work through practical exercises, and clarify their doubts.",
+          body: "Learning new AI technologies can involve confusion and experimentation. techcadd's trainers provide support to help students understand concepts, work through practical exercises, and clarify their doubts.",
         },
         {
           title: "Flexible Batch Timings",
@@ -11233,16 +11233,16 @@ const generativeAi: CourseOverride = {
 
     whyChooseAlt: {
       heading: "Why Learn Generative AI",
-      accent: "at Techcadd, Amritsar?",
-      body: "Choosing where to learn Generative AI matters just as much as choosing what to learn. Here's what makes Techcadd's approach to Generative AI Training in Amritsar focused on practical learning.",
+      accent: "at techcadd, Amritsar?",
+      body: "Choosing where to learn Generative AI matters just as much as choosing what to learn. Here's what makes techcadd's approach to Generative AI Training in Amritsar focused on practical learning.",
       reasons: [
         {
           title: "Experienced, Industry-Aware Trainers",
-          body: "Techcadd's trainers focus on practical applications rather than simply teaching from a fixed theoretical syllabus. Students can learn how AI tools are used in modern professional workflows and how to approach AI-based problem solving.",
+          body: "techcadd's trainers focus on practical applications rather than simply teaching from a fixed theoretical syllabus. Students can learn how AI tools are used in modern professional workflows and how to approach AI-based problem solving.",
         },
         {
           title: "Training Students in Amritsar",
-          body: "Techcadd has experience training students from different educational and professional backgrounds across Amritsar. This allows the training approach to accommodate beginners as well as learners who already have some exposure to AI tools.",
+          body: "techcadd has experience training students from different educational and professional backgrounds across Amritsar. This allows the training approach to accommodate beginners as well as learners who already have some exposure to AI tools.",
         },
         {
           title: "Hands-On, Project-Driven Teaching Style",
@@ -11266,7 +11266,7 @@ const generativeAi: CourseOverride = {
         },
         {
           title: "Local, Accessible, and Student-Focused",
-          body: "Being based in Amritsar allows Techcadd to serve students from the local education and professional ecosystem while providing practical AI training close to home.",
+          body: "Being based in Amritsar allows techcadd to serve students from the local education and professional ecosystem while providing practical AI training close to home.",
         },
       ],
     },
@@ -11274,7 +11274,7 @@ const generativeAi: CourseOverride = {
     /* The brief's twelve FAQs, in its order. */
     faqs: [
       {
-        q: "Is prior AI knowledge required to join the Generative AI Training course at Techcadd, Amritsar?",
+        q: "Is prior AI knowledge required to join the Generative AI Training course at techcadd, Amritsar?",
         a: "No. The course can be started by beginners. The training introduces Generative AI concepts from the fundamentals and gradually moves toward practical applications.",
       },
       {
@@ -11287,15 +11287,15 @@ const generativeAi: CourseOverride = {
       },
       {
         q: "What is the duration of the Generative AI Training course in Amritsar?",
-        a: "The exact duration depends on the selected batch and course structure. Regular and flexible learning options can be discussed with the Techcadd Amritsar centre at the time of enrollment.",
+        a: "The exact duration depends on the selected batch and course structure. Regular and flexible learning options can be discussed with the techcadd Amritsar centre at the time of enrollment.",
       },
       {
-        q: "Does Techcadd offer online and offline Generative AI classes?",
+        q: "Does techcadd offer online and offline Generative AI classes?",
         a: "Training options can include classroom learning at the Amritsar centre as well as online learning options for students who require remote access.",
       },
       {
         q: "Will I receive a certificate after completing the course?",
-        a: "Students completing the applicable training program can receive a course completion certificate. The exact certification details should be confirmed with the Techcadd Amritsar centre.",
+        a: "Students completing the applicable training program can receive a course completion certificate. The exact certification details should be confirmed with the techcadd Amritsar centre.",
       },
       {
         q: "Does the course include practical projects?",
@@ -11318,8 +11318,8 @@ const generativeAi: CourseOverride = {
         a: "Generative AI can be a valuable additional skill for people moving toward technology, digital marketing, content, business, automation, and other AI-enabled roles. Career outcomes depend on the learner's overall skills, experience, portfolio, and specialization.",
       },
       {
-        q: "Where is Techcadd's Generative AI training centre located?",
-        a: "Techcadd provides Generative AI training for students and professionals in Amritsar, Punjab. Exact centre address and directions should be confirmed with Techcadd at the time of enquiry.",
+        q: "Where is techcadd's Generative AI training centre located?",
+        a: "techcadd provides Generative AI training for students and professionals in Amritsar, Punjab. Exact centre address and directions should be confirmed with techcadd at the time of enquiry.",
       },
     ],
 
@@ -11329,12 +11329,12 @@ const generativeAi: CourseOverride = {
       eyebrow: "Start your Generative AI career journey — right here in Amritsar",
       heading: "Stop Using AI Only for Basic Questions.",
       accent: "Learn to Use It Strategically.",
-      body: "Learn how to use Generative AI strategically — with practical training, real projects, mentor support, and career-focused guidance at Techcadd, Amritsar.",
+      body: "Learn how to use Generative AI strategically — with practical training, real projects, mentor support, and career-focused guidance at techcadd, Amritsar.",
       facts: [
         "Course: Generative AI Training Course",
         "Duration: Flexible / Batch Dependent",
         "Mode: Classroom & Online",
-        "Location: Techcadd, Amritsar",
+        "Location: techcadd, Amritsar",
         "Suitable For: Students, Graduates, Professionals, Entrepreneurs & Beginners",
       ],
       assurances: [
@@ -11345,7 +11345,7 @@ const generativeAi: CourseOverride = {
       ],
       formTitle: "Enquire Now",
       formNote:
-        "Not ready to fill out a form yet? Leave your contact details and a Techcadd counsellor can help answer your questions about the course, eligibility, duration, batches, and learning options.",
+        "Not ready to fill out a form yet? Leave your contact details and a techcadd counsellor can help answer your questions about the course, eligibility, duration, batches, and learning options.",
       submitLabel: "Book My Free Counselling Call",
       placeholders: {
         name: "Enter your name",
@@ -11362,15 +11362,15 @@ const generativeAi: CourseOverride = {
     demo: {
       eyebrow: "Prefer to talk first?",
       heading: "Request a Callback",
-      body: "Not ready to fill out a form yet? Leave your contact details and a Techcadd counsellor can help answer your questions about the course, eligibility, duration, batches, and learning options.",
+      body: "Not ready to fill out a form yet? Leave your contact details and a techcadd counsellor can help answer your questions about the course, eligibility, duration, batches, and learning options.",
       action: "Request a Callback",
       note: "No spam calls · Course guidance · Talk to a trainer or counsellor.",
     },
 
     seo: {
-      title: "Generative AI Training Course in Amritsar | Techcadd",
+      title: "Generative AI Training Course in Amritsar | techcadd",
       description:
-        "Learn Generative AI in Amritsar with practical training, prompt engineering, AI tools, projects, and career-focused guidance at Techcadd.",
+        "Learn Generative AI in Amritsar with practical training, prompt engineering, AI tools, projects, and career-focused guidance at techcadd.",
       keywords: [
         "Generative AI Training course Amritsar",
         "Generative AI course in Amritsar",
@@ -11427,21 +11427,21 @@ const generativeAi: CourseOverride = {
 const promptEngineering: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       headline: "Prompt Engineering Training Course in",
       accent: "Amritsar",
       tagline:
         "Learn to write clear, structured, effective prompts — prompt design, role and few-shot prompting, context engineering, structured outputs, AI workflows and automation.",
       chips: ["Classroom & online", "Beginner to advanced", "Project-based"],
-      image: "/images/courses/generative-ai.png",
+      image: "/images/courses/generative-ai.webp",
     },
 
     overview: {
       heading: "Prompt Engineering Training Course in Amritsar",
       paragraphs: [
-        "Looking for the best Prompt Engineering Training Course in Amritsar? Techcadd offers a practical, job-oriented Prompt Engineering course designed for students, graduates, working professionals, content creators, developers, marketers, and anyone who wants to learn how to work effectively with modern AI tools.",
+        "Looking for the best Prompt Engineering Training Course in Amritsar? techcadd offers a practical, job-oriented Prompt Engineering course designed for students, graduates, working professionals, content creators, developers, marketers, and anyone who wants to learn how to work effectively with modern AI tools.",
         "This Prompt Engineering course in Amritsar focuses on teaching you how to write clear, structured, and effective prompts for AI systems and large language models. You'll learn prompt design techniques, AI-assisted workflows, role prompting, few-shot prompting, context engineering basics, prompt testing, AI content generation, automation concepts, and practical applications across different industries.",
-        "At Techcadd, the focus goes beyond theory. Students work on practical exercises, real-world use cases, AI tools, prompt-building tasks, and project-based assignments. Doubt-clearing support, mentor guidance, interview preparation, and placement assistance help learners turn their AI knowledge into practical career skills.",
+        "At techcadd, the focus goes beyond theory. Students work on practical exercises, real-world use cases, AI tools, prompt-building tasks, and project-based assignments. Doubt-clearing support, mentor guidance, interview preparation, and placement assistance help learners turn their AI knowledge into practical career skills.",
         "Whether you're a complete beginner or already using ChatGPT and other AI tools, this Prompt Engineering Training in Amritsar is structured to help you move from basic AI usage to professional-level prompt creation.",
       ],
       checks: [
@@ -11498,7 +11498,7 @@ const promptEngineering: CourseOverride = {
         {
           label: "No Prior AI Experience Required",
           detail:
-            "You don't need previous Prompt Engineering experience to join Techcadd's training program in Amritsar. The course starts with the fundamentals and gradually introduces advanced prompting concepts through practical examples and exercises. The training is suitable for both offline classroom learners in Amritsar and students who prefer online learning.",
+            "You don't need previous Prompt Engineering experience to join techcadd's training program in Amritsar. The course starts with the fundamentals and gradually introduces advanced prompting concepts through practical examples and exercises. The training is suitable for both offline classroom learners in Amritsar and students who prefer online learning.",
         },
       ],
     },
@@ -11530,7 +11530,7 @@ const promptEngineering: CourseOverride = {
         },
         {
           title: "Flexible Batch Timings",
-          body: "Techcadd offers flexible learning options for college students, job seekers, and working professionals who need to balance training with their existing schedules.",
+          body: "techcadd offers flexible learning options for college students, job seekers, and working professionals who need to balance training with their existing schedules.",
         },
         {
           title: "Career and Placement Support",
@@ -11541,12 +11541,12 @@ const promptEngineering: CourseOverride = {
 
     whyChooseAlt: {
       heading: "Why Learn Prompt Engineering",
-      accent: "at Techcadd, Amritsar?",
-      body: "Choosing where to learn matters as much as what you learn. Here is what Techcadd brings to a Prompt Engineering programme.",
+      accent: "at techcadd, Amritsar?",
+      body: "Choosing where to learn matters as much as what you learn. Here is what techcadd brings to a Prompt Engineering programme.",
       reasons: [
         {
           title: "Industry-Relevant AI Training",
-          body: "Techcadd focuses on practical AI skills that learners can apply to real tasks rather than limiting the course to theoretical concepts.",
+          body: "techcadd focuses on practical AI skills that learners can apply to real tasks rather than limiting the course to theoretical concepts.",
         },
         {
           title: "Beginner-Friendly Trainers",
@@ -11635,7 +11635,7 @@ const promptEngineering: CourseOverride = {
     faqs: [
       {
         q: "Is prior AI or coding experience required for Prompt Engineering Training in Amritsar?",
-        a: "No. Techcadd's Prompt Engineering course is suitable for beginners. You can join even if you have never worked with AI tools professionally. The training starts with basic concepts and gradually introduces practical prompting techniques and real-world AI applications.",
+        a: "No. techcadd's Prompt Engineering course is suitable for beginners. You can join even if you have never worked with AI tools professionally. The training starts with basic concepts and gradually introduces practical prompting techniques and real-world AI applications.",
       },
       {
         q: "Who can join a Prompt Engineering course in Amritsar?",
@@ -11647,15 +11647,15 @@ const promptEngineering: CourseOverride = {
       },
       {
         q: "What is the duration of the Prompt Engineering Training course?",
-        a: "The course duration can vary depending on the selected batch and training format. Techcadd offers regular and flexible learning options, with the exact duration confirmed during enrollment or counselling.",
+        a: "The course duration can vary depending on the selected batch and training format. techcadd offers regular and flexible learning options, with the exact duration confirmed during enrollment or counselling.",
       },
       {
-        q: "Does Techcadd offer online and offline Prompt Engineering classes?",
-        a: "Yes. Techcadd provides flexible learning options, including classroom training in Amritsar and online sessions for learners who prefer remote access.",
+        q: "Does techcadd offer online and offline Prompt Engineering classes?",
+        a: "Yes. techcadd provides flexible learning options, including classroom training in Amritsar and online sessions for learners who prefer remote access.",
       },
       {
         q: "Will I receive a certificate after completing the course?",
-        a: "Students who successfully complete the applicable Techcadd training program can receive a course completion certificate. Certificate details should be confirmed with the Amritsar centre before enrollment.",
+        a: "Students who successfully complete the applicable techcadd training program can receive a course completion certificate. Certificate details should be confirmed with the Amritsar centre before enrollment.",
       },
       {
         q: "Is Prompt Engineering useful for non-technical students?",
@@ -11667,19 +11667,19 @@ const promptEngineering: CourseOverride = {
       },
       {
         q: "What AI tools will I learn?",
-        a: "Training may include practical exposure to popular generative AI and productivity tools. The exact tools covered can change as AI platforms evolve, so students should confirm the current tool list with Techcadd before enrollment.",
+        a: "Training may include practical exposure to popular generative AI and productivity tools. The exact tools covered can change as AI platforms evolve, so students should confirm the current tool list with techcadd before enrollment.",
       },
       {
         q: "Is Prompt Engineering a good career option?",
         a: "Prompt Engineering can be a valuable skill, but it is strongest when combined with domain expertise such as marketing, programming, data, business, content, or automation. The course can help learners build practical AI skills that complement their existing career profile.",
       },
       {
-        q: "Does Techcadd provide placement assistance?",
-        a: "Techcadd provides career-oriented support such as resume guidance, interview preparation, and placement assistance, subject to the terms of the training program. Students should confirm the current placement support offered for the Prompt Engineering course.",
+        q: "Does techcadd provide placement assistance?",
+        a: "techcadd provides career-oriented support such as resume guidance, interview preparation, and placement assistance, subject to the terms of the training program. Students should confirm the current placement support offered for the Prompt Engineering course.",
       },
       {
         q: "Where is Prompt Engineering Training available in Amritsar?",
-        a: "Techcadd provides Prompt Engineering training for learners in Amritsar, with classroom and online learning options. Students from nearby locations such as Tarn Taran, Batala, and Ajnala can also enquire about available batches and centre details.",
+        a: "techcadd provides Prompt Engineering training for learners in Amritsar, with classroom and online learning options. Students from nearby locations such as Tarn Taran, Batala, and Ajnala can also enquire about available batches and centre details.",
       },
     ],
 
@@ -11689,7 +11689,7 @@ const promptEngineering: CourseOverride = {
       eyebrow: "Start your AI career journey in Amritsar",
       heading: "Don't Just Use AI Occasionally —",
       accent: "Learn How to Use It Strategically.",
-      body: "Join Techcadd's Prompt Engineering Training Course in Amritsar and develop practical skills in prompt creation, generative AI, AI-assisted productivity, content generation, automation concepts, and real-world AI workflows.",
+      body: "Join techcadd's Prompt Engineering Training Course in Amritsar and develop practical skills in prompt creation, generative AI, AI-assisted productivity, content generation, automation concepts, and real-world AI workflows.",
       facts: [
         "Course: Prompt Engineering Training Course",
         "Location: Amritsar, Punjab",
@@ -11706,7 +11706,7 @@ const promptEngineering: CourseOverride = {
       ],
       formTitle: "Enquire Now",
       formNote:
-        "Request a callback from a Techcadd counsellor to discuss the course, eligibility, batch timings, learning mode, fees, and career options.",
+        "Request a callback from a techcadd counsellor to discuss the course, eligibility, batch timings, learning mode, fees, and career options.",
       submitLabel: "Book My Free Counselling Call",
       placeholders: {
         name: "Enter your name",
@@ -11723,15 +11723,15 @@ const promptEngineering: CourseOverride = {
     demo: {
       eyebrow: "Prefer to talk first?",
       heading: "Request a Callback",
-      body: "Request a callback from a Techcadd counsellor to discuss the course, eligibility, batch timings, learning mode, fees, and career options.",
+      body: "Request a callback from a techcadd counsellor to discuss the course, eligibility, batch timings, learning mode, fees, and career options.",
       action: "Request a Callback",
       note: "No spam calls · Speak with a real counsellor · Classroom and online learning options.",
     },
 
     seo: {
-      title: "Prompt Engineering Training Course in Amritsar | Techcadd",
+      title: "Prompt Engineering Training Course in Amritsar | techcadd",
       description:
-        "Learn Prompt Engineering in Amritsar with Techcadd. Beginner-friendly AI training, practical projects, flexible batches and career support.",
+        "Learn Prompt Engineering in Amritsar with techcadd. Beginner-friendly AI training, practical projects, flexible batches and career support.",
       keywords: [
         "Prompt Engineering Training course Amritsar",
         "Prompt Engineering course in Amritsar",
@@ -11789,22 +11789,22 @@ const promptEngineering: CourseOverride = {
 const chatgptAiTools: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       headline: "ChatGPT & AI Tools Training in",
       accent: "Amritsar",
       tagline:
         "Practical AI for real work — ChatGPT, prompt engineering, content creation, research, presentations, image generation, marketing, business and productivity.",
       chips: ["Classroom & online", "Beginner to practical", "No prior AI experience"],
-      image: "/images/courses/artificial-intelligence.png",
+      image: "/images/courses/artificial-intelligence.webp",
     },
 
     overview: {
       heading: "ChatGPT & AI Tools Training in Amritsar – Overview",
       paragraphs: [
-        "Looking for the best ChatGPT & AI Tools Training Course in Amritsar? Techcadd offers practical, career-focused training designed for students, graduates, working professionals, business owners, freelancers, content creators, and anyone who wants to learn how to use modern Artificial Intelligence tools effectively.",
+        "Looking for the best ChatGPT & AI Tools Training Course in Amritsar? techcadd offers practical, career-focused training designed for students, graduates, working professionals, business owners, freelancers, content creators, and anyone who wants to learn how to use modern Artificial Intelligence tools effectively.",
         "This ChatGPT & AI Tools course in Amritsar focuses on practical use rather than complicated theory. Students learn how to use ChatGPT and other AI tools for content creation, research, productivity, presentations, image generation, marketing, business tasks, document work, brainstorming, and everyday professional activities.",
         "The training also introduces Prompt Engineering, helping learners understand how to write clear and effective prompts to get better results from AI tools.",
-        "At Techcadd, learners get practical activities, real-world examples, AI-based projects, doubt-clearing support, and guidance on using AI tools efficiently in academic, professional, and business environments.",
+        "At techcadd, learners get practical activities, real-world examples, AI-based projects, doubt-clearing support, and guidance on using AI tools efficiently in academic, professional, and business environments.",
         "If you're searching for ChatGPT training in Amritsar or an AI Tools training institute in Amritsar, this program is designed to help you build practical AI skills from the basics.",
       ],
       checks: [
@@ -11903,8 +11903,8 @@ const chatgptAiTools: CourseOverride = {
 
     whyChooseAlt: {
       heading: "Why Learn ChatGPT & AI Tools",
-      accent: "at Techcadd, Amritsar?",
-      body: "What Techcadd brings to a practical AI tools programme, beyond the syllabus itself.",
+      accent: "at techcadd, Amritsar?",
+      body: "What techcadd brings to a practical AI tools programme, beyond the syllabus itself.",
       reasons: [
         {
           title: "Practical, Industry-Relevant Learning",
@@ -11936,7 +11936,7 @@ const chatgptAiTools: CourseOverride = {
         },
         {
           title: "AI Tools Covered",
-          body: "Depending on the current course batch, training can introduce learners to ChatGPT, Generative AI tools, AI image-generation tools, AI presentation tools, AI writing assistants, AI research tools, AI productivity tools, AI design tools, AI automation platforms and AI-powered business tools. Tool availability and specific platforms can change over time, so the exact tool list should be confirmed with the current Techcadd Amritsar batch.",
+          body: "Depending on the current course batch, training can introduce learners to ChatGPT, Generative AI tools, AI image-generation tools, AI presentation tools, AI writing assistants, AI research tools, AI productivity tools, AI design tools, AI automation platforms and AI-powered business tools. Tool availability and specific platforms can change over time, so the exact tool list should be confirmed with the current techcadd Amritsar batch.",
         },
       ],
     },
@@ -12041,7 +12041,7 @@ const chatgptAiTools: CourseOverride = {
       },
       {
         q: "Where is ChatGPT & AI Tools Training available in Amritsar?",
-        a: "Techcadd provides technology training for learners in Amritsar and nearby areas. Students should contact the centre to confirm the current training location, batch schedule, and available learning mode.",
+        a: "techcadd provides technology training for learners in Amritsar and nearby areas. Students should contact the centre to confirm the current training location, batch schedule, and available learning mode.",
       },
     ],
 
@@ -12066,7 +12066,7 @@ const chatgptAiTools: CourseOverride = {
       ],
       formTitle: "Enquire Now",
       formNote:
-        "Want to know more before joining? Submit your details and a Techcadd counsellor can contact you regarding the current ChatGPT & AI Tools Training batches in Amritsar.",
+        "Want to know more before joining? Submit your details and a techcadd counsellor can contact you regarding the current ChatGPT & AI Tools Training batches in Amritsar.",
       submitLabel: "Book My Free Counselling Call",
       placeholders: {
         name: "Enter your name",
@@ -12083,13 +12083,13 @@ const chatgptAiTools: CourseOverride = {
     demo: {
       eyebrow: "Request a callback",
       heading: "Want to Know More Before Joining?",
-      body: "Submit your details and a Techcadd counsellor can contact you regarding the current ChatGPT & AI Tools Training batches in Amritsar.",
+      body: "Submit your details and a techcadd counsellor can contact you regarding the current ChatGPT & AI Tools Training batches in Amritsar.",
       action: "Request a Callback",
       note: "Tool availability and specific platforms can change over time — confirm the current tool list with the Amritsar centre.",
     },
 
     seo: {
-      title: "ChatGPT & AI Tools Training in Amritsar | Techcadd",
+      title: "ChatGPT & AI Tools Training in Amritsar | techcadd",
       description:
         "Learn ChatGPT, Prompt Engineering and AI tools in Amritsar with practical training for students, professionals, freelancers and businesses.",
       keywords: [
@@ -12147,23 +12147,23 @@ const chatgptAiTools: CourseOverride = {
 const agenticAi: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       headline: "Agentic AI Training Course in",
       accent: "Amritsar",
       tagline:
         "Beyond basic chatbot usage — AI systems that understand goals, plan tasks, use tools, call APIs, retrieve knowledge, maintain context and complete multi-step work.",
       chips: ["Classroom & online", "Beginner to advanced", "Practical & project-based"],
-      image: "/images/courses/generative-ai.png",
+      image: "/images/courses/generative-ai.webp",
     },
 
     overview: {
       heading: "Agentic AI Training in Amritsar",
       paragraphs: [
-        "Looking for a practical and career-focused Agentic AI Training Course in Amritsar? Techcadd offers job-oriented Agentic AI training for students, graduates, developers, working professionals, freelancers, entrepreneurs, and AI enthusiasts who want to learn how modern AI agents work and how they can be used to build intelligent, automated workflows.",
+        "Looking for a practical and career-focused Agentic AI Training Course in Amritsar? techcadd offers job-oriented Agentic AI training for students, graduates, developers, working professionals, freelancers, entrepreneurs, and AI enthusiasts who want to learn how modern AI agents work and how they can be used to build intelligent, automated workflows.",
         "The Agentic AI Course in Amritsar is designed to take learners beyond basic chatbot usage. You will learn how AI systems can understand goals, plan tasks, use external tools, access information, interact with APIs, maintain context, make decisions within defined workflows, and complete multi-step tasks.",
         "The training covers Generative AI, Large Language Models (LLMs), Prompt Engineering, AI Agents, Tool Calling, Function Calling, APIs, RAG, AI Automation, Agent Workflows, Multi-Agent Systems, Agent Evaluation, and practical AI application development.",
-        "At Techcadd, the focus is on practical learning. Students work on hands-on exercises, AI workflows, real-world use cases, technical assignments, and projects that help them understand how Agentic AI can be applied to software development, business automation, research, content, customer support, productivity, and other professional applications.",
-        "Whether you are completely new to Artificial Intelligence or already have experience with Python, software development, or Generative AI, Techcadd's Agentic AI Training in Amritsar provides a structured path to develop practical AI skills.",
+        "At techcadd, the focus is on practical learning. Students work on hands-on exercises, AI workflows, real-world use cases, technical assignments, and projects that help them understand how Agentic AI can be applied to software development, business automation, research, content, customer support, productivity, and other professional applications.",
+        "Whether you are completely new to Artificial Intelligence or already have experience with Python, software development, or Generative AI, techcadd's Agentic AI Training in Amritsar provides a structured path to develop practical AI skills.",
       ],
       /* The extractable facts the brief's GEO note asks the opening to state. */
       checks: [
@@ -12230,7 +12230,7 @@ const agenticAi: CourseOverride = {
         {
           label: "No Prior Agentic AI Experience Required",
           detail:
-            "You don't need previous Agentic AI experience to begin learning. Techcadd's Agentic AI Training Course in Amritsar can start with the fundamentals of Generative AI and Large Language Models before progressing into more advanced concepts. Learners with programming experience can go deeper into technical implementation, while beginners can first understand how agentic systems work and how they are applied.",
+            "You don't need previous Agentic AI experience to begin learning. techcadd's Agentic AI Training Course in Amritsar can start with the fundamentals of Generative AI and Large Language Models before progressing into more advanced concepts. Learners with programming experience can go deeper into technical implementation, while beginners can first understand how agentic systems work and how they are applied.",
         },
       ],
     },
@@ -12238,7 +12238,7 @@ const agenticAi: CourseOverride = {
     whyChoose: {
       heading: "Why Choose This",
       accent: "Agentic AI Training Program?",
-      body: "With the rapid growth of Generative AI, simply knowing how to use a chatbot is no longer the only useful AI skill. Organizations are increasingly exploring AI systems that can work with tools, data, applications, and automated workflows. Techcadd's Agentic AI training focuses on practical understanding.",
+      body: "With the rapid growth of Generative AI, simply knowing how to use a chatbot is no longer the only useful AI skill. Organizations are increasingly exploring AI systems that can work with tools, data, applications, and automated workflows. techcadd's Agentic AI training focuses on practical understanding.",
       reasons: [
         {
           title: "Practical, Project-Based Learning",
@@ -12254,7 +12254,7 @@ const agenticAi: CourseOverride = {
         },
         {
           title: "Hands-On AI Tools",
-          body: "Students get practical exposure to AI platforms and development technologies relevant to Agentic AI. Because the AI ecosystem changes quickly, the exact platforms and frameworks covered should be confirmed with Techcadd for the current batch.",
+          body: "Students get practical exposure to AI platforms and development technologies relevant to Agentic AI. Because the AI ecosystem changes quickly, the exact platforms and frameworks covered should be confirmed with techcadd for the current batch.",
         },
         {
           title: "Mentor & Doubt-Clearing Support",
@@ -12262,7 +12262,7 @@ const agenticAi: CourseOverride = {
         },
         {
           title: "Flexible Batch Timings",
-          body: "Techcadd offers learning options designed to accommodate students, job seekers, developers, and working professionals. Learners can enquire about available weekday, weekend, and evening batches.",
+          body: "techcadd offers learning options designed to accommodate students, job seekers, developers, and working professionals. Learners can enquire about available weekday, weekend, and evening batches.",
         },
         {
           title: "Career-Focused Learning",
@@ -12273,12 +12273,12 @@ const agenticAi: CourseOverride = {
 
     whyChooseAlt: {
       heading: "Why Learn Agentic AI",
-      accent: "at Techcadd, Amritsar?",
+      accent: "at techcadd, Amritsar?",
       body: "Choosing the right training environment is important when learning an emerging technology.",
       reasons: [
         {
           title: "Practical AI Training",
-          body: "Techcadd focuses on applying AI concepts to practical tasks rather than limiting learning to theory.",
+          body: "techcadd focuses on applying AI concepts to practical tasks rather than limiting learning to theory.",
         },
         {
           title: "Structured Learning Path",
@@ -12302,11 +12302,11 @@ const agenticAi: CourseOverride = {
         },
         {
           title: "Career-Oriented Approach",
-          body: "Techcadd focuses on helping learners understand how their AI skills can be positioned for jobs, internships, projects, freelancing, or professional upskilling. Potential career directions include Agentic AI Developer, Generative AI Developer, AI Application Developer, LLM Application Developer, AI Automation Developer, AI Engineer, AI Solutions Developer, AI Integration Developer and AI Workflow Developer — strongest when Agentic AI skills are combined with another technical or domain skill.",
+          body: "techcadd focuses on helping learners understand how their AI skills can be positioned for jobs, internships, projects, freelancing, or professional upskilling. Potential career directions include Agentic AI Developer, Generative AI Developer, AI Application Developer, LLM Application Developer, AI Automation Developer, AI Engineer, AI Solutions Developer, AI Integration Developer and AI Workflow Developer — strongest when Agentic AI skills are combined with another technical or domain skill.",
         },
         {
           title: "Local Training in Amritsar",
-          body: "Students don't necessarily need to relocate to another city to access AI training. Techcadd's Amritsar training is accessible to learners from the city and nearby areas such as Tarn Taran, Batala, and Ajnala.",
+          body: "Students don't necessarily need to relocate to another city to access AI training. techcadd's Amritsar training is accessible to learners from the city and nearby areas such as Tarn Taran, Batala, and Ajnala.",
         },
       ],
     },
@@ -12314,7 +12314,7 @@ const agenticAi: CourseOverride = {
     faqs: [
       {
         q: "What is Agentic AI Training in Amritsar?",
-        a: "Agentic AI Training teaches learners how to understand and build AI systems that can perform multi-step tasks using LLMs, tools, APIs, external information, memory, workflows, and defined actions. Techcadd's Agentic AI course in Amritsar focuses on practical concepts, projects, automation, and AI application development.",
+        a: "Agentic AI Training teaches learners how to understand and build AI systems that can perform multi-step tasks using LLMs, tools, APIs, external information, memory, workflows, and defined actions. techcadd's Agentic AI course in Amritsar focuses on practical concepts, projects, automation, and AI application development.",
       },
       {
         q: "Who can join an Agentic AI course in Amritsar?",
@@ -12341,8 +12341,8 @@ const agenticAi: CourseOverride = {
         a: "Understanding Agentic AI does not always require coding. However, developing advanced AI agents generally benefits from programming knowledge. Python, APIs, databases, application development, and automation skills can help learners build more capable technical solutions.",
       },
       {
-        q: "Does Techcadd offer online and offline Agentic AI classes?",
-        a: "Techcadd offers flexible learning options for students who prefer classroom training in Amritsar as well as learners who need online access. Current batch schedules and availability should be confirmed with the Techcadd Amritsar centre.",
+        q: "Does techcadd offer online and offline Agentic AI classes?",
+        a: "techcadd offers flexible learning options for students who prefer classroom training in Amritsar as well as learners who need online access. Current batch schedules and availability should be confirmed with the techcadd Amritsar centre.",
       },
       {
         q: "What AI tools and frameworks will I learn?",
@@ -12381,16 +12381,16 @@ const agenticAi: CourseOverride = {
         a: "Agentic AI can be used to design workflows that automate or assist with defined business tasks. The level of automation depends on the application, available tools, permissions, reliability requirements, and human oversight.",
       },
       {
-        q: "Does Techcadd provide placement assistance?",
-        a: "Techcadd provides career-oriented support such as resume guidance, interview preparation, project presentation, and placement assistance, subject to the terms of the applicable training program. Students should confirm the current placement support before enrollment.",
+        q: "Does techcadd provide placement assistance?",
+        a: "techcadd provides career-oriented support such as resume guidance, interview preparation, project presentation, and placement assistance, subject to the terms of the applicable training program. Students should confirm the current placement support before enrollment.",
       },
       {
         q: "Will I receive a certificate?",
-        a: "Students who successfully complete the applicable Techcadd training program may receive a course completion certificate. Certificate terms should be confirmed with the Amritsar centre before enrollment.",
+        a: "Students who successfully complete the applicable techcadd training program may receive a course completion certificate. Certificate terms should be confirmed with the Amritsar centre before enrollment.",
       },
       {
         q: "Where is Agentic AI Training available in Amritsar?",
-        a: "Techcadd provides Agentic AI training for learners in Amritsar through available classroom and online options. Students from nearby areas including Tarn Taran, Batala, and Ajnala can enquire about current batches and centre details.",
+        a: "techcadd provides Agentic AI training for learners in Amritsar through available classroom and online options. Students from nearby areas including Tarn Taran, Batala, and Ajnala can enquire about current batches and centre details.",
       },
     ],
 
@@ -12400,7 +12400,7 @@ const agenticAi: CourseOverride = {
       eyebrow: "Start your Agentic AI career journey in Amritsar",
       heading: "AI Is Moving Beyond Simple",
       accent: "Question-and-Answer Interactions",
-      body: "Modern AI applications can combine LLMs, tools, APIs, external data, memory, planning, automation, and workflows to perform increasingly complex tasks. Build your understanding of this emerging technology with Techcadd's Agentic AI Training Course in Amritsar.",
+      body: "Modern AI applications can combine LLMs, tools, APIs, external data, memory, planning, automation, and workflows to perform increasingly complex tasks. Build your understanding of this emerging technology with techcadd's Agentic AI Training Course in Amritsar.",
       facts: [
         "Course: Agentic AI Training Course",
         "Location: Amritsar, Punjab",
@@ -12418,7 +12418,7 @@ const agenticAi: CourseOverride = {
       ],
       formTitle: "Enquire Now",
       formNote:
-        "Interested in learning Agentic AI in Amritsar? Fill in your details to discuss the course with a Techcadd counsellor — eligibility, syllabus, fees, batch timings, projects, learning path and career opportunities.",
+        "Interested in learning Agentic AI in Amritsar? Fill in your details to discuss the course with a techcadd counsellor — eligibility, syllabus, fees, batch timings, projects, learning path and career opportunities.",
       submitLabel: "Book My Free Counselling Call",
       placeholders: {
         name: "Enter your name",
@@ -12441,9 +12441,9 @@ const agenticAi: CourseOverride = {
     },
 
     seo: {
-      title: "Agentic AI Training Course in Amritsar | Techcadd",
+      title: "Agentic AI Training Course in Amritsar | techcadd",
       description:
-        "Learn Agentic AI in Amritsar with Techcadd. Build practical skills in AI agents, LLMs, APIs, RAG, automation and intelligent AI workflows.",
+        "Learn Agentic AI in Amritsar with techcadd. Build practical skills in AI agents, LLMs, APIs, RAG, automation and intelligent AI workflows.",
       keywords: [
         "Agentic AI Training Course Amritsar",
         "Agentic AI course in Amritsar",
@@ -12498,22 +12498,22 @@ const agenticAi: CourseOverride = {
 const aiPoweredMarketing: CourseOverride = {
   course: {
     hero: {
-      eyebrow: "AI & Data · TechCadd Amritsar",
+      eyebrow: "AI & Data · techcadd Amritsar",
       headline: "AI-Powered Marketing Training in",
       accent: "Amritsar",
       tagline:
         "Modern digital marketing with intelligent, data-driven methods — SEO, social media, advertising, analytics, automation and AI-assisted marketing workflows.",
       chips: ["Classroom & online", "Beginner to professional", "Project-based"],
-      image: "/images/courses/digital-marketing.png",
+      image: "/images/courses/digital-marketing.webp",
     },
 
     overview: {
       heading: "AI-Powered Marketing Training in Amritsar – Overview",
       paragraphs: [
-        "Looking for the best AI-Powered Marketing Training Course in Amritsar? Techcadd offers a practical, career-focused marketing program designed for students, graduates, working professionals, business owners, freelancers, entrepreneurs, and aspiring digital marketers across Amritsar.",
+        "Looking for the best AI-Powered Marketing Training Course in Amritsar? techcadd offers a practical, career-focused marketing program designed for students, graduates, working professionals, business owners, freelancers, entrepreneurs, and aspiring digital marketers across Amritsar.",
         "This AI-Powered Marketing course in Amritsar combines modern digital marketing strategies with intelligent, data-driven marketing methods. Students learn how businesses can use Artificial Intelligence to improve marketing research, content strategy, customer targeting, campaign planning, lead generation, advertising, analytics, and marketing automation.",
         "The course focuses on practical marketing skills rather than theory alone. Learners work on real-world marketing scenarios, campaign planning, SEO activities, social media strategies, advertising concepts, analytics, and AI-assisted marketing workflows.",
-        "At Techcadd, training is designed around practical learning, projects, mentor guidance, doubt-clearing support, and career preparation so students can understand how modern marketing works in today's competitive digital environment.",
+        "At techcadd, training is designed around practical learning, projects, mentor guidance, doubt-clearing support, and career preparation so students can understand how modern marketing works in today's competitive digital environment.",
         "If you're searching for an AI-Powered Marketing training institute in Amritsar, this course is designed for learners who want to build modern marketing skills and understand how Artificial Intelligence is changing the digital marketing industry.",
       ],
       checks: [
@@ -12617,12 +12617,12 @@ const aiPoweredMarketing: CourseOverride = {
 
     whyChooseAlt: {
       heading: "Why Learn AI-Powered Marketing",
-      accent: "at Techcadd, Amritsar?",
+      accent: "at techcadd, Amritsar?",
       body: "Choosing the right institute matters when developing a professional marketing skill set.",
       reasons: [
         {
           title: "Experienced Marketing Trainers",
-          body: "Techcadd focuses on practical digital marketing concepts and real-world marketing applications so learners can understand how businesses approach online growth.",
+          body: "techcadd focuses on practical digital marketing concepts and real-world marketing applications so learners can understand how businesses approach online growth.",
         },
         {
           title: "Training for Students in Amritsar",
@@ -12764,7 +12764,7 @@ const aiPoweredMarketing: CourseOverride = {
       },
       {
         q: "Where is AI-Powered Marketing Training available in Amritsar?",
-        a: "Techcadd provides technology and digital-skills training for learners in Amritsar and nearby areas. Students should confirm the current centre location, batch timings, and available learning mode directly with the institute.",
+        a: "techcadd provides technology and digital-skills training for learners in Amritsar and nearby areas. Students should confirm the current centre location, batch timings, and available learning mode directly with the institute.",
       },
     ],
 
@@ -12774,7 +12774,7 @@ const aiPoweredMarketing: CourseOverride = {
       eyebrow: "Start your AI-powered marketing career in Amritsar",
       heading: "Build Practical Marketing Skills,",
       accent: "Powered by AI",
-      body: "Build practical skills in Digital Marketing, SEO, Social Media Marketing, Performance Marketing, Analytics, Automation, and AI-Powered Marketing through structured training at Techcadd, Amritsar.",
+      body: "Build practical skills in Digital Marketing, SEO, Social Media Marketing, Performance Marketing, Analytics, Automation, and AI-Powered Marketing through structured training at techcadd, Amritsar.",
       facts: [
         "Course: AI-Powered Marketing Training",
         "Location: Amritsar, Punjab",
@@ -12789,7 +12789,7 @@ const aiPoweredMarketing: CourseOverride = {
       ],
       formTitle: "Enquire Now",
       formNote:
-        "Want to learn more about AI-Powered Marketing Training in Amritsar? Submit your details and a Techcadd counsellor can contact you regarding the current course, batches, and learning options.",
+        "Want to learn more about AI-Powered Marketing Training in Amritsar? Submit your details and a techcadd counsellor can contact you regarding the current course, batches, and learning options.",
       submitLabel: "Book My Free Counselling Call",
       placeholders: {
         name: "Enter your name",
@@ -12806,13 +12806,13 @@ const aiPoweredMarketing: CourseOverride = {
     demo: {
       eyebrow: "Request a callback",
       heading: "Want to Learn More About the Course?",
-      body: "Submit your details and a Techcadd counsellor can contact you regarding the current AI-Powered Marketing course, batches, and learning options.",
+      body: "Submit your details and a techcadd counsellor can contact you regarding the current AI-Powered Marketing course, batches, and learning options.",
       action: "Request a Callback",
       note: "Confirm the current centre location, batch timings and available learning mode directly with the institute.",
     },
 
     seo: {
-      title: "AI-Powered Marketing Training in Amritsar | Techcadd",
+      title: "AI-Powered Marketing Training in Amritsar | techcadd",
       description:
         "Learn AI-Powered Digital Marketing in Amritsar with practical training in SEO, social media, advertising, analytics, automation and marketing strategy.",
       keywords: [

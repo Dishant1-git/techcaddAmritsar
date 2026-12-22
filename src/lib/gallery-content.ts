@@ -86,7 +86,7 @@ export const galleryHero = {
   eyebrow: "Gallery",
   headingLead: "A day here looks like",
   headingMuted: "screens, whiteboards and arguments.",
-  body: `Inside the labs, the project reviews, the seminar days and the evening a batch finally ships — TechCadd ${site.city}, without the stock photography.`,
+  body: `Inside the labs, the project reviews, the seminar days and the evening a batch finally ships — techcadd ${site.city}, without the stock photography.`,
   primaryCta: { label: "Plan a campus visit", href: "/contact" },
   secondaryCta: { label: "See the courses", href: "/courses" },
   stats: [

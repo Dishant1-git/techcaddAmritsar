@@ -35,7 +35,7 @@ export const faqHero = {
   eyebrow: "Frequently asked questions",
   headingLead: "Everything the admissions desk",
   headingMuted: "gets asked, answered here.",
-  body: `Straight answers about courses, fees, batches, projects and placement at TechCadd ${site.city} — including the questions most institutes prefer you asked in person.`,
+  body: `Straight answers about courses, fees, batches, projects and placement at techcadd ${site.city} — including the questions most institutes prefer you asked in person.`,
   searchHint: "Search by keyword — try “fees”, “placement” or “6 months”.",
   primaryCta: { label: "Ask a question", href: "/contact" },
   secondaryCta: { label: `Call ${site.phone}`, href: site.phoneHref },
@@ -51,7 +51,7 @@ const CATEGORY_SEEDS: FaqCategorySeed[] = [
     blurb: "What we teach, how deep it goes, and how current it is.",
     items: [
       {
-        q: "Which courses does TechCadd Amritsar run?",
+        q: "Which courses does techcadd Amritsar run?",
         a: "Programming and full-stack development, artificial intelligence and generative AI, data science and analytics, digital marketing, cyber security, and cloud and DevOps. Every programme has its full module list, tools and project brief published on its course page — open one before you speak to anyone.",
         popular: true,
       },
@@ -213,7 +213,7 @@ const CATEGORY_SEEDS: FaqCategorySeed[] = [
         a: "Portfolio and CV review, technical and HR mock interviews run against your own project, referrals into our hiring-partner network, and preparation for the specific companies you are interviewing with.",
       },
       {
-        q: "Which companies hire from TechCadd?",
+        q: "Which companies hire from techcadd?",
         a: "A standing network of companies across Punjab, Delhi NCR, Bengaluru and Pune interviews from our batches, in roles spanning software development, AI and machine learning, data analytics, digital marketing, cyber security, cloud and QA.",
       },
       {

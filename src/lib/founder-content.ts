@@ -9,7 +9,7 @@
 import { site } from "./content";
 
 const NAME = "Gourav Gupta";
-const ROLE = `Founder & Director, TechCadd ${site.city}`;
+const ROLE = `Founder & Director, techcadd ${site.city}`;
 const INITIALS = "GG";
 
 /* ------------------------------------------------------------------ hero */
@@ -30,8 +30,8 @@ export const founderProfile = {
   headingAccent: "capable and confident",
   headingTail: "with technology.",
   paragraphs: [
-    `Mr. ${NAME} founded TechCadd in ${site.city} in 2016 with a clear complaint: local training was teaching syllabi the industry had already moved past, and handing out certificates for work no employer would recognise.`,
-    "Under his leadership, TechCadd has expanded from a single classroom into a full training institute — practitioners in the classroom, live projects instead of demonstrations, and a curriculum answerable to the people doing the hiring.",
+    `Mr. ${NAME} founded techcadd in ${site.city} in 2016 with a clear complaint: local training was teaching syllabi the industry had already moved past, and handing out certificates for work no employer would recognise.`,
+    "Under his leadership, techcadd has expanded from a single classroom into a full training institute — practitioners in the classroom, live projects instead of demonstrations, and a curriculum answerable to the people doing the hiring.",
   ],
   name: NAME,
   role: ROLE,
@@ -115,7 +115,7 @@ export const founderBelief = {
 export const founderStory = {
   eyebrow: "Our founder story",
   heading: `From one classroom in ${site.city} to a growing name in Punjab`,
-  body: `A brief, honest account of how TechCadd got here — no invented milestones, just what actually changed each year.`,
+  body: `A brief, honest account of how techcadd got here — no invented milestones, just what actually changed each year.`,
   milestones: [
     {
       tag: "Before 2016",
@@ -124,7 +124,7 @@ export const founderStory = {
     },
     {
       tag: "2016",
-      title: `TechCadd opens in ${site.city}`,
+      title: `techcadd opens in ${site.city}`,
       body: "The institute started with a single classroom and one rule that has not moved since: every trainer still does the work they teach.",
     },
     {
@@ -134,7 +134,7 @@ export const founderStory = {
     },
   ],
   closingQuote:
-    "A certificate says you attended. A project someone can spec says you can do the work. We built TechCadd around the second.",
+    "A certificate says you attended. A project someone can spec says you can do the work. We built techcadd around the second.",
 };
 
 /* ------------------------------------------------------------------ legacy */
@@ -143,7 +143,7 @@ export const founderLegacy = {
   eyebrow: "A growing legacy",
   fromYear: "2016",
   toLabel: "Today",
-  body: "From a vision to make technology education more accessible, to today's focus on AI, automation, cloud, cyber security and industry-ready skills, TechCadd continues to evolve with the technology landscape.",
+  body: "From a vision to make technology education more accessible, to today's focus on AI, automation, cloud, cyber security and industry-ready skills, techcadd continues to evolve with the technology landscape.",
 };
 
 /* -------------------------------------------------------------------- team */

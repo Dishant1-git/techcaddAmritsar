@@ -16,6 +16,9 @@ const socialIcons = {
   youtube: Youtube,
 } as const;
 
+/* Profiles without a URL yet are left out rather than shown as dead links. */
+const socials = footer.socials.filter((social) => social.href);
+
 const touchIcons: Record<TouchPoint["icon"], typeof Building2> = {
   office: Building2,
   email: Mail,
@@ -273,12 +276,13 @@ export default function ContactInfo() {
                 })}
               </ul>
 
+              {socials.length > 0 && (
               <div className="mt-10 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
                 <span className="text-sm font-semibold text-ink">
                   Follow our social media
                 </span>
                 <ul className="flex items-center gap-3">
-                  {footer.socials.map((social) => {
+                  {socials.map((social) => {
                     const Icon = socialIcons[social.icon as keyof typeof socialIcons];
                     return (
                       <li key={social.label}>
@@ -294,6 +298,7 @@ export default function ContactInfo() {
                   })}
                 </ul>
               </div>
+              )}
             </div>
           </Reveal>
         </div>

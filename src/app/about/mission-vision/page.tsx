@@ -8,8 +8,8 @@ import KeepingHonest from "@/components/mission/KeepingHonest";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `Mission and Vision — TechCadd ${site.city}`,
-  description: `What TechCadd ${site.city} is for: our mission, our vision for the region, the commitments we hold to and the checks that keep them testable.`,
+  title: `Mission and Vision — techcadd ${site.city}`,
+  description: `What techcadd ${site.city} is for: our mission, our vision for the region, the commitments we hold to and the checks that keep them testable.`,
   alternates: { canonical: "/about/mission-vision" },
 };
 

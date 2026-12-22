@@ -6,8 +6,8 @@ import ContactSupport from "@/components/contact/ContactSupport";
 import ContactMap from "@/components/contact/ContactMap";
 
 export const metadata: Metadata = {
-  title: `Contact Us — TechCadd ${site.city}`,
-  description: `Reach TechCadd ${site.city} for course enquiries, fees, batch timings or a campus visit — phone, email, WhatsApp or the form below.`,
+  title: `Contact Us — techcadd ${site.city}`,
+  description: `Reach techcadd ${site.city} for course enquiries, fees, batch timings or a campus visit — phone, email, WhatsApp or the form below.`,
   alternates: { canonical: "/contact" },
 };
 
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const contactJsonLd = {
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
-  name: `TechCadd ${site.city}`,
+  name: `techcadd ${site.city}`,
   url: "/contact",
   email: site.email,
   telephone: site.phone,

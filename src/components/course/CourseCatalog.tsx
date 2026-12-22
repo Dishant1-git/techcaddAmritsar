@@ -4,11 +4,9 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Search, X } from "lucide-react";
-import {
-  courseCategories,
-  courseSummaries,
-  type CourseSummary,
-} from "@/lib/courses";
+import type { CourseSummary } from "@/lib/courses";
+
+type CatalogCategory = { label: string; slug: string; blurb: string };
 import { cn } from "@/lib/utils";
 import { EASE, FadeUp, Stagger } from "@/components/ui/Motion";
 
@@ -78,7 +76,15 @@ function CourseCard({ course }: { course: CourseSummary }) {
   );
 }
 
-export default function CourseCatalog() {
+/* The page (a server component) hands the data in, so the browser bundle
+   never imports the full course dataset. */
+export default function CourseCatalog({
+  courseCategories,
+  courseSummaries,
+}: {
+  courseCategories: CatalogCategory[];
+  courseSummaries: CourseSummary[];
+}) {
   const [query, setQuery] = useState("");
   const reduce = useReducedMotion();
 
@@ -91,7 +97,7 @@ export default function CourseCatalog() {
             course.category === category.label && matches(course, query),
         ),
       })),
-    [query],
+    [query, courseCategories, courseSummaries],
   );
 
   const total = groups.reduce((sum, group) => sum + group.courses.length, 0);

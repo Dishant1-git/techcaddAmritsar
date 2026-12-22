@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, GraduationCap } from "lucide-react";
-import { after12Hero, after12Streams } from "@/lib/after-12th";
+import { after12Hero } from "@/lib/after-12th";
+import { after12Streams } from "@/lib/after-12th-courses";
 import Button from "@/components/ui/Button";
 
 /**

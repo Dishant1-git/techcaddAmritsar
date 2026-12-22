@@ -18,8 +18,8 @@ import OurBelief from "@/components/about/OurBelief";
 import FinalCta from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
-  title: `About TechCadd ${site.city} — Who we are and how we teach`,
-  description: `TechCadd ${site.city}: an IT training institute teaching AI, software, data, digital marketing, cyber security and cloud through live projects, practitioner trainers and placement support.`,
+  title: `About techcadd ${site.city} — Who we are and how we teach`,
+  description: `techcadd ${site.city}: an IT training institute teaching AI, software, data, digital marketing, cyber security and cloud through live projects, practitioner trainers and placement support.`,
   alternates: { canonical: "/about" },
 };
 

@@ -110,7 +110,7 @@ export default function CourseIntro({
                 </div>
 
                 <p className="absolute bottom-5 left-0 w-full px-6 text-center text-xs tracking-[0.2em] text-white/40 uppercase sm:text-sm">
-                  {course.title} · {site.name} {site.city}
+                  {course.title} · <span className="normal-case">{site.name}</span> {site.city}
                 </p>
               </div>
             )}

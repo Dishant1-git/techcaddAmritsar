@@ -144,7 +144,7 @@ function Plate({
         </div>
 
         <p className="relative mt-5 text-center text-[0.5rem] tracking-[0.14em] text-muted uppercase">
-          {serial} · Issued at {site.name} {site.city}
+          {serial} · Issued at <span className="normal-case">{site.name}</span> {site.city}
         </p>
       </motion.div>
     </div>

@@ -14,7 +14,7 @@ export const contactHero = {
   eyebrow: "Get in touch",
   headingLead: "Questions about a course?",
   headingMuted: "Someone answers the same working day.",
-  body: `Ask about batch dates, fees or which track fits your goals. Whichever way you reach us, someone at TechCadd ${site.city} answers the same working day.`,
+  body: `Ask about batch dates, fees or which track fits your goals. Whichever way you reach us, someone at techcadd ${site.city} answers the same working day.`,
   primaryCta: { label: "Call the desk", href: site.phoneHref },
   secondaryCta: { label: "Email us", href: `mailto:${site.email}` },
 };
@@ -34,7 +34,7 @@ export const getInTouch = {
     {
       icon: "office",
       label: "Head Office",
-      lines: ["TechCadd Computer Education", `${footer.address}`],
+      lines: ["techcadd Computer Education", `${footer.address}`],
     },
     {
       icon: "email",
@@ -92,7 +92,7 @@ export const support = {
       phone: site.phone,
       phoneHref: site.phoneHref,
       email: site.email,
-      location: `TechCadd ${site.city} Campus`,
+      location: `techcadd ${site.city} Campus`,
     },
     {
       id: "college",
@@ -103,14 +103,14 @@ export const support = {
       phone: site.phone,
       phoneHref: site.phoneHref,
       email: "admissions@techcadd.com",
-      location: `TechCadd ${site.city} Campus`,
+      location: `techcadd ${site.city} Campus`,
     },
   ] satisfies SupportDesk[],
 };
 
 /* ------------------------------------------------------------------- map */
 
-const MAP_QUERY = `TechCadd Computer Education, ${footer.address}`;
+const MAP_QUERY = `techcadd Computer Education, ${footer.address}`;
 
 export const contactMap = {
   caption: `Find us on the map — ${footer.address}`,

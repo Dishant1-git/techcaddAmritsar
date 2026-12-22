@@ -159,7 +159,7 @@ export const trainingSeeds: TrainingSeed[] = [
     projects: [
       { title: "Fundamentals Build", body: "Your first working piece, applying weeks one and two end to end rather than as isolated exercises." },
       { title: "Real-World Data Challenge", body: "The same class of task again, this time against messy real inputs with the awkward edge cases left in." },
-      { title: "Live Client Brief", body: "A genuine requirement pulled from the TechCadd delivery pipeline, scoped and built to a real deadline." },
+      { title: "Live Client Brief", body: "A genuine requirement pulled from the techcadd delivery pipeline, scoped and built to a real deadline." },
       { title: "Portfolio Capstone", body: "A project you specify yourself, taken through to deployment and written up for your portfolio." },
     ],
 
@@ -236,7 +236,7 @@ export const trainingSeeds: TrainingSeed[] = [
           },
           {
             title: "ISO-certified and recognised",
-            body: "TechCadd holds ISO 9001 certification and is a recognised PMKVY training partner — formal recognition that unregistered local coaching centres cannot offer students or parents weighing up the investment.",
+            body: "techcadd holds ISO 9001 certification and is a recognised PMKVY training partner — formal recognition that unregistered local coaching centres cannot offer students or parents weighing up the investment.",
           },
           {
             title: "Covers what your syllabus misses",
@@ -299,7 +299,7 @@ export const trainingSeeds: TrainingSeed[] = [
           a: "Many students do exactly that, usually on a senior’s recommendation. If the commute is the sticking point, every batch also runs live online in parallel, and the review loop — brief, deadline, trainer sign-off — is identical either way.",
         },
         {
-          q: "How is TechCadd different from other institutes in Amritsar?",
+          q: "How is techcadd different from other institutes in Amritsar?",
           a: "ISO 9001 certified, a recognised PMKVY training partner, and an established presence across Amritsar, Jalandhar, Mohali, Chandigarh and Hoshiarpur — backed by industry-experienced trainers and a track record of student placements rather than advertising.",
         },
       ],
@@ -719,7 +719,7 @@ export const trainingSeeds: TrainingSeed[] = [
     copy: {
       overview: [
         "You work on live projects in web development, Python, data science, digital marketing and more, guided by trainers who know the Punjab job market — what firms in Amritsar, Ludhiana and Jalandhar are hiring for now, rather than what a national syllabus says they should be. Whether you are pursuing B.Tech, BCA, MCA or any technical degree, the structure is the same: fundamentals to a consistent baseline first, then applied project work.",
-        "TechCadd is an ISO 9001-certified training company with centres across Amritsar, Jalandhar, Hoshiarpur, Ludhiana and Mohali, so the certificate you finish with carries formal institutional backing rather than being a self-printed completion letter — which matters when the same training is also being submitted against a mandatory college requirement.",
+        "techcadd is an ISO 9001-certified training company with centres across Amritsar, Jalandhar, Hoshiarpur, Ludhiana and Mohali, so the certificate you finish with carries formal institutional backing rather than being a self-printed completion letter — which matters when the same training is also being submitted against a mandatory college requirement.",
       ],
       checks: [
         "Graduates, final-year students and career changers — no prerequisite",
@@ -783,7 +783,7 @@ export const trainingSeeds: TrainingSeed[] = [
           },
           {
             title: "Certification that carries weight",
-            body: "TechCadd is an ISO 9001-certified training company approved by the Ministry of Corporate Affairs. To an employer or an academic evaluator, that is recognised institutional backing rather than another self-printed completion letter.",
+            body: "techcadd is an ISO 9001-certified training company approved by the Ministry of Corporate Affairs. To an employer or an academic evaluator, that is recognised institutional backing rather than another self-printed completion letter.",
           },
           {
             title: "Centres across Punjab, not one city",
@@ -831,7 +831,7 @@ export const trainingSeeds: TrainingSeed[] = [
         },
         {
           q: "Is the certificate recognised?",
-          a: "Yes. TechCadd is an ISO 9001-certified training company, so the certificate carries formal, government-linked recognition. The internship letter alongside it names the projects, the duration and the supervising reviewer.",
+          a: "Yes. techcadd is an ISO 9001-certified training company, so the certificate carries formal, government-linked recognition. The internship letter alongside it names the projects, the duration and the supervising reviewer.",
         },
         {
           q: "Can working professionals or career switchers join?",
@@ -839,14 +839,14 @@ export const trainingSeeds: TrainingSeed[] = [
         },
         {
           q: "Is this suitable if I am travelling from Ludhiana?",
-          a: "Many students do. TechCadd has a presence across Mohali, Ludhiana, Jalandhar and Hoshiarpur, and students regularly travel to the Amritsar centre for the training and the certification. Where the commute is the sticking point, the same batch runs live online.",
+          a: "Many students do. techcadd has a presence across Mohali, Ludhiana, Jalandhar and Hoshiarpur, and students regularly travel to the Amritsar centre for the training and the certification. Where the commute is the sticking point, the same batch runs live online.",
         },
         {
           q: "What is the class format — classroom, online or hybrid?",
           a: "All three. Batch timings are flexible enough to accommodate local students and outstation students commuting from cities like Ludhiana, and the review loop — brief, deadline, trainer sign-off — is identical whichever way you attend.",
         },
         {
-          q: "How is TechCadd different from other institutes in Amritsar or Ludhiana?",
+          q: "How is techcadd different from other institutes in Amritsar or Ludhiana?",
           a: "Centres across Punjab rather than a single city, ISO 9001 certification, a PMKVY partnership, a curriculum shaped by current hiring demand, and mentor-led rather than self-paced delivery. The combination is credibility plus genuinely practical skill-building, which is harder to find than either alone.",
         },
         {
@@ -862,7 +862,7 @@ export const trainingSeeds: TrainingSeed[] = [
           rating: 5,
           meta: "Amritsar · Weekday batch",
           quote:
-            "I did my industrial training at TechCadd right after my 5th semester, and honestly it was the best decision. My college wanted a proper certificate for mandatory training, but I also wanted to actually learn something. The web development track gave me real project experience — I built a full working website by the end, not just some sample code.",
+            "I did my industrial training at techcadd right after my 5th semester, and honestly it was the best decision. My college wanted a proper certificate for mandatory training, but I also wanted to actually learn something. The web development track gave me real project experience — I built a full working website by the end, not just some sample code.",
         },
         {
           name: "Harpreet Singh",
@@ -1058,7 +1058,7 @@ export const trainingSeeds: TrainingSeed[] = [
           },
           {
             title: "ISO 9001 certified and recognised",
-            body: "TechCadd is an ISO 9001 certified training company approved under the Ministry of Corporate Affairs. For a student or a parent weighing up credibility, that is recognised value both for college submission and for employer verification.",
+            body: "techcadd is an ISO 9001 certified training company approved under the Ministry of Corporate Affairs. For a student or a parent weighing up credibility, that is recognised value both for college submission and for employer verification.",
           },
           {
             title: "Tested across Punjab, not one city",
@@ -1102,7 +1102,7 @@ export const trainingSeeds: TrainingSeed[] = [
         },
         {
           q: "Is the certificate recognised?",
-          a: "Yes. TechCadd is an ISO 9001 certified training company approved under the Ministry of Corporate Affairs, so the certificate carries formal recognition. The internship letter alongside it names the delivery work you did, the duration and the supervising reviewer.",
+          a: "Yes. techcadd is an ISO 9001 certified training company approved under the Ministry of Corporate Affairs, so the certificate carries formal recognition. The internship letter alongside it names the delivery work you did, the duration and the supervising reviewer.",
         },
         {
           q: "What is the batch size?",
@@ -1118,7 +1118,7 @@ export const trainingSeeds: TrainingSeed[] = [
         },
         {
           q: "Is this suitable for students coming from Ludhiana?",
-          a: "Many students do exactly that, either on weekend batches or by relocating for the duration. The certification and curriculum are the same standard across every TechCadd centre, and the batch also runs live online if the commute is the sticking point.",
+          a: "Many students do exactly that, either on weekend batches or by relocating for the duration. The certification and curriculum are the same standard across every techcadd centre, and the batch also runs live online if the commute is the sticking point.",
         },
         {
           q: "How do I enrol?",
@@ -1141,7 +1141,7 @@ export const trainingSeeds: TrainingSeed[] = [
           rating: 5,
           meta: "Amritsar · Weekday batch",
           quote:
-            "I was confused between a Ludhiana institute and the Amritsar centre for my industrial training. Went with TechCadd and do not regret it — small batch, proper mentorship, and I actually built a working project by the end.",
+            "I was confused between a Ludhiana institute and the Amritsar centre for my industrial training. Went with techcadd and do not regret it — small batch, proper mentorship, and I actually built a working project by the end.",
         },
         {
           name: "Ravneet Kaur",
@@ -1401,7 +1401,7 @@ export const trainingSeeds: TrainingSeed[] = [
           rating: 5,
           meta: "Amritsar · Weekday batch",
           quote:
-            "I did my industrial training in web development at TechCadd, and honestly it was way more practical than I expected. We actually built a working project from scratch instead of just following slides. It helped me a lot during my campus placement interviews.",
+            "I did my industrial training in web development at techcadd, and honestly it was way more practical than I expected. We actually built a working project from scratch instead of just following slides. It helped me a lot during my campus placement interviews.",
         },
         {
           name: "Harpreet Singh",
@@ -1606,7 +1606,7 @@ export const trainingSeeds: TrainingSeed[] = [
           },
           {
             title: "Certification colleges and recruiters accept",
-            body: "TechCadd is an ISO 9001 certified training company and an approved PMKVY training partner. The certificate satisfies a university's documented-training requirement, and the project experience behind it stands up when a recruiter asks you to explain your work.",
+            body: "techcadd is an ISO 9001 certified training company and an approved PMKVY training partner. The certificate satisfies a university's documented-training requirement, and the project experience behind it stands up when a recruiter asks you to explain your work.",
           },
           {
             title: "A model already tested across Punjab",
@@ -1749,7 +1749,7 @@ export const trainingSeeds: TrainingSeed[] = [
           rating: 5,
           meta: "Amritsar · Weekend batch",
           quote:
-            "I compared a few options in Amritsar and Chandigarh before choosing TechCadd, and it was worth it. The certificate satisfied my university's industrial training requirement and the skills held up when I actually needed them in interviews.",
+            "I compared a few options in Amritsar and Chandigarh before choosing techcadd, and it was worth it. The certificate satisfied my university's industrial training requirement and the skills held up when I actually needed them in interviews.",
         },
         {
           name: "Ravneet Kaur",

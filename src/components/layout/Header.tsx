@@ -12,7 +12,6 @@ import {
   type MegaKey,
   type RailMegaKey,
 } from "@/lib/content";
-import { courseSlugs } from "@/lib/courses";
 import { cn } from "@/lib/utils";
 import Button from "@/components/ui/Button";
 import { useEnquiry } from "./EnquiryDialog";
@@ -29,7 +28,7 @@ const megaId = (key: MegaKey) => `${key}-mega-menu`;
  * dark capsule, then tightens into a narrower white capsule once the page
  * scrolls past the threshold.
  */
-export default function Header() {
+export default function Header({ courseSlugs }: { courseSlugs: string[] }) {
   const enquiry = useEnquiry();
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -43,7 +42,7 @@ export default function Header() {
   const activeCourseSlug = useMemo(() => {
     const slug = pathname?.match(/^\/courses\/([^/]+)\/?$/)?.[1];
     return slug && courseSlugs.includes(slug) ? slug : undefined;
-  }, [pathname]);
+  }, [pathname, courseSlugs]);
 
   useEffect(() => {
     function onScroll() {

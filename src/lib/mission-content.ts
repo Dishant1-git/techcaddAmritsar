@@ -17,7 +17,7 @@ export const missionHero = {
   eyebrow: "Mission and vision",
   headingLead: "What we are for,",
   headingMuted: "and what we refuse to become.",
-  body: `Every institute has a mission statement. Ours is written to be checkable — each line below is something you can walk into TechCadd ${site.city} and test on a Tuesday afternoon.`,
+  body: `Every institute has a mission statement. Ours is written to be checkable — each line below is something you can walk into techcadd ${site.city} and test on a Tuesday afternoon.`,
   jump: [
     { label: "Our mission", href: "#our-mission", hint: "What we are here to do" },
     { label: "Our vision", href: "#our-vision", hint: "Where this is going" },

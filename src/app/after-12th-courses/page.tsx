@@ -9,6 +9,11 @@ import After12Careers from "@/components/after12/After12Careers";
 import After12Fees from "@/components/after12/After12Fees";
 import After12Faq from "@/components/after12/After12Faq";
 import After12Cta from "@/components/after12/After12Cta";
+import { after12Streams } from "@/lib/after-12th-courses";
+
+const after12CourseTitles = after12Streams.flatMap((stream) =>
+  stream.courses.map((course) => course.title),
+);
 
 export const metadata: Metadata = {
   title: `Courses After 12th in ${site.city} — ${site.name}`,
@@ -32,7 +37,7 @@ export default function After12CoursesPage() {
       <After12Careers />
       <After12Fees />
       <After12Faq />
-      <After12Cta />
+      <After12Cta courseTitles={after12CourseTitles} />
     </>
   );
 }

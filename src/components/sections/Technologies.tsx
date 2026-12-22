@@ -166,7 +166,7 @@ function TechArc({ items }: { items: string[] }) {
           otherwise be dead space above the curve. */}
       <div className="absolute top-[34%] left-1/2 z-20 -translate-x-1/2 -translate-y-1/2">
         <span className="font-display block rounded-full border border-white/15 bg-ink/80 px-9 py-4 text-base font-semibold whitespace-nowrap text-white shadow-[0_24px_60px_-16px_rgb(0_0_0/1)] backdrop-blur-md lg:px-12 lg:py-5 lg:text-lg">
-          Taught at TechCadd
+          Taught at techcadd
         </span>
       </div>
 

@@ -16,7 +16,7 @@ const LOREM_MED =
 /* ------------------------------------------------------------------ site */
 
 export const site = {
-  name: "TechCadd",
+  name: "techcadd",
   city: "Amritsar",
   /**
    * Canonical origin, used for metadataBase, the sitemap and robots.
@@ -25,7 +25,7 @@ export const site = {
    * TODO: confirm the production domain before launch.
    */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://techcaddamritsar.com",
-  wordmark: "TECHCADD",
+  wordmark: "techcadd",
   wordmarkAccent: "AMRITSAR",
   tagline: "AI & Software Training",
   email: "info@techcadd.com",
@@ -57,7 +57,7 @@ export const navItems: NavItem[] = [
     href: "/about",
     mega: "about",
     children: [
-      { label: "About Techcadd", href: "/about" },
+      { label: "About techcadd", href: "/about" },
       { label: "Mission and Vision", href: "/about/mission-vision" },
       { label: "Our Founder", href: "/founder" },
     ],
@@ -444,7 +444,7 @@ const resourcesMenu: RailMenu = {
       chip: "Articles",
       meta: "Latest",
       tone: "from-brand-700 via-brand-500 to-brand-400",
-      image: "/images/seminars/seminar.png",
+      image: "/images/seminars/seminar.webp",
     },
     {
       title: "FAQ",
@@ -452,7 +452,7 @@ const resourcesMenu: RailMenu = {
       chip: "Answers",
       meta: "Admissions",
       tone: "from-accent via-brand-700 to-brand-500",
-      image: "/images/seminars/session.png",
+      image: "/images/seminars/session.webp",
     },
     {
       title: "Gallery",
@@ -460,7 +460,7 @@ const resourcesMenu: RailMenu = {
       chip: "Campus",
       meta: "Photos",
       tone: "from-brand-900 via-brand-600 to-brand-400",
-      image: "/images/seminars/group-photo.png",
+      image: "/images/seminars/group-photo.webp",
     },
   ],
 };
@@ -469,20 +469,20 @@ const aboutMenu: RailMenu = {
   categoriesLabel: "About",
   featuredLabel: "Featured",
   categories: [
-    { label: "About Techcadd", href: "/about" },
+    { label: "About techcadd", href: "/about" },
     { label: "Mission and Vision", href: "/about/mission-vision" },
     { label: "Our Founder", href: "/founder" },
   ],
   cta: { label: "Talk to a counsellor", href: "/contact" },
   featured: [
     {
-      title: "About Techcadd",
+      title: "About techcadd",
       href: "/about",
       chip: "Story",
       /* Matches the "training students since 2007" line in the footer. */
       meta: "Since 2007",
       tone: "from-brand-700 via-brand-500 to-brand-400",
-      image: "/images/seminars/chitkara.png",
+      image: "/images/seminars/chitkara.webp",
     },
     {
       title: "Mission and Vision",
@@ -490,7 +490,7 @@ const aboutMenu: RailMenu = {
       chip: "Purpose",
       meta: "Our Direction",
       tone: "from-accent via-brand-700 to-brand-500",
-      image: "/images/seminars/seminar.png",
+      image: "/images/seminars/seminar.webp",
     },
     {
       title: "Our Founder",
@@ -511,7 +511,7 @@ export const railMenus: Record<RailMegaKey, RailMenu> = {
 /* -------------------------------------------------------------------- hero */
 
 export const hero = {
-  eyebrow: `TechCadd ${site.city}`,
+  eyebrow: `techcadd ${site.city}`,
   eyebrowMeta: site.tagline,
   /**
    * Two-line display headline. The `muted` line renders in a dimmed white so
@@ -615,7 +615,7 @@ export const categories = {
       body: LOREM_SHORT,
       href: "/courses/it-course-in-amritsar",
       count: "18 programmes",
-      image: "/images/categories/python.png",
+      image: "/images/categories/python.webp",
       tone: "from-brand-600/30",
     },
     {
@@ -625,7 +625,7 @@ export const categories = {
       body: LOREM_SHORT,
       href: "/courses#ai-data",
       count: "12 programmes",
-      image: "/images/categories/ai.png",
+      image: "/images/categories/ai.webp",
       tone: "from-violet-500/30",
     },
     {
@@ -633,9 +633,9 @@ export const categories = {
       tagline: "Precision & Craft",
       group: "Design",
       body: LOREM_SHORT,
-      href: "/courses#design",
+      href: "/after-12th-courses#civil-mechanical",
       count: "9 programmes",
-      image: "/images/categories/cad.png",
+      image: "/images/categories/cad.webp",
       tone: "from-sky-500/30",
     },
     {
@@ -645,7 +645,7 @@ export const categories = {
       body: LOREM_SHORT,
       href: "/courses#digital-marketing",
       count: "6 programmes",
-      image: "/images/categories/digital-marketing.png",
+      image: "/images/categories/digital-marketing.webp",
       tone: "from-fuchsia-500/25",
     },
     {
@@ -655,7 +655,7 @@ export const categories = {
       body: LOREM_SHORT,
       href: "/courses#cyber-cloud",
       count: "8 programmes",
-      image: "/images/categories/cloud.png",
+      image: "/images/categories/cloud.webp",
       tone: "from-emerald-500/25",
     },
     {
@@ -665,7 +665,7 @@ export const categories = {
       body: LOREM_SHORT,
       href: "/courses#programming",
       count: "14 programmes",
-      image: "/images/categories/programming.png",
+      image: "/images/categories/programming.webp",
       tone: "from-brand-400/30",
     },
   ],
@@ -726,8 +726,8 @@ export const featured = {
 /* ------------------------------------------------------------------ why us */
 
 export const whyUs = {
-  eyebrow: "Why TechCadd?",
-  heading: "The TechCadd Difference",
+  eyebrow: "Why techcadd?",
+  heading: "The techcadd Difference",
   accent: ["Difference"],
   body: LOREM_MED,
   primaryCta: { label: "Call Now", href: site.phoneHref },
@@ -751,7 +751,7 @@ export type Testimonial = {
 
 export const testimonials = {
   eyebrow: "Testimonials",
-  heading: "What our students say about TechCadd",
+  heading: "What our students say about techcadd",
   accent: ["students", "say"],
   stats: [
     { value: "4.9/5", label: "Rating" },
@@ -1021,12 +1021,9 @@ export const footer = {
     { label: "Admissions Open", dot: true },
     { label: "Rated on Google", dot: false },
   ],
-  legal: [
-    { label: "Privacy Policy", href: "/privacy-policy" },
-    { label: "Terms & Conditions", href: "/terms" },
-    { label: "Cookie Policy", href: "/cookie-policy" },
-    { label: "Refund Policy", href: "/refund-policy" },
-  ],
+  /* Add { label, href } entries here once the policy pages exist. Listing a
+     page that is not built yet sends visitors to a 404. */
+  legal: [] as { label: string; href: string }[],
   columns: [
     {
       title: "Courses",
@@ -1066,10 +1063,12 @@ export const footer = {
       ],
     },
   ],
+  /* Paste each profile URL into href. An icon with an empty href is hidden,
+     so a missing profile never shows up as a dead link. */
   socials: [
-    { label: "Facebook", href: "#", icon: "facebook" },
-    { label: "Instagram", href: "#", icon: "instagram" },
-    { label: "LinkedIn", href: "#", icon: "linkedin" },
-    { label: "YouTube", href: "#", icon: "youtube" },
+    { label: "Facebook", href: "", icon: "facebook" },
+    { label: "Instagram", href: "", icon: "instagram" },
+    { label: "LinkedIn", href: "", icon: "linkedin" },
+    { label: "YouTube", href: "", icon: "youtube" },
   ],
 };

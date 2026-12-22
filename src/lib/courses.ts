@@ -437,8 +437,8 @@ function eligibilityFor(seed: CourseSeed, title: string): Course["eligibility"] 
 
 /**
  * Slugs with hero artwork. Files are transparent 3D renders at
- * /public/images/courses/<slug>.png — the filename *is* the slug, so adding a
- * course's art means dropping the PNG in and listing it here. A course absent
+ * /public/images/courses/<slug>.webp — the filename *is* the slug, so adding a
+ * course's art means dropping the WebP in and listing it here. A course absent
  * from this set falls back to its category render below.
  */
 const COURSE_IMAGE_SLUGS = new Set([
@@ -471,21 +471,21 @@ const COURSE_IMAGE_SLUGS = new Set([
 
 /** The render a course falls back to when it has no artwork of its own. */
 const CATEGORY_IMAGES: Record<CourseCategory, string> = {
-  Programming: "/images/categories/programming.png",
-  "AI & Data": "/images/categories/ai.png",
-  "Digital Marketing": "/images/categories/digital-marketing.png",
-  "Cyber & Cloud": "/images/categories/cyber.png",
-  "Graphics & Media": "/images/categories/cad.png",
-  "Design & Drafting": "/images/categories/cad.png",
-  "Business & Office": "/images/categories/programming.png",
+  Programming: "/images/categories/programming.webp",
+  "AI & Data": "/images/categories/ai.webp",
+  "Digital Marketing": "/images/categories/digital-marketing.webp",
+  "Cyber & Cloud": "/images/categories/cyber.webp",
+  "Graphics & Media": "/images/categories/cad.webp",
+  "Design & Drafting": "/images/categories/cad.webp",
+  "Business & Office": "/images/categories/programming.webp",
   /* Training formats are cross-discipline, so there is no single true render;
      the neutral programming one stands in. */
-  "Internship & Training": "/images/categories/programming.png",
+  "Internship & Training": "/images/categories/programming.webp",
 };
 
 function heroImage(seed: CourseSeed) {
   return COURSE_IMAGE_SLUGS.has(seed.slug)
-    ? `/images/courses/${seed.slug}.png`
+    ? `/images/courses/${seed.slug}.webp`
     : CATEGORY_IMAGES[seed.category];
 }
 
@@ -695,7 +695,7 @@ export function buildCourse(seed: CourseSeed): Course {
     featured: Boolean(seed.featured),
 
     hero: {
-      eyebrow: `${seed.category} · TechCadd ${city}`,
+      eyebrow: `${seed.category} · techcadd ${city}`,
       headline: `${title} course in`,
       accent: city,
       tagline: seed.tagline,
@@ -723,7 +723,7 @@ export function buildCourse(seed: CourseSeed): Course {
       heading: `What the ${title} programme actually covers`,
       paragraphs: [
         seed.focus,
-        `The ${title.toLowerCase()} programme at TechCadd ${city} runs across ${seed.duration.toLowerCase()} and is built for students, graduates and working professionals who want a practical route into the field — without relocating to Chandigarh, Delhi or Bangalore for quality training.`,
+        `The ${title.toLowerCase()} programme at techcadd ${city} runs across ${seed.duration.toLowerCase()} and is built for students, graduates and working professionals who want a practical route into the field — without relocating to Chandigarh, Delhi or Bangalore for quality training.`,
         `Teaching is delivered by practitioners, in small batches, against a curriculum that is reviewed each intake. Every module ends in something reviewable, so by the end you hold a certificate, a portfolio and the confidence to talk through your own work in an interview.`,
       ],
       checks: [
@@ -791,7 +791,7 @@ export function buildCourse(seed: CourseSeed): Course {
       },
       {
         q: "What certification do I receive?",
-        a: `A TechCadd industry certificate on completion, issued against the modules you finished and the projects you submitted — plus an internship letter where the internship track applies.`,
+        a: `A techcadd industry certificate on completion, issued against the modules you finished and the projects you submitted — plus an internship letter where the internship track applies.`,
       },
       {
         q: "What kind of projects will I build?",
