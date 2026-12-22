@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import { collegeHero } from "@/lib/college-content";
 import Reveal from "@/components/ui/Reveal";
 
 /**
  * Dark opener addressed to a placement or training cell rather than a
- * student: the heading leads with what we bring to a campus, and the stat
+ * student: the heading names the programme, the CTAs jump to the enquiry
+ * block and the programme list further down the page, and the stat
  * row sits directly in the hero rather than in a floating card, so it reads
  * as one continuous claim instead of a separate proof panel.
  */
@@ -53,20 +54,39 @@ export default function CollegeHero() {
         <Reveal delay={120}>
           <h1
             id="college-hero-heading"
-            className="font-display mt-6 max-w-2xl text-4xl leading-[1.06] font-semibold tracking-tight text-balance sm:text-5xl lg:text-[3.4rem]"
+            className="font-display mt-6 max-w-3xl text-4xl leading-[1.06] font-semibold tracking-tight text-balance sm:text-5xl lg:text-[3.4rem]"
           >
-            <span className="text-white/35">{collegeHero.headingPre1} </span>
-            {collegeHero.headingBold1}
-            <br />
-            <span className="text-white/35">{collegeHero.headingPre2} </span>
-            {collegeHero.headingBold2}
+            <span className="text-white/35">{collegeHero.headingPre} </span>
+            {collegeHero.headingBold}
           </h1>
         </Reveal>
 
-        <Reveal delay={180}>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/55 lg:text-lg">
+        <Reveal delay={160}>
+          <p className="font-display mt-5 max-w-2xl text-lg font-medium text-gold-300 sm:text-xl">
+            {collegeHero.tagline}
+          </p>
+        </Reveal>
+
+        <Reveal delay={200}>
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-white/55 lg:text-lg">
             {collegeHero.body}
           </p>
+        </Reveal>
+
+        <Reveal delay={220} className="mt-8 flex flex-wrap gap-3">
+          <a
+            href={collegeHero.primaryCta.href}
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-brand-600 px-7 text-sm font-medium text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-lg hover:shadow-brand-600/25"
+          >
+            {collegeHero.primaryCta.label}
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </a>
+          <a
+            href={collegeHero.secondaryCta.href}
+            className="inline-flex h-12 items-center justify-center rounded-full bg-white/8 px-7 text-sm font-medium text-white ring-1 ring-white/20 ring-inset backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/12"
+          >
+            {collegeHero.secondaryCta.label}
+          </a>
         </Reveal>
 
         <Reveal delay={240}>
